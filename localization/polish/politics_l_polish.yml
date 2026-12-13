@@ -179,7 +179,7 @@
  DATA_AMENDMENTS_TAX_MODIFIERS_HEADER: "Daňové modifikátory:"
  DATA_AMENDMENTS_INSTITUTION_MODIFIERS_HEADER: "Modifikátory institucí:"
  DATA_AMENDMENTS_SPONSOR_MODIFIERS_HEADER: "Modifikátory sponzora:"
- REPEAL_AMENDMENT_TOOLTIP: "#header Zrušit [Concept('concept_amendment','dodatek')|l] [Amendment.GetName] #!\n[ConcatIfNeitherEmpty('\n$DATA_AMENDMENTS_REPEAL_HEADER$\n', Amendment.GetOnRepealEffectsDesc)]" # todo: CHANGED (predtym: header Zrušit [Concept('concept_amendment','dodatek')|l] [Amendment.GetName] !\n[GetDesc(Amendment.Repeal)][ConcatIfNeit)
+ REPEAL_AMENDMENT_TOOLTIP: "#header Zrušit [Concept('concept_amendment','dodatek')|l] [Amendment.GetName] #!\n[ConcatIfNeitherEmpty('\n$DATA_AMENDMENTS_REPEAL_HEADER|q$\n', Amendment.GetOnRepealEffectsDesc)]" # todo: CHANGED (predtym: header Zrušit [Concept('concept_amendment','dodatek')|l] [Amendment.GetName] !\n[GetDesc(Amendment.Repeal)][ConcatIfNeit)
  AMENDMENT_SPONSOR: "#title Sponzor:#!\n$TAB$[Amendment.GetSponsor.GetName]"
  AMENDMENT_TIMEOUT_ACTIVE: "#title Dočasné:#!\n$TAB$Vyprší #variable [Amendment.GetTimeoutDate]#!" # todo: NEW TRANSLATION
  AMENDMENT_TIMEOUT_ENACTING: "#title Dočasné:#!\n$TAB$Vyprší #variable [Amendment.GetTimeoutMonths]#! měsíců poté, co [Concept('concept_law','zákon')] vstoupí v platnost" # todo: NEW TRANSLATION
