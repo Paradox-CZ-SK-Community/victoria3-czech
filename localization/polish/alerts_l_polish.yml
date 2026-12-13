@@ -88,6 +88,10 @@
  alert_high_attrition_alert_desc: "Jednotky [SCOPE.GetRootScope.GetMilitaryFormation.GetName] mají vysoké riziko ztrát kvůli vyčerpání"
  alert_high_attrition_alert_hint: "Snižte [Concept('concept_attrition','vyčerpání')|l] tím, že dáte jiný rozkaz [Concept('concept_commander','velitele')] nebo je vrátíte z [Concept('concept_front','frontu')]"
  alert_high_attrition_alert_action: "Vojenský panel"
+ alert_naval_mission_no_area_alert_name: "Bez oblasti: $concept_naval_mission$" # todo: CHANGED (predtym: Žádná oblast $concept_naval_mission$)
+ alert_naval_mission_no_area_alert_desc: "[SCOPE.GetRootScope.GetMilitaryFormation.GetName] nemá přiřazenou oblast [Concept('concept_naval_mission','námořní mise')]. Loďstvo potřebuje oblast mise, než bude moci cokoli dělat." # todo: CHANGED (predtym: [SCOPE.GetRootScope.GetMilitaryFormation.GetName] nemá přiřazenou oblast [Concept('concept_naval_mission','námořní mise')
+ alert_naval_mission_no_area_alert_hint: "Otevřete loďstvo a kliknutím pravým tlačítkem na [Concept('concept_sea_node','mořské regiony')] na mapě přiřaďte oblast mise." # todo: CHANGED (predtym: Otevřete flotilu a kliknutím pravým tlačítkem na [Concept('concept_sea_node', '$concept_sea_regions|q$')] na mapě přiřaď)
+ alert_naval_mission_no_area_alert_action: "Panel vojenské formace" # todo: NEW TRANSLATION
  alert_naval_mission_invalid_area_alert_name: "Neplatná oblast $concept_naval_mission$" # todo: NEW TRANSLATION
  alert_naval_mission_invalid_area_alert_desc: "Oblast námořní mise pro [SCOPE.GetRootScope.GetMilitaryFormation.GetName] už není platná. Flotila nebude moci misi uskutečnit." # todo: NEW TRANSLATION
  alert_naval_mission_invalid_area_alert_hint: "Zkontrolujte přidělenou oblast mise flotily a odstraňte všechna nedosažitelná nebo odpojená mořská území." # todo: NEW TRANSLATION
@@ -431,6 +435,7 @@
  vulnerable_front_setting_name: "Zranitelný front"
  high_attrition_alert_setting_name: "Vysoké ztráty"
  naval_mission_invalid_area_alert_setting_name: "Neplatná oblast $concept_naval_mission$" # todo: NEW TRANSLATION
+ naval_mission_no_area_alert_setting_name: "Žádná oblast $concept_naval_mission$" # todo: NEW TRANSLATION
  invalid_naval_mission_grace_period_alert_setting_name: "Neplatné přechodné období $concept_naval_mission$" # todo: NEW TRANSLATION
  ship_outside_max_port_distance_alert_setting_name: "Lodě mimo dosah přístavu" # todo: NEW TRANSLATION
  unreachable_ship_construction_fleet_alert_setting_name: "Nedosažitelná stavba lodí" # todo: CHANGED (predtym: Nedosažitelná konstrukční flotila)

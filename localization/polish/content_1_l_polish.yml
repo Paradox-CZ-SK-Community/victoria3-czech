@@ -360,17 +360,16 @@
  communism_variable_at_full_tt: "#bold Ukazatel postupu#! dosáhl #variable 100%#!"
  communism_variable_at_zero_tt: "#bold Ukazatel postupu#! byl snížen na #variable 0%#!"
  je_communism_1: "Přízrak obcházející svět"
- je_communism_1_reason: "Rostoucí výskyt socialistických nepokojů v [SCOPE.sCountry('root_country').GetAltAdjective('L')] se začíná sjednocovat v hnutí, které ohrožuje vládu vyšších tříd. Třídní boj nabývá ostřejších obrysů, protože [SCOPE.sCountry('root_country').GetAdjectiveNoFormatting] dělníci přijímají metody a principy socialistického hnutí.\n\n#italic Hlasy proletariátu volají po svobodě, rovnosti a chlebu. Proletáři všech zemí, spojte se!#!" # todo: CONCEPT CASE
+ je_communism_1_reason: "#italic Proletáři nemají co ztratit, kromě svých okovů. Mají svět, který mohou získat. Proletáři všech zemí, spojte se!#!\n\n—Karel Marx a Friedrich Engels, #italic Komunistický manifest#!\n\nRostoucí výskyt socialistických nepokojů v [SCOPE.sCountry('root_country').GetAltAdjective('L')] se začíná sjednocovat v hnutí, které ohrožuje vládu vyšších tříd. Třídní boj nabývá ostřejších obrysů, protože [SCOPE.sCountry('root_country').GetAdjectiveNoFormatting] dělníci přijímají metody a principy [SelectLocalization(SCOPE.sPoliticalMovement('socialist_movement_scope').IsValid, SCOPE.sPoliticalMovement('socialist_movement_scope').GetName, 'movement_socialist')]." # todo: CHANGED (predtym: Rostoucí výskyt socialistických nepokojů v [SCOPE.sCountry('root_country').GetAltAdjective('L')] se začíná sjednocovat v)
  communism_progress_bar_at_full_tt: "#variable $communism_1_progress_bar$#! ukazatel dosáhl #variable 100%#!"
  communism_1_progress_bar: "Přízrak obcházející svět"
  communism_1_progress_bar_desc: "Postup: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/100)"
  communism_progress_from_radicals_tt: "[Concept('concept_state','Státy')] v [Concept('concept_turmoil','nepokojích')]" # todo: CONCEPT CASE
  communism_progress_from_loyalists_tt: "[Concept('concept_state','Státy')] s [Concept('concept_loyalist','loajalisty')]" # todo: CONCEPT CASE
  communism_progress_from_characters_tt: "[Concept('concept_popularity','Popularita')] [Concept('concept_character','postav')] podporujících [GetLawType('law_council_republic').GetName]" # todo: CONCEPT CASE
- communism_progress_from_interest_groups_tt: "[Concept('concept_interest_group','Zájmové skupiny')] podporující [GetLawType('law_factory_councils').GetName]" # todo: CHANGED (predtym: [Concept('concept_interest_group','Zájmové skupiny')] podporující [GetLawType('law_council_republic').GetName])
- communism_progress_from_laws_tt: "úroveň #bold Policejní správy#! a #bold Vnitřních záležitostí#! [Concept('concept_institution','institucí')]" # todo: CONCEPT CASE
- communism_progress_from_no_laws_tt: "absence #bold Policejní správy#! nebo #bold Vnitřních záležitostí#! [Concept('concept_institution','institucí')]" # todo: CONCEPT CASE
- communism_progress_from_movement_activism_tt: "[Concept('concept_activism','Aktivismus hnutí')] [GetIdeology('ideology_socialist_movement').GetName], [GetIdeology('ideology_communist_movement').GetName] a [GetIdeology('ideology_anarchist_movement').GetName] [Concept('concept_political_movement','politická hnutí')]" # todo: CHANGED (predtym: [Concept('concept_activism','Aktivismus hnutí')] [GetIdeology('ideology_socialist').GetName], [GetIdeology('ideology_com)
+ communism_progress_from_interest_groups_tt: "[Concept('concept_clout','Politický vliv')] [Concept('concept_interest_group','zájmových skupin')] podporujících [GetLawType('law_factory_councils').GetName]" # todo: CHANGED (predtym: [Concept('concept_clout','Politický vliv')] [Concept('concept_interest_group','Zájmové skupiny')] podporující [GetLawTyp)
+ communism_progress_from_work_to_rule_tt: "Aktivní #b $ig_trait_work_to_rule$#! vlastnost" # todo: NEW TRANSLATION
+ communism_progress_from_movement_activism_tt: "[Concept('concept_activism','Aktivismus')] #tooltippable;tooltip:[GetPlayer.GetTooltipTag],socialist_movements_list_tt socialistických#! [Concept('concept_political_movement','politických hnutí')]" # todo: CHANGED (predtym: [Concept('concept_activism','Aktivismus hnutí')] [GetIdeology('ideology_socialist_movement').GetName], [GetIdeology('ide)
  communism_progress_from_events_tt: "$EVENTS_AND_OTHER_EFFECTS$ události a další efekty" # todo: CHANGED (predtym: události a další efekty)
  je_communism_2: "Revoluce lidu"
  je_communism_2_reason: "Lid stále trpí pod tyranskou patou králů, kněží a kapitalistů. Musíme svrhnout buržoazní režim a nastolit republiku pracující třídy.\n\n@information! Aby mohl být přijat [GetLawType('law_council_republic').GetName], musí být prostřednictvím [concept_revolution] aktivován [GetLawType('law_factory_councils').GetName]." # todo: CHANGED (predtym: Lid stále trpí pod tyranskou patou králů, kněží a kapitalistů. Musíme svrhnout reakční vládu a nastolit dělnický ráj.)
@@ -1722,10 +1721,10 @@
  generic_law_debate_fail: "Prosazení zákona selhalo v debatách"
  generic_law_stall: "Prosazení zákona se zastavilo"
  skyscraper_can_construct_tt: "Bylo nalezeno a prozkoumáno vhodné místo pro mrakodrap"
- unite_australia_je_aus_tt: "Má alespoň přátelské vztahy a vyšší HDP než sousední australská nebo maorská země se stejným vládcem"
- unite_canada_je_can_tt: "Má alespoň přátelské vztahy a vyšší HDP než sousední anglo-kanadská nebo franko-kanadská země se stejným vládcem"
- gbr_aus_relations_tt: "Má alespoň přátelské vztahy se dvěma australskými nebo maorskými závislými zeměmi"
- gbr_can_relations_tt: "Má alespoň přátelské vztahy se dvěma anglo-kanadskými nebo franko-kanadskými závislými zeměmi"
+ unite_australia_je_aus_tt: "Má alespoň přívětivé vztahy a vyšší HDP než sousední australská nebo maorská země se stejným vládcem"
+ unite_canada_je_can_tt: "Má alespoň přívětivé vztahy a vyšší HDP než sousední anglo-kanadská nebo franko-kanadská země se stejným vládcem" # todo: CHANGED (predtym: Má alespoň přátelské vztahy a vyšší HDP než sousední anglo-kanadská nebo franko-kanadská země se stejným vládcem)
+ gbr_aus_relations_tt: "Má alespoň přívětivé vztahy se dvěma australskými nebo maorskými závislými zeměmi" # todo: CHANGED (predtym: Má alespoň přátelské vztahy se dvěma australskými nebo maorskými závislými zeměmi)
+ gbr_can_relations_tt: "Má alespoň přívětivé vztahy se dvěma anglo-kanadskými nebo franko-kanadskými závislými zeměmi" # todo: CHANGED (predtym: Má alespoň přátelské vztahy se dvěma anglo-kanadskými nebo franko-kanadskými závislými zeměmi)
  opium_wars_fail_invalid_tt: "Zákaz opia bude pokračovat bez odporu."
  end_strike_tt: "Stávka skončí"
  strike_negotiate_tooltip: "Budeme muset prosadit [Concept('concept_law','zákon')] nebo rozšířit [Concept('concept_institution','instituce')] příznivou pro odbory"

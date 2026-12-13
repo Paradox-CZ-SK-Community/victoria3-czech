@@ -519,7 +519,11 @@
  pebrine_cure_tt: "Zjistili jsme, jak vyřešit epidemii #BOLD pébriny#!, buď vlastním výzkumem, nebo od jiné země"
  pebrine_cure_acquire_tt: "Byla objevena metoda, jak zmírnit epidemii #BOLD pébriny#! pomocí výnosu [GetDecreeType('decree_encourage_agricultural_industry').GetName]."
  pebrine_je_fail_tt: "[SCOPE.sCountry('pebrine_country_scope').GetAdjective] hedvábnický průmysl bude v dohledné době ochromen."
- modifier_pebrine_state_modifier: "Epidemie pébriny"
+ pebrine_map_country_tt: "[THIS.GetCountry.GetName] je zasažena #b $je_silkworm_diseases$#!" # todo: NEW TRANSLATION
+ pebrine_map_silk_tt: "[THIS.GetState.GetName] je stát produkující [GetGoods('silk').GetName]" # todo: NEW TRANSLATION
+ pebrine_map_epidemic_tt: "Ve státě [THIS.GetState.GetName] se šíří #b $modifier_pebrine_state_modifier$#!" # todo: NEW TRANSLATION
+ pebrine_map_decree_tt: "V tomto [Concept('concept_state','státě')] platí dekret #b $decree_encourage_agricultural_industry$#!" # todo: NEW TRANSLATION # todo: CONCEPT CASE
+ modifier_pebrine_state_modifier: "Ohnisko pébriny" # todo: CHANGED (predtym: Epidemie pébriny)
  modifier_pebrine_research_funds: "Financování výzkumu nemocí bource"
  modifier_art_silk_research_funds: "Výzkum syntetického hedvábí"
  modifier_art_silk_research: "Podpora průmyslníků"
@@ -1017,6 +1021,7 @@
  modifier_fast_party_work: "Rychlá stranická činnost"
  modifier_mass_party_work: "Masová stranická činnost"
  modifier_parties_supporting_sps: "Široká podpora stran"
+ modifier_single_party_consolidation: "Konsolidace strany" # todo: NEW TRANSLATION
  modifier_model_ig_in_system: "Vzoroví podporovatelé"
  modifier_fascist_repressed: "Fašismus potlačen"
  modifier_modernization_of_regime: "Modernizace režimu"
@@ -1056,6 +1061,21 @@
  single_party_state.7.f: "Oddíl 1:\nKromě postupu stanoveného ústavou mohou být zákony [ROOT.GetCountry.GetNameNoFormatting] přijímány také vládou [ROOT.GetCountry.GetNameNoFormatting].\n\nOddíl 2:\nZákony přijaté vládou [ROOT.GetCountry.GetNameNoFormatting] se mohou odchýlit od ústavy, pokud neovlivňují instituce [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')]. Práva [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] zůstávají nedotčena."
  single_party_state.7.a: "Pouze [SCOPE.sParty('fascist_party_scope').GetName] může zachránit [ROOT.GetCountry.GetName]!"
  single_party_state.7.b: "K čertu s následky, tohle není demokracie!"
+ single_party_state.8.t: "Stranický stát" # todo: NEW TRANSLATION
+ single_party_state.8.d: "Začal proces přeměny [ROOT.GetCountry.GetName] na [GetLawType('law_single_party_state').GetName]. Který ze zbývajících bloků v [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] bude určen jako jediná legální strana?" # todo: NEW TRANSLATION
+ single_party_state.8.f: "Úředník při pohledu na papír ucítil bolest v zápěstí. Všechno bylo v pořádku — každé slovo ověřil [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')], a teď už stačilo jen podepsat se a zaškrtnout správné políčko.\n\nPřesto mohl zapomenout vlastní jméno. Jakmile otočil stránku, všechno z ní mu vybledlo z paměti. Napsal na třetí stránku správné jméno a identifikační číslo? Nepřehlédl nějakou formalitu, kvůli níž by se jeho podpisem sám postavil mimo zákon?\n\nNadechl se a snažil se na nic nemyslet. Pak přeškrtl políčko perem." # todo: NEW TRANSLATION
+ single_party_state.8.a: "Strana [SCOPE.sParty('sps_agrarian_party').GetName]." # todo: NEW TRANSLATION
+ single_party_state.8.b: "Strana [SCOPE.sParty('sps_anarchist_party').GetName]." # todo: NEW TRANSLATION
+ single_party_state.8.c: "Strana [SCOPE.sParty('sps_communist_party').GetName]." # todo: NEW TRANSLATION
+ single_party_state.8.e: "Strana [SCOPE.sParty('sps_conservative_party').GetName]." # todo: NEW TRANSLATION
+ single_party_state.8.g: "Strana [SCOPE.sParty('sps_fascist_party').GetName]." # todo: NEW TRANSLATION
+ single_party_state.8.h: "Strana [SCOPE.sParty('sps_free_trade_party').GetName]." # todo: NEW TRANSLATION
+ single_party_state.8.i: "Strana [SCOPE.sParty('sps_liberal_party').GetName]." # todo: NEW TRANSLATION
+ single_party_state.8.j: "Strana [SCOPE.sParty('sps_military_party').GetName]." # todo: NEW TRANSLATION
+ single_party_state.8.k: "Strana [SCOPE.sParty('sps_radical_party').GetName]." # todo: NEW TRANSLATION
+ single_party_state.8.l: "Strana [SCOPE.sParty('sps_religious_party').GetName]." # todo: NEW TRANSLATION
+ single_party_state.8.m: "Strana [SCOPE.sParty('sps_socialist_party').GetName]." # todo: NEW TRANSLATION
+ set_government_party_as_only_legal_party_tt: "Vybraná [Concept('concept_party','strana')] [Concept('concept_in_government','ve vládě')] se stane jedinou legální [Concept('concept_party','stranou')] v [ROOT.GetCountry.GetAltAdjectiveNoFlag('L')]" # todo: CHANGED (predtym: Vybraná [Concept('concept_party','strana')] [Concept('concept_in_government','ve vládě')] se stane jedinou legální $conc)
  modifier_lenin_in_exile: "Lenin v exilu"
  modifier_lenin_harassed_by_spies: "Pronásledován policejními špiony"
  modifier_delescluze_in_exile: "Delescluze v exilu"

@@ -184,6 +184,9 @@
  PLAY_AS: "Změňte země aktivně ovládané hráčem z [COUNTRY.GetName] na [TARGET_COUNTRY.GetName]"
  PLAY_AS_FIRST: "Změňte hráčem ovládanou zemi z [COUNTRY.GetName] na [TARGET_COUNTRY.GetName]"
  PLAY_AS_THIRD: "Změňte hráčem ovládanou zemi z [COUNTRY.GetName] na [TARGET_COUNTRY.GetName]"
+ RENEGE_TREATY_PORTS_WITH: "Všechny smlouvy o [Concept('concept_treaty_port','smluvních přístavech')] s [TARGET_COUNTRY.GetAltAdjective('I')] se ruší a [TARGET_COUNTRY.GetName] si ponechává přístavy jako běžné území" # todo: CHANGED (predtym: Všechny smlouvy o [Concept('concept_treaty_port','smluvní přístav')] s [TARGET_COUNTRY.GetAltAdjective('I')] se ruší a [)
+ RENEGE_TREATY_PORTS_WITH_FIRST: "Všechny smlouvy o [Concept('concept_treaty_port','smluvních přístavech')] mezi [COUNTRY.GetAltAdjectiveNoFlag('I')] a [TARGET_COUNTRY.GetAltAdjective('I')] se ruší a [TARGET_COUNTRY.GetName] si ponechává přístavy jako běžné území" # todo: CHANGED (predtym: Všechny smlouvy o [Concept('concept_treaty_port','smluvní přístav')] mezi [COUNTRY.GetAltAdjectiveNoFlag('I')] a [TARGET)
+ RENEGE_TREATY_PORTS_WITH_THIRD: "Všechny smlouvy o [Concept('concept_treaty_port','smluvních přístavech')] mezi [COUNTRY.GetAltAdjective('I')] a [TARGET_COUNTRY.GetAltAdjective('I')] se ruší a [TARGET_COUNTRY.GetName] si ponechává přístavy jako běžné území" # todo: CHANGED (predtym: Všechny smlouvy o [Concept('concept_treaty_port','smluvní přístav')] mezi [COUNTRY.GetAltAdjective('I')] a [TARGET_COUNT)
  REMOVE_INITIATOR_BACKERS: "[COUNTRY.GetName] opouští [TARGET_DIPLOMATIC_PLAY.GetName]"
  REMOVE_TARGET_BACKERS: "[COUNTRY.GetName] opouští [TARGET_DIPLOMATIC_PLAY.GetName]"
  ADD_INITIATOR_BACKERS: "[COUNTRY.GetName] se připojuje k [TARGET_DIPLOMATIC_PLAY.GetName] na straně iniciátorů"
@@ -350,6 +353,9 @@
  ADD_JOURNAL_ENTRY: "Přidává #variable $JOURNAL_ENTRY_NAME$#! do deníku [COUNTRY.GetName|v]"
  ADD_JOURNAL_ENTRY_FIRST: "Přidává #variable $JOURNAL_ENTRY_NAME$#! do deníku [COUNTRY.GetNameNoFlag|v]"
  ADD_JOURNAL_ENTRY_THIRD: "Přidává #variable $JOURNAL_ENTRY_NAME$#! do deníku [COUNTRY.GetName|v]"
+ CONCLUDE_JOURNAL_ENTRY: "Dokončuje #variable $JOURNAL_ENTRY_NAME$#! v deníku [COUNTRY.GetAltAdjective('G')|v]" # todo: NEW TRANSLATION # todo: COUNTRY CASE
+ CONCLUDE_JOURNAL_ENTRY_FIRST: "Dokončuje #variable $JOURNAL_ENTRY_NAME$#! v deníku [COUNTRY.GetAltAdjectiveNoFlag('G')|v]" # todo: NEW TRANSLATION # todo: COUNTRY CASE
+ CONCLUDE_JOURNAL_ENTRY_THIRD: "Dokončuje #variable $JOURNAL_ENTRY_NAME$#! v deníku [COUNTRY.GetAltAdjective('G')|v]" # todo: NEW TRANSLATION # todo: COUNTRY CASE
  ADD_CONTEXTLESS_JOURNAL_ENTRY: "Aktivuje [JOURNAL_ENTRY_TYPE.GetName|v]"
  START_TUTORIAL_LESSON: "Začíná #variable $TUTORIAL_NAME$#! tutoriál"
  ADD_RULING_INTEREST_GROUP: "[INTEREST_GROUP.GetName] se stává součástí [Concept('concept_government','vlády')|l]" # todo: CONCEPT CASE
@@ -490,14 +496,15 @@
  POP_EFFECT_FILTER_RELIGION: "[Religion.GetName] "
  POP_EFFECT_FILTER_POP_TYPE: "[PopType.GetName] "
  POP_EFFECT_FILTER_STRATA: "[Localize('$STRATA|q$')] " # todo: CHANGED (predtym: [Localize('$STRATA$')])
- ADD_RADICALS: "$VALUE|-=1%$ z $FILTER_DESC$ se stávájí [Concept('concept_radical','radikály')|l]"
- ADD_RADICALS_FIRST: "$VALUE|-=1%$ z $FILTER_DESC$ v [COUNTRY.GetNameNoFlag] se stávají [Concept('concept_radical','radikály')|l]"
- ADD_RADICALS_THIRD: "$VALUE|-=1%$ z $FILTER_DESC$ v [COUNTRY.GetName] se stávájí [Concept('concept_radical','radikály')|l]"
- ADD_LOYALISTS: "$VALUE|+=1%$ z $FILTER_DESC$ se stávájí více [Concept('concept_loyalist','loajalisty')|l]"
- ADD_LOYALISTS_FIRST: "$VALUE|+=1%$ z $FILTER_DESC$ v [COUNTRY.GetNameNoFlag] se stávají více [Concept('concept_loyalist','loajalisty')|l]"
- ADD_LOYALISTS_THIRD: "$VALUE|+=1%$ z $FILTER_DESC$ v [COUNTRY.GetName] se stávájí [Concept('concept_loyalist','loajalisty')|l]"
- ADD_RADICALS_IN_STATE_THIRD: "$VALUE|-=1%$ z $FILTER_DESC$ ve [STATE.GetName] se stávájí [Concept('concept_loyalist','loajalisty')|l]"
- ADD_LOYALISTS_IN_STATE_THIRD: "$VALUE|+=1%$ $FILTER_DESC$ v [STATE.GetName] se stávají [Concept('concept_loyalist','loajalisty')|l]"
+ POP_LOYALTY_EFFECT_AFFECTED: " (@population!$AMOUNT|Kv$)" # todo: NEW TRANSLATION
+ ADD_RADICALS: "$VALUE|-=1%$$AFFECTED_DESC$ z $FILTER_DESC$ se stávají [Concept('concept_radical','radikály')|l]" # todo: CHANGED (predtym: $VALUE|-=1%$$AFFECTED_DESC$ z $FILTER_DESC$ se stávájí [Concept('concept_radical','radikály')|l])
+ ADD_RADICALS_FIRST: "$VALUE|-=1%$$AFFECTED_DESC$ z $FILTER_DESC$ v [COUNTRY.GetAltAdjectiveNoFlag('L')] se stávají [Concept('concept_radical','radikály')|l]" # todo: CHANGED (predtym: $VALUE|-=1%$ z $FILTER_DESC$ v [COUNTRY.GetNameNoFlag] se stávají [Concept('concept_radical','radikály')|l]) # todo: COUNTRY CASE
+ ADD_RADICALS_THIRD: "$VALUE|-=1%$$AFFECTED_DESC$ z $FILTER_DESC$ v [COUNTRY.GetAltAdjective('L')] se stávají [Concept('concept_radical','radikály')|l]" # todo: CHANGED (predtym: $VALUE|-=1%$$AFFECTED_DESC$ z $FILTER_DESC$ v [COUNTRY.GetAltAdjective('L')] se stávájí [Concept('concept_radical','radi)
+ ADD_LOYALISTS: "$VALUE|+=1%$$AFFECTED_DESC$ z $FILTER_DESC$ se stávají [Concept('concept_loyalist','loajalisty')|l]" # todo: CHANGED (predtym: $VALUE|+=1%$$AFFECTED_DESC$ z $FILTER_DESC$ se stávájí více [Concept('concept_loyalist','loajalisty')|l])
+ ADD_LOYALISTS_FIRST: "$VALUE|+=1%$$AFFECTED_DESC$ z $FILTER_DESC$ v [COUNTRY.GetAltAdjectiveNoFlag('L')] se stávají [Concept('concept_loyalist','loajalisty')|l]" # todo: CHANGED (predtym: $VALUE|+=1%$$AFFECTED_DESC$ z $FILTER_DESC$ v [COUNTRY.GetAltAdjectiveNoFlag('L')] se stávají více [Concept('concept_loy)
+ ADD_LOYALISTS_THIRD: "$VALUE|+=1%$$AFFECTED_DESC$ z $FILTER_DESC$ v [COUNTRY.GetAltAdjective('L')] se stávají [Concept('concept_loyalist','loajalisty')|l]" # todo: CHANGED (predtym: $VALUE|+=1%$$AFFECTED_DESC$ z $FILTER_DESC$ v [COUNTRY.GetAltAdjective('L')] se stávájí [Concept('concept_loyalist','loa)
+ ADD_RADICALS_IN_STATE_THIRD: "$VALUE|-=1%$$AFFECTED_DESC$ z $FILTER_DESC$ ve [STATE.GetName] se stávají [Concept('concept_radical','radikály')|l]" # todo: CHANGED (predtym: $VALUE|-=1%$$AFFECTED_DESC$ z $FILTER_DESC$ ve [STATE.GetName] se stávájí [Concept('concept_radical','radikálem')])
+ ADD_LOYALISTS_IN_STATE_THIRD: "$VALUE|+=1%$$AFFECTED_DESC$ z $FILTER_DESC$ v [STATE.GetName] se stávají [Concept('concept_loyalist','loajalisty')|l]" # todo: CHANGED (predtym: $VALUE|+=1%$$AFFECTED_DESC$ $FILTER_DESC$ v [STATE.GetName] se stávají [Concept('concept_loyalist','loajalisty')|l])
  KILL_POPULATION_PERCENT: "$VALUE|%v$ z $FILTER_DESC$ ztrácí životy"
  KILL_POPULATION_PERCENT_THIRD: "$VALUE|1%v$ z $FILTER_DESC$ v [COUNTRY.GetName] ztrácí životy"
  KILL_POPULATION_PERCENT_IN_STATE_THIRD: "$VALUE|1%v$ z $FILTER_DESC$ ve [STATE.GetName] ztrácí životy"
@@ -626,9 +633,9 @@
  COPY_LAWS: "Kopíruje zákony [TARGET_COUNTRY.GetName]"
  COPY_LAWS_FIRST: "[COUNTRY.GetNameNoFlag] kopíruje zákony [TARGET_COUNTRY.GetAltAdjective('G')]"
  COPY_LAWS_THIRD: "[COUNTRY.GetName] kopíruje zákony [TARGET_COUNTRY.GetAltAdjective('G')]"
- REGIME_CHANGE: "Uplatňuje [Concept('concept_regime_change','změna režimu')|l]"
- REGIME_CHANGE_FIRST: "[COUNTRY.GetNameNoFlag] uplatňuje [Concept('concept_regime_change','změna režimu')|l] na [TARGET_COUNTRY.GetAltAdjective('G')]"
- REGIME_CHANGE_THIRD: "[COUNTRY.GetName] uplatňuje [Concept('concept_regime_change','změna režimu')|l] na [TARGET_COUNTRY.GetAltAdjective('G')]"
+ REGIME_CHANGE: "Vynutí [Concept('concept_regime_change','změnu režimu')][ConcatIfNeitherEmpty('\n','$LAWS|q$')]" # todo: CHANGED (predtym: Uplatňuje [Concept('concept_regime_change','změna režimu')|l][ConcatIfNeitherEmpty('\n','$LAWS|q$')])
+ REGIME_CHANGE_FIRST: "[COUNTRY.GetNameNoFlag] vynutí [Concept('concept_regime_change','změnu režimu')] v [TARGET_COUNTRY.GetAltAdjective('L')][ConcatIfNeitherEmpty('\n','$LAWS|q$')]" # todo: CHANGED (predtym: [COUNTRY.GetNameNoFlag] uplatňuje [Concept('concept_regime_change','změna režimu')|l] na [TARGET_COUNTRY.GetAltAdjective)
+ REGIME_CHANGE_THIRD: "[COUNTRY.GetName] vynutí [Concept('concept_regime_change','změnu režimu')] v [TARGET_COUNTRY.GetAltAdjective('L')][ConcatIfNeitherEmpty('\n','$LAWS|q$')]" # todo: CHANGED (predtym: [COUNTRY.GetName] uplatňuje [Concept('concept_regime_change','změna režimu')|l] na [TARGET_COUNTRY.GetAltAdjective('G')])
  CREATE_POWER_BLOC_FIRST: "[Country.GetNameNoFlag] vytváří nový [Concept('concept_power_bloc','mocenský blok')|l]"
  CREATE_POWER_BLOC_THIRD: "[Country.GetName] vytváří nový [Concept('concept_power_bloc','mocenský blok')|l]"
  CREATE_POWER_BLOC: "Byl vytvořen nový [Concept('concept_power_bloc','mocenský blok')|l]"

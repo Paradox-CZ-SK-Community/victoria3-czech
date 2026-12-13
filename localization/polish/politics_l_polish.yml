@@ -141,7 +141,6 @@
  successfully_met_foreign_imposition_legitimacy: "[Concept('concept_enactment_of_laws','Uzákoněn')] vnucený zákon"
  agreeable_to_imposition: "Souhlasí s uložením zákona"
  impose_law_cooldown: "Nelze cílit na uložení zákonů"
- installed_regime: "Nainstalovaný režim"
  law_imposition_events.1.t: "[SCOPE.sC('foreign_imposition_country').GetNameNoFlag] ukládá [SCOPE.sLaw('foreign_imposition_law').GetName]"
  law_imposition_events.1.d: "[SCOPE.sC('foreign_imposition_country').GetNameNoFlag], v jejich roli jako naše [SCOPE.sC('foreign_imposition_country').GetSubjectOrPowerBlocHierarchyLabel(GetPlayer.Self)], vydali požadavek na reformu našeho [SCOPE.sLaw('foreign_imposition_law').GetGroup.GetName] směrem k [SCOPE.sLaw('foreign_imposition_law').GetName]."
  law_imposition_events.1.f: "„Nežádáme,“ začíná velvyslanec, jeho hlas se rozléhá velkou halou. „Pouze naznačujeme, pro dobro obou našich národů.“\n\nDokument sklouzne přes stůl, jehož důsledky jsou těžké jako olovo."
@@ -280,13 +279,13 @@
  IN_GOVERNMENT_ANARCHY: "„[Concept('concept_in_government','Ve vládě')]“ s aktivním [GetLawType('law_anarchy').GetName] [Concept('concept_law','zákonem')]" # todo: NEW TRANSLATION # todo: CONCEPT CASE
  UNOWNED_CLAIMS: "Neobsazené nároky" # todo: NEW TRANSLATION
  HEAVY_INDUSTRIES: "Těžký průmysl" # todo: NEW TRANSLATION
- HEAVY_INDUSTRIES_UNEMPLOYMENT: "Vysoká [Concept('concept_unemployment','nezaměstnanost')] s $bg_heavy_industry$" # todo: NEW TRANSLATION
+ HEAVY_INDUSTRIES_UNEMPLOYMENT: "Vysoká [Concept('concept_unemployed','nezaměstnanost')] s $bg_heavy_industry$" # todo: CHANGED (predtym: Vysoká [Concept('concept_unemployment','nezaměstnanost')] s $bg_heavy_industry$)
  POLLUTION: "[Concept('concept_generated_pollution','Vyprodukované znečištění')]" # todo: NEW TRANSLATION
  ARMED_FORCES_OR_PB_OR_LANDOWNERS: "$ig_armed_forces$, $ig_petty_bourgeoisie$, nebo $ig_landowners$" # todo: NEW TRANSLATION
  PB_OR_INDUSTRIALISTS_OR_INTELLIGENTSIA: "$ig_petty_bourgeoisie$, $ig_industrialists$, nebo $ig_intelligentsia$" # todo: NEW TRANSLATION
  CATHOLIC_OR_EX_CATHOLIC: "[GetReligion('catholic').GetName] nebo dříve $catholic$" # todo: NEW TRANSLATION
  IG_APPROVAL_W_TECHNOCRACY: "[Concept('concept_interest_group','Zájmová skupina')] [Concept('concept_approval','spokojenost')] s [GetLawType('law_technocracy').GetName] [Concept('concept_law','zákonem')]" # todo: NEW TRANSLATION # todo: CONCEPT CASE
- CONSTITUTIONAL_MONARCHY: "[GetLawType('law_monarchy').GetName] s [Concept('concept_election_voting_franchise','volebním právem')]" # todo: NEW TRANSLATION # todo: CONCEPT CASE
+ CONSTITUTIONAL_MONARCHY: "[GetLawType('law_monarchy').GetName] s [Concept('concept_election', 'volebním právem')]" # todo: CHANGED (predtym: [GetLawType('law_monarchy').GetName] s [Concept('concept_election_voting_franchise','volebním právem')])
  PRACTISING_POSITIVISTS: "Praktikující pozitivisté" # todo: NEW TRANSLATION
  POSITIVIST_OFFICERS: "Pozitivistická vojenská věda" # todo: NEW TRANSLATION
  COMPLETED_POSITIVIST_MOVEMENT: "Dokončeno #v $je_positivist_movement$#! [Concept('concept_journal_entry','záznam v deníku')]" # todo: NEW TRANSLATION
@@ -299,7 +298,7 @@
  NEW_REPUBLIC_JE: "#v $je_new_republic$#!" # todo: NEW TRANSLATION
  MONARCHY_LAW: "[GetLawType('law_monarchy').GetName] nebo [GetLawType('law_social_monarchy').GetName] [Concept('concept_law','zákon')]" # todo: NEW TRANSLATION
  NO_MONARCHY_LAW: "Bez aktivního [GetLawType('law_monarchy').GetName] nebo [GetLawType('law_social_monarchy').GetName] [Concept('concept_law','zákona')]" # todo: NEW TRANSLATION # todo: CONCEPT CASE
- IG_APPROVAL_W_DEMOCRACY: "[Concept('concept_interest_group','Zájmová skupina')] [Concept('concept_approval','spokojenost')] s [Concept('concept_election_voting_franchise','volebním právem')]" # todo: NEW TRANSLATION # todo: CONCEPT CASE
+ IG_APPROVAL_W_DEMOCRACY: "[Concept('concept_interest_group','Zájmová skupina')] [Concept('concept_approval','spokojenost')] s [Concept('concept_election', 'volebním právem')]" # todo: CHANGED (predtym: [Concept('concept_interest_group','Zájmová skupina')] [Concept('concept_approval','spokojenost')] s [Concept('concept_el)
  POR_INCREASED_REGENERATOR_CHANCE: "Aktivní nebo dokončeno #v $je_portugal_regeneration$#! [Concept('concept_journal_entry','záznam v deníku')]" # todo: NEW TRANSLATION
  DEVOUT_OR_LANDOWNERS: "$ig_devout$ nebo $ig_landowners$" # todo: NEW TRANSLATION
  UNHAPPY_WITH_NON_CARLIST_MONARCHY: "[Concept('concept_approval','Spokojenost')] pod #v 0#! s [GetLawType('law_monarchy').GetName], která není [GetIdeology('ideology_carlist').GetName]" # todo: NEW TRANSLATION

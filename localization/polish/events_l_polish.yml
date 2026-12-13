@@ -472,16 +472,17 @@
  civil_war_events.1.a: "Anektujte zemi"
  civil_war_events.1.b: "Nechte je být"
  treaty_port_inheritance_events.1.t: "Děděná koncese" # todo: NEW TRANSLATION
- treaty_port_inheritance_events.1.d: "Poté, co byl starý režim odstraněn, přešly do naší správy přístavy, které dříve udělil [SCOPE.sC('target_country').GetName]. Jejich obchodníci stále vyvěšují cizí vlajku nad našimi přístavy na základě dohod, které jsme nikdy nepodepsali. Můžeme ctít to, co jsme zdědili, nebo cizince vyhnat a znovu získat tyto přístavy pro [ROOT.GetCountry.GetName]." # todo: NEW TRANSLATION
+ treaty_port_inheritance_events.1.d: "Země, které jsme získali, s sebou přinesly staré závazky: koncesní přístavy udělené [SCOPE.sC('target_country').GetAltAdjective('D')] na základě dohod, které jsme nikdy nepodepsali. Jejich obchodníci stále vyvěšují cizí vlajku nad těmito přístavy a volně obchodují na našich trzích. Můžeme ctít to, co jsme zdědili, nebo odvolat koncese a nenechat cizincům nic než půdu, na které stojí." # todo: CHANGED (predtym: Země, které jsme získali, s sebou přinesly staré závazky: koncesní přístavy udělené [SCOPE.sC('target_country').GetName])
  treaty_port_inheritance_events.1.f: "„Inkoust dávno zaschnul, ještě než jsme se chopili moci, přesto jsou řetězy, které vytvořil, nyní naše — nosit je nebo je zlomit.“" # todo: NEW TRANSLATION
  treaty_port_inheritance_events.1.a: "Dodržet dohody" # todo: NEW TRANSLATION
- treaty_port_inheritance_events.1.b: "Znovu získat naše přístavy" # todo: NEW TRANSLATION
+ treaty_port_inheritance_events.1.a_tt: "[SCOPE.sC('target_country').GetName] si zachová svůj [Concept('concept_treaty_port','smluvní přístav')] v [SCOPE.sState('inherited_treaty_port').GetName]" # todo: NEW TRANSLATION # todo: CONCEPT CASE
+ treaty_port_inheritance_events.1.b: "Odvolat koncese" # todo: CHANGED (predtym: Znovu získat naše přístavy)
  treaty_port_inheritance_events.2.t: "Koncesím vyhověno" # todo: NEW TRANSLATION
  treaty_port_inheritance_events.2.d: "V zemích kolem našich koncesních přístavů došlo k převratu. Po pádu předchozího režimu se [SCOPE.sC('new_host').GetName] rozhodlo ctít dohody uzavřené těmi, kdo byli před ním. Naši obchodníci mohou nadále vyvěšovat naši vlajku nad jejich přístavy." # todo: NEW TRANSLATION
  treaty_port_inheritance_events.2.f: "„Noví pánové, přesto ta samá stará dohoda. Jak příjemně rozumné.“" # todo: NEW TRANSLATION
  treaty_port_inheritance_events.2.a: "Moudré rozhodnutí" # todo: NEW TRANSLATION
  treaty_port_inheritance_events.3.t: "Zrušení koncesí" # todo: NEW TRANSLATION
- treaty_port_inheritance_events.3.d: "V zemích kolem našich koncesních přístavů došlo k převratu. Po pádu předchozího režimu [SCOPE.sC('new_host').GetName] vypověděl dohody uzavřené těmi, kdo byli před ním. Naše přístavy byly zabrány a naši obchodníci vyhozeni do ulic. Tato urážka nebude brzy zapomenuta." # todo: NEW TRANSLATION
+ treaty_port_inheritance_events.3.d: "V zemích kolem našich koncesních přístavů došlo k převratu. Po pádu předchozího režimu [SCOPE.sC('new_host').GetName] vypověděl dohody uzavřené těmi, kdo byli před ním. Naše vlajka stále vlaje nad přístavy, ale už našim obchodníkům neposkytují oporu na jejich trzích. Tato urážka nebude brzy zapomenuta." # todo: CHANGED (predtym: V zemích kolem našich koncesních přístavů došlo k převratu. Po pádu předchozího režimu [SCOPE.sC('new_host').GetName] vy)
  treaty_port_inheritance_events.3.f: "„Chtějí nám odepřít to, co bylo slíbeno těmi, kteří tu byli dříve. Ať si pamatují, že naše děla mají dlouhou paměť.“" # todo: NEW TRANSLATION
  treaty_port_inheritance_events.3.a: "Neslýchané!" # todo: NEW TRANSLATION
  diplomatic_events.1.t: "Porušení suverenity"

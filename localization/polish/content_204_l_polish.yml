@@ -467,7 +467,6 @@
  populism_progress_from_movement_support_tt: "[Concept('concept_political_movement_support','Podpora politického hnutí')] [Concept('concept_political_movement','politická hnutí')] s ideologiemi [GetIdeology('ideology_modernizer').GetName], [GetIdeology('ideology_liberal').GetName] a [GetIdeology('ideology_positivist').GetName]" # todo: CONCEPT CASE
  populism_progress_from_movement_activism_tt: "[Concept('concept_activism','Aktivismus hnutí')] [Concept('concept_political_movement','politická hnutí')] s ideologiemi [GetIdeology('ideology_modernizer').GetName], [GetIdeology('ideology_liberal').GetName] a [GetIdeology('ideology_positivist').GetName]" # todo: CONCEPT CASE
  populism_progress_from_pb_tt: "[Concept('concept_clout','Politický vliv')] #v $ig_petty_bourgeoisie$#!"
- populism_progress_from_laws_tt: "[Concept('concept_institution','Instituce')] #bold policie#! a #bold vnitřních záležitostí#!"
  populism_progress_from_events_tt: "$EVENTS_AND_OTHER_EFFECTS$" # todo: CHANGED (predtym: události a další účinky)
  change_misc_populism_drift_1_down_tt: "Měsíční postup #variable Populistických nepokojů#! bude #bold snížen#! o #bold 1#!"
  change_misc_populism_drift_2_down_tt: "Měsíční postup #variable Populistických nepokojů#! bude #bold snížen#! o #bold 2#!"
@@ -656,9 +655,9 @@
  communism.10.f: "„...rozvoj moderního průmyslu tedy pod nohama buržoazie podřezává samotný základ, na němž buržoazie vyrábí a přivlastňuje si výrobky. Buržoazie tak vyrábí především své vlastní hrobaře. Její pád i vítězství proletariátu jsou stejně nevyhnutelné.“" #- The Communist Manifesto
  communism.10.a: "Blíží se bouře."
  communism.10.b: "Svět bude jednou svobodný."
- communism_var_tick_05_tt: "#bold Socialistické#! nepokoje se budou každý měsíc #bold zvyšovat#! o #variable 0,5#!"
- communism_10_b_option_tt: "[concept_interest_group] [concept_in_government] je typu $ig_trade_unions$ nebo má [concept_leader] s [concept_ideology] $ideology_socialist$" # todo: NEW TRANSLATION
- communism_10_b_option_not_tt: "Žádný [concept_interest_group] [concept_in_government] není typu $ig_trade_unions$ ani nemá [concept_leader] s [concept_ideology] $ideology_socialist$" # todo: NEW TRANSLATION
+ communism_var_tick_025_tt: "#bold Socialistické#! nepokoje se budou každý měsíc #bold zvyšovat#! o #variable 0.25#!" # todo: NEW TRANSLATION
+ communism_10_b_option_tt: "Některá [Concept('concept_interest_group','zájmová skupina')], která není [Concept('concept_marginalized','marginalizovaná')], je typu $ig_trade_unions$ nebo má [Concept('concept_leader','vůdce')] s [Concept('concept_ideology','ideologií')] $ideology_socialist$" # todo: CHANGED (predtym: Ne[Concept('concept_marginalized','marginalizována')] [Concept('concept_interest_group','zájmové skupiny')] je typu $ig_)
+ communism_10_b_option_not_tt: "Žádná [Concept('concept_interest_group','zájmová skupina')], která není [Concept('concept_marginalized','marginalizovaná')], není typu $ig_trade_unions$ ani nemá [Concept('concept_leader','vůdce')] s [Concept('concept_ideology','ideologií')] $ideology_socialist$" # todo: CHANGED (predtym: Žádný ne[Concept('concept_marginalized','marginalizována')] [Concept('concept_interest_group','zájmové skupiny')] není t)
  communism.11.t: "Protipožární pás"
  communism.11.d: "Ať už díky důvěře našeho lidu, nebo obuškům našich vojáků, [ROOT.GetCountry.GetName] vyšla nezlomena z vlny socialistické agitace, která ji ohrožovala."
  communism.11.f: "Stále občas vídali pamflety - zetlelé papírové mrtvoly uvězněné ve stokách, obalené sazemi a blátem, s výrazným červeným a černým inkoustem odřeným drsnými kameny a ještě drsnějšími kroky. Policie se neobtěžovala je sbírat, protože je považovala za urážku svých rukavic - nebo si snad uvědomovala, že jejich padlé zbytky působí jako silnější prohlášení než jejich úplné zmizení."

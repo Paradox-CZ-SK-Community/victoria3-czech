@@ -479,13 +479,13 @@
  je_unite_the_principalities_no_other_romanians_tt: "Neexistují žádné další #bold rumunské#! země ke sjednocení."
  je_unite_the_principalities_romania_is_real_tt: "#bold Rumunsko#! již vzniklo."
  je_unite_the_principalities_already_united_tt: "#bold Spojená knížectví#! ještě nebyla vytvořena." # todo: NEW TRANSLATION
- je_unite_the_principalities_amicable_or_better_relations_tt: "[SCOPE.GetRootScope.GetCountry.GetName] má #bold přátelské#! nebo lepší vztahy s jinou #bold rumunskou#! zemí a obě jsou buď nezávislé, nebo pod stejným vládcem."
+ je_unite_the_principalities_amicable_or_better_relations_tt: "[SCOPE.GetRootScope.GetCountry.GetName] má #bold přívětivé#! nebo lepší vztahy s jinou #bold rumunskou#! zemí a obě jsou buď nezávislé, nebo pod stejným vládcem." # todo: CHANGED (predtym: [SCOPE.GetRootScope.GetCountry.GetName] má bold přátelské ! nebo lepší vztahy s jinou bold rumunskou ! zemí a obě jsou b)
  je_all_for_one: "Všichni za jednoho"
  je_all_for_one_reason: "Společně jsme silnější. Musíme udržet naši křehkou unii a proměnit ji v jednotné Rumunsko."
  je_all_for_one_goal: "Udržet unii knížectví po dobu 10 let"
  je_south_bessarabian_retrocession_button: "Navrácení jižní Besarábie"
  je_south_bessarabian_retrocession_button_desc: "Moldavsko kdysi ovládalo území s přístupem k moři. Znovuzískání tohoto území by nám umožnilo zapojit se do obchodu na Černém moři."
- je_south_bessarabian_retrocession_button_tt1: "[SCOPE.GetRootScope.GetCountry.GetName] musí mít #bold přátelské#! vztahy s [Concept('concept_great_power','velmocí')], která #bold nevlastní#! #bold Besarábii#!." # todo: CONCEPT CASE
+ je_south_bessarabian_retrocession_button_tt1: "[SCOPE.GetRootScope.GetCountry.GetName] musí mít #bold přívětivé#! vztahy s [Concept('concept_great_power','velmocí')], která #bold nevlastní#! #bold Besarábii#!." # todo: CHANGED (predtym: [SCOPE.GetRootScope.GetCountry.GetName] musí mít bold přátelské ! vztahy s [Concept('concept_great_power','velmocí')], k)
  je_south_bessarabian_retrocession_button_tt2: "#bold Besarábie#! musí být pod kontrolou země, která má #bold pozitivní#! vztahy s [SCOPE.GetRootScope.GetCountry.GetAltAdjective('I')]." # todo: CONCEPT CASE
  je_marea_unire_button: "Marea Unire"
  je_marea_unire_button_desc: "Velké sjednocení všech rumunských národů vyžaduje nejen sjednocení podunajských knížectví, ale i všech rumunských zemí — včetně Transylvánie."
@@ -592,11 +592,11 @@
  saf_struggle_for_the_highveld_griqua_confederation_tt: "Bude dostupná možnost konfederace s griquskými státy, #n ale přidání Búrů jako primární kultury bude nemožné.#!"
  highveld_offer_boer_confederation_button: "Nabídnout konfederaci [SCOPE.sCulture('boer_culture').GetName]"
  highveld_offer_boer_confederation_button_desc: "Můžeme nabídnout konfederaci slabšímu sousednímu búrskému státu a připojit ho."
- highveld_offer_boer_confederation_tt: "Mít alespoň přátelské vztahy a vyšší HDP než sousední búrská země, která je buď\n$EFFECT_LIST_BULLET$nezávislá\n$EFFECT_LIST_BULLET$závislou zemí [ROOT.GetCountry.GetName]\n$EFFECT_LIST_BULLET$sdílí stejného vládce jako [ROOT.GetCountry.GetNameNoFlag]"
+ highveld_offer_boer_confederation_tt: "Mít alespoň přívětivé vztahy a vyšší HDP než sousední búrská země, která je buď\n$EFFECT_LIST_BULLET$nezávislá\n$EFFECT_LIST_BULLET$závislou zemí [ROOT.GetCountry.GetName]\n$EFFECT_LIST_BULLET$sdílí stejného vládce jako [ROOT.GetCountry.GetNameNoFlag]" # todo: CHANGED (predtym: Mít alespoň přátelské vztahy a vyšší HDP než sousední búrská země, která je buď\n$EFFECT_LIST_BULLET$nezávislá\n$EFFECT_)
  highveld_offer_boer_confederation_effect_tt: "[ROOT.GetCountry.GetNameNoFlag] anektuje sousední zemi [SCOPE.sCulture('boer_culture').GetName]"
  highveld_offer_griqua_confederation_button: "Nabídnout konfederaci [SCOPE.sCulture('griqua_culture').GetName]"
  highveld_offer_griqua_confederation_button_desc: "Můžeme nabídnout konfederaci slabšímu sousednímu griquskému státu a připojit ho."
- highveld_offer_griqua_confederation_tt: "Mít alespoň přátelské vztahy a vyšší [Concept('concept_gdp','hrubý domácí produkt')] než sousední griquská země, která je buď nezávislá, závislou zemí [ROOT.GetCountry.GetName], nebo sdílí stejného vládce jako [ROOT.GetCountry.GetNameNoFlag]"
+ highveld_offer_griqua_confederation_tt: "Mít alespoň přívětivé vztahy a vyšší [Concept('concept_gdp','hrubý domácí produkt')] než sousední griquská země, která je buď nezávislá, závislou zemí [ROOT.GetCountry.GetName], nebo sdílí stejného vládce jako [ROOT.GetCountry.GetNameNoFlag]" # todo: CHANGED (predtym: Mít alespoň přátelské vztahy a vyšší [Concept('concept_gdp','hrubý domácí produkt')] než sousední griquská země, která j)
  highveld_offer_griqua_confederation_effect_tt: "[ROOT.GetCountry.GetNameNoFlag] anektuje sousední zemi [SCOPE.sCulture('griqua_culture').GetName]"
  struggle_for_the_highveld.1.t: "Bitva u Vegkopu"
  struggle_for_the_highveld.1.d: "Silně ozbrojená skupina búrských trekkerů úspěšně odrazila rozsáhlý nájezd [SCOPE.sCountry('ndebele').GetAdjective] #italic amabutho#! a vážně tak oslabila jejich moc. Poté, co byla nadvláda [SCOPE.sCountry('ndebele').GetAdjectiveNoFormatting] touto porážkou otřesena, jejich král [SCOPE.sCharacter('mzilikazi').GetFirstName] nařídil stažení z oblasti [SCOPE.sStateRegion('transvaal_region').GetName] a přesun celého národa na sever."

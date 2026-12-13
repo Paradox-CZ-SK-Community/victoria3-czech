@@ -184,7 +184,6 @@
  je_springtime_of_the_peoples_tt_3: "Při dokončení s #ITALIC vítězstvím revoluce:#!\nSpustí událost #variable $peoples_springtime.7.t$#!"
  je_springtime_of_the_peoples_tt_4: "Při dokončení s #ITALIC vítězstvím reakce:#!\nSpustí událost #variable $peoples_springtime.8.t$#!"
  springtime_of_the_peoples_timer_tt: "Následující platilo po #b 12#! po sobě jdoucích měsíců (aktuálně #v [ROOT.GetCountry.MakeScope.Var('springtime_timer_var').GetValue]#!):"
- springtime_of_the_peoples_timer_dummy_tt: "Následující platilo po #b 12#! po sobě jdoucích měsíců:"
  je_suffragists: "Výzva k volebnímu právu žen"
  je_suffragists_reason: "Vzestup sufražistického hnutí, které volá po rozšíření volebního práva na způsobilé občanky, se stal výrazným rysem současné politické scény."
  suffragist_events.9.t: "Hlasy pro ženy"
@@ -588,6 +587,7 @@
  slave_owner_paranoia_events.3.f: "„Ach, vy považujete [SCOPE.sCharacter('visiting_abolitionist_scope').GetHerHim] za ‚umírněného‘? Slyšeli jste [SCOPE.sCharacter('visiting_abolitionist_scope').GetHerHim] mluvit? [SCOPE.sCharacter('visiting_abolitionist_scope').GetSheHe|U] možná otevřeně nemluví o tom, že by otroci měli povstat proti svým pánům, ale v každém projevu je obžaloba samotné instituce a každého, kdo ji podporuje, tak přísná, že je těžké si představit, že by posluchač sympatizující s touto věcí dospěl k jinému závěru. Otroci možná nesmějí poslouchat, ale i pouhá zpráva, že se zde takové projevy konají, jim dodá odvahu. Je to jen otázka času, pamatujte na má slova.“"
  slave_owner_paranoia_events.3.a: "Opodstatněné obavy. [SCOPE.sCharacter('visiting_abolitionist_scope').GetLastName] je potížista."
  slave_owner_paranoia_events.3.b: "Mluvit o svobodě a spravedlnosti musí být vždy povoleno."
+ slave_owner_paranoid_completion_tt: "Hnutí [SCOPE.sPoliticalMovement('slave_revolt_movement_scope').GetName] už není aktivním [Concept('concept_political_movement','politickým hnutím')]" # todo: NEW TRANSLATION # todo: CONCEPT CASE
  refused_slave_reprisals: "Odmítnuté represe za otrocké spiknutí"
  refused_attacking_hidden_communities: "Odmítnutý útok na skryté komunity"
  abolitionist_influence: "Abolicionistický vliv"
