@@ -164,14 +164,14 @@
  custom_ship_lucy_ann: "Lucy Ann"
  custom_ship_astro: "Astro"
  brazilian_minors.1.t: "Gaučský pokřik"
- brazilian_minors.1.d: "Vítězství! Naše statečné jednotky nejenže porazily [SCOPE.sCountry('brazil_scope').GetAdjective] „caramurus“ na bojišti, ale také osvobodily naše [SCOPE.sCulture('sulista_culture_scope').GetName] bratry v [SCOPE.sCountry('santa_catarina_scope').GetAltAdjective('L')] z ubohého jha [SCOPE.sCountry('brazil_scope').GetCapital.GetName]." # todo: CONCEPT CASE
+ brazilian_minors.1.d: "Vítězství! Naše statečné jednotky nejenže porazily [SCOPE.sCountry('brazil_scope').GetAdjective] „caramurus“ na bojišti, ale také osvobodily naše [SCOPE.sCulture('sulista_culture_scope').GetAltName('adj_ee')|l] bratry v [SCOPE.sCountry('santa_catarina_scope').GetAltAdjective('L')] z ubohého jha [SCOPE.sCountry('brazil_scope').GetCapital.GetName]." # todo: CHANGED (predtym: Vítězství! Naše statečné jednotky nejenže porazily [SCOPE.sCountry('brazil_scope').GetAdjective] „caramurus“ na bojišti,)
  brazilian_minors.1.f: "Mezi trofejemi a suvenýry získanými v bitvě spatřil v blátě ležet pár hadrových panenek. Kapitán si k nim klekl.\nKdyž je otočil, poznal jejich podobu: muži rodu Bragança. Ti, komu patřily, byli už dávno pryč. Hodil je do nejbližšího ohně za jásotu svých mužů."
  brazilian_minors.1.a: "Ať žije „Svobodná a nezávislá“ republika Catarinense!"
  brazilian_minors.1.b: "Zasloužili si svobodu stejně jako my."
  brazilian_minors.1.c: "Současná situace bohužel nepřipouští idealismus."
  brazilian_minors.1.e: "Vpřed, do [SCOPE.sState('santa_catarina_state_scope').GetCityHubName]!"
  brazilian_minors.2.t: "Potlačení Cabanagemu"
- brazilian_minors.2.d: "Navzdory kapitulaci hlavní cabanské vlády v [SCOPE.sState('para_state_scope').GetCityHubName] pokračuje bezpočet povstalců v odporu proti naší vládě proti proudu. [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFlag] armáda, zocelená lety brutálních bojů, zaujala mimořádně tvrdý postoj vůči povstaleckým skupinám, tvořeným především svobodnými bojovníky [SCOPE.sCulture('afro_brazilian_culture_scope').GetName] a [SCOPE.sCulture('amazonian_culture_scope').GetName]."
+ brazilian_minors.2.d: "Navzdory kapitulaci hlavní cabanské vlády v [SCOPE.sState('para_state_scope').GetCityHubName] pokračuje bezpočet povstalců v odporu proti naší vládě proti proudu. [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFlag] armáda, zocelená lety brutálních bojů, zaujala mimořádně tvrdý postoj vůči povstaleckým skupinám, tvořeným především svobodnými [SCOPE.sCulture('afro_brazilian_culture_scope').GetAltName('adj_yymi')|l] a [SCOPE.sCulture('amazonian_culture_scope').GetAltName('adj_yymi')|l] bojovníky." # todo: CHANGED (predtym: Navzdory kapitulaci hlavní cabanské vlády v [SCOPE.sState('para_state_scope').GetCityHubName] pokračuje bezpočet povstal)
  brazilian_minors.2.f: "„Muži! Nemusím vám říkat, jak velké vítězství to je.\nAle sny vašich krásných žen a milovaných dětí musí počkat. Povstalec uprchl proti proudu a bude bojovat, dokud ho stáří nepřipraví o sílu. Naše nové rozkazy jsou jasné:\npokud se skryjí za stromy, spálíme je.\nPokud se ukryjí za vysokými zdmi bez opory, navršíme jejich mrtvé a vyšplháme po nich.\n\nNenechte kámen na kameni, trávu nepošlapanou. Ve jménu Boha a rodu Bragança, vpřed!„"
  brazilian_minors.2.a: "Žádné slitování se zrádci. Spalte tu chátru."
  crushing_the_cabaganem_modifier: "Vyčištění Amazonie"
@@ -248,7 +248,7 @@
  harbingers_of_order_modifier: "Předzvěsti řádu"
  heralds_of_progress_modifier: "Hlasatelé pokroku"
  amazonas.8.t: "Krok za krokem"
- amazonas.8.d: "Kaučukoví baroni, místní úřady i část [SCOPE.gsInterestGroup('devout_scope').GetAltName('G')] se neshodují na tom, jak nejlépe formovat [SCOPE.sCulture('amazonian_culture_scope').GetName] obyvatelstvo v [SCOPE.sState('amazon_indian_exploitation_state').GetName]. Každý argument je však zakořeněn ve vlastním zájmu." # todo: NAME CASE
+ amazonas.8.d: "Baroni obchodu s [SCOPE.sGoods('rubber_scope').GetAltName('adj_I')|l], místní úřady i část [SCOPE.gsInterestGroup('devout_scope').GetAltName('G')] se neshodují na tom, jak nejlépe formovat [SCOPE.sCulture('amazonian_culture_scope').GetAltName('adj_ee')|l] obyvatelstvo v [SCOPE.sState('amazon_indian_exploitation_state').GetName]. Každý argument je však zakořeněn ve vlastním zájmu." # todo: CHANGED (predtym: Kaučukoví baroni, místní úřady i část [SCOPE.gsInterestGroup('devout_scope').GetAltName('G')] se neshodují na tom, jak n)
  amazonas.8.f: "Ruce jejího muže i syna byly zčervenalé. Kněží a jeptišky bili chlapce holí za tanec v chodbách a vyprávění starých příběhů. Dozorcové patrona věřili, že muž falšoval kaučuk, který sbíral. Pokud by je muži s biči neudřeli k smrti, pomyslela si, pak by jim muži jediného Boha zničili duši."
  amazonas.8.a: "Vzdělání je rozptýlení, jejich ruce jsou určeny k práci, ne k psaní."
  amazonas.8.b: "Ještě z nich uděláme [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFormatting]y."

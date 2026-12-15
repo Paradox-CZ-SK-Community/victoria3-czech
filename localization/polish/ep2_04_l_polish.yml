@@ -704,7 +704,7 @@
  mikasa_es_su_casa_tt: "Má [Concept('concept_treaty','smlouva')] typu $ship_transfer$ pro $ship_type_pre_dreadnought$ se [Concept('concept_country','zeměmi')] s [Concept('concept_primary_cultures','primárními kulturami')] #v $language_hispanophone$#!" # todo: CONCEPT CASE
  four_gold_mines_in_hokkaido_tt: "Má #v 4#! [Concept('concept_building_level','úrovně')] budovy $building_gold_mine$ v [GetStateRegion('STATE_HOKKAIDO').GetName]"
  all_has_unnecessary_promotion_tt: "Alespoň #v 7#! [Concept('concept_interest_group','zájmové skupiny')] v [ROOT.GetCountry.GetName] mají #v $unnecessary_promotion$#!" # todo: CHANGED
- is_france_or_spain_tt: "Má [Concept('concept_primary_cultures','primární kultury')] [GetCulture('french').GetName] nebo [GetCulture('spanish').GetName]"
+ is_france_or_spain_tt: "Má [GetCulture('french').GetAltName('adj_ou_cz')|l] nebo [GetCulture('spanish').GetAltName('adj_ou_cz')|l] [Concept('concept_primary_cultures','primární kulturu')]" # todo: CHANGED (predtym: Má [Concept('concept_primary_cultures','primární kultury')] [GetCulture('french').GetName] nebo [GetCulture('spanish').G)
  is_producing_3_prestige_goods_tt: "#v 3#! [ROOT.GetCountry.GetAdjective] [Concept('concept_company','společnosti')] vyrábějí [Concept('concept_prestige_good','prestižní zboží')]"
  achievement_knock_knock_tt: "Vynutila si [Concept('concept_treaty','smlouvu')] s jinou [Concept('concept_country','zemí')] hrozbou [Concept('concept_naval_hostilities','námořním nepřátelstvím')]" # todo: CONCEPT CASE
  jap_abolish_edo_system: "$je_end_edo_system_button_name$" # todo: NEW TRANSLATION

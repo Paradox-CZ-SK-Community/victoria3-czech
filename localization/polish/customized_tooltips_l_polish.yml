@@ -267,8 +267,8 @@
  DATA_COUNTRY_NAME_TOOLTIP_SUBJECT_ENTRY: "[COUNTRY.GetName] ([Country.GetSubjectTypeName])"
  DATA_COUNTRY_NAME_TOOLTIP_MORE_SUBJECTS: "#tooltippable #tooltip:$BREAKDOWN_TAG$ ... a #v $NUM_SUBJECTS$#! více subjektů#!#!"
  DATA_COUNTRY_NAME_TOOLTIP_ALL_SUBJECTS: "#header [Concept('concept_subject','Závislé země')] z [Country.GetName]#!\n$TOOLTIP_DELIMITER$\n$FULL_DESC$"
- CULTURAL_COMMUNITY_NAME: "[CulturalCommunity.GetCulture.GetName] v [CulturalCommunity.GetState.GetName]"
- DATA_CULTURAL_COMMUNITY_NAME_TOOLTIP: "[CulturalCommunity.GetCulture.GetStatePopulation(CulturalCommunity.GetState.Self)|vD] [CulturalCommunity.GetCulture.GetName] [Concept('concept_pop','populace')] žijící v [CulturalCommunity.GetState.GetName][AddLocalizationIf(NotZero_CFixedPoint(CulturalCommunity.GetLocalAcceptanceDifference), 'CULTURAL_COMMUNITY_LOCAL_ACCEPTANCE')]"
+ CULTURAL_COMMUNITY_NAME: "[CulturalCommunity.GetCulture.GetAltName('adj_aa')] komunita v [CulturalCommunity.GetState.GetName]" # todo: CHANGED (predtym: [CulturalCommunity.GetCulture.GetName] v [CulturalCommunity.GetState.GetName])
+ DATA_CULTURAL_COMMUNITY_NAME_TOOLTIP: "[CulturalCommunity.GetCulture.GetStatePopulation(CulturalCommunity.GetState.Self)|vD] [CulturalCommunity.GetCulture.GetAltName('adj_ee')|l] [Concept('concept_pop','populace')] žijící v [CulturalCommunity.GetState.GetName][AddLocalizationIf(NotZero_CFixedPoint(CulturalCommunity.GetLocalAcceptanceDifference), 'CULTURAL_COMMUNITY_LOCAL_ACCEPTANCE')]" # todo: CHANGED (predtym: [CulturalCommunity.GetCulture.GetStatePopulation(CulturalCommunity.GetState.Self)|vD] [CulturalCommunity.GetCulture.GetN)
  CULTURAL_COMMUNITY_LOCAL_ACCEPTANCE: "\n\n$CULTURAL_COMMUNITY_ACCEPTANCE_DESC_HEADER$\n   #indent_newline:3 [CulturalCommunity.GetLocalAcceptanceDifferenceDesc]#!"
  CULTURAL_COMMUNITY_ACCEPTANCE_DESC_HEADER: "Místní modifikátor [Concept('concept_acceptance','přijetí')]: [CulturalCommunity.GetLocalAcceptanceDifference|+=0]"
  CULTURAL_COMMUNITY_DECAYING_ACCEPTANCE_DELTA_DESC: "$VALUE|0+=$ z Kulturní integrace (bude klesat na 0 za $TIME|v$)"
@@ -433,7 +433,7 @@
  CULTURE_TT_MIGRATION_TARGETS: "[Concept('concept_migration_target','Cíl migrace')]: [Culture.GetMigrationTargetsDesc]"
  CULTURE_TT_TURMOIL: "[Concept('concept_turmoil','Nepokoje')]: #variable [GetPlayer.CalcCulturalTurmoil( Culture.Self )|-0%]#!"
  CULTURE_TT_TURMOIL_WORLDWIDE: "Celosvětový [Concept('concept_turmoil','nepokoje')]: #variable [Culture.GetTurmoil|-0%]#!"
- CULTURE_TT_NO_POPULATION_IN_PLAYER_COUNTRY: "Žádná [Culture.GetNameNoFormatting] [Concept('concept_pop','populace')]"
+ CULTURE_TT_NO_POPULATION_IN_PLAYER_COUNTRY: "Žádná [Culture.GetAltNameNoFormatting('adj_aa')|l] [Concept('concept_pop','populace')]" # todo: CHANGED (predtym: Žádná [Culture.GetNameNoFormatting] [Concept('concept_pop','populace')])
  CULTURE_TT_FERVOR: "[Concept('concept_fervor','Horlivost')]: [SelectLocalization(EqualTo_CFixedPoint(Culture.GetCurrentFervor, Culture.GetTargetFervor), 'CULTURE_TT_FERVOR_NOT_CHANGING', 'CULTURE_TT_FERVOR_CHANGING_WITH_BREAKDOWN')]"
  CULTURE_TT_FERVOR_NOT_CHANGING: "#v [Culture.GetCurrentFervor|0]#! [AddTextIf(Culture.HasNationalAwakening, '@national_awakening!')]"
  CULTURE_TT_FERVOR_CHANGING: "#v [Culture.GetCurrentFervor|0]#! @arrow_right! [Culture.GetTargetFervor|v0][AddTextIf(Culture.HasNationalAwakening, '@national_awakening!')][ConcatIfNeitherEmpty(' ', AddLocalizationIf(NotZero_CFixedPoint(Culture.GetMonthlyChangeFervor), 'CULTURE_TT_FERVOR_MONTHLY_CHANGE'))]"

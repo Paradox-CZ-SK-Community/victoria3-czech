@@ -257,8 +257,8 @@
  coup_aftermath_events.2.a: "Čím dříve obnovíme pořádek, tím lépe."
  coup_aftermath_events.2.b: "V naší vládě není místo pro oportunisty."
  coup_aftermath_events.3.t: "Národní nespokojenost"
- coup_aftermath_events.3.d: "Skupina lidí [SCOPE.sCulture('national_discontent_culture').GetName] v [SCOPE.sState('national_discontent_state').GetName] otevřeně odsoudila novou vládu [ROOT.GetCountry.GetName] jako hrozbu pro národ [SCOPE.sCulture('national_discontent_culture').GetNameNoFormatting]."
- coup_aftermath_events.3.f: "„Náš národ prošel mnoha útrapami během let podřízenosti [ROOT.GetCountry.GetAdjectiveNoFormatting] státu. Tento nový režim neuhasí naše odhodlání zajistit práva všem [SCOPE.sCulture('national_discontent_culture').GetNameNoFormatting] lidem...“"
+ coup_aftermath_events.3.d: "Skupina [SCOPE.sCulture('national_discontent_culture').GetAltName('adj_yych')|l] lidí v [SCOPE.sState('national_discontent_state').GetName] otevřeně odsoudila novou vládu [ROOT.GetCountry.GetName] jako hrozbu pro [SCOPE.sCulture('national_discontent_culture').GetAltNameNoFormatting('adj_yy')|l] národ." # todo: CHANGED (predtym: Skupina lidí [SCOPE.sCulture('national_discontent_culture').GetName] v [SCOPE.sState('national_discontent_state').GetNam)
+ coup_aftermath_events.3.f: "„Náš národ prošel mnoha útrapami během let podřízenosti [ROOT.GetCountry.GetAdjectiveNoFormatting] státu. Tento nový režim neuhasí naše odhodlání zajistit práva všem [SCOPE.sCulture('national_discontent_culture').GetAltNameNoFormatting('adj_yym')|l] lidem...“" # todo: CHANGED (predtym: „Náš národ prošel mnoha útrapami během let podřízenosti [ROOT.GetCountry.GetAdjectiveNoFormatting] státu. Tento nový rež)
  coup_aftermath_events.3.a: "Jejich země má hodnotu, jejich názory nikoli."
  coup_aftermath_events.3.b: "Pošleme zástupce, aby je uklidnil."
  coup_aftermath_events.4.t: "Pobuřování v akademii"
@@ -412,9 +412,9 @@
  agitators_law_events.11.a: "Zdá se, že vědí, co je nejlepší."
  agitators_law_events.11.b: "Podpořme další rozvoj těchto salonů."
  agitators_law_events.12.t: "Umělecké projevy"
- agitators_law_events.12.d: "Populární zpravodaj [SCOPE.sCulture('poet_culture').GetName] zveřejnil prohlášení [SCOPE.sCharacter('supporting_agitator').GetFullName], které vyjadřuje podporu několika básníkům sympatizujícím se zájmy [SCOPE.gsInterestGroup('poet_ig').GetAltName('G')]." # todo: NAME CASE
+ agitators_law_events.12.d: "Populární [SCOPE.sCulture('poet_culture').GetAltName('adj_yy')|l] zpravodaj zveřejnil prohlášení [SCOPE.sCharacter('supporting_agitator').GetFullName], které vyjadřuje podporu několika básníkům sympatizujícím se zájmy [SCOPE.gsInterestGroup('poet_ig').GetAltName('G')]." # todo: CHANGED (predtym: Populární zpravodaj [SCOPE.sCulture('poet_culture').GetName] zveřejnil prohlášení [SCOPE.sCharacter('supporting_agitator)
  agitators_law_events.12.f: "„Ideály lásky a soudržnosti jsou v tom přítomny, ale když se podíváme pod povrch, narazíme na konkrétní podmínky, které to umožňují. Na věci, které podporují ty nejvyšší ideály a mohou se projevit v každodenním životě...“"
- agitators_law_events.12.a: "Ikony [SCOPE.sCulture('poet_culture').GetName] kultury stojí za našimi reformami."
+ agitators_law_events.12.a: "Ikony [SCOPE.sCulture('poet_culture').GetAltName('adj_ee')|l] kultury stojí za našimi reformami." # todo: CHANGED (predtym: Ikony [SCOPE.sCulture('poet_culture').GetName] kultury stojí za našimi reformami.)
  agitators_law_events.12.b: "Věrnou podporu [SCOPE.gsInterestGroup('poet_ig').GetAltName('G')] je třeba odměnit." # todo: NAME CASE
  agitators_law_events.13.t: "Oslovení lidu"
  agitators_law_events.13.d: "[SCOPE.sCharacter('supporting_agitator').GetFullName] se vydal na týdenní cestu po venkově, aby mezi [SCOPE.gsInterestGroup('peasants_ig').GetAltName('I')] šířil povědomí o potřebě [SCOPE.sLaw('current_law_scope').GetName]." # todo: NAME CASE
@@ -824,11 +824,11 @@
  agitators_election_events.19.b: "Možná by se měl [SCOPE.sCharacter('agitator_scope').GetSheHe] více soustředit na domácí rétoriku."
  agitators_election_events.19.c: "Tohle je jen nesmyslné strašení."
  agitators_election_events.20.t: "Nenávist v praxi"
- agitators_election_events.20.d: "Stoupenci napojení na [SCOPE.sParty('agitator_party_scope').GetCustom('PARTY_A_TT')] spáchali v [SCOPE.sState('hate_crime_state').GetName] sérii násilných a ponižujících činů proti lidem kultury [SCOPE.sCulture('hate_crime_culture').GetName]. Odpůrci [SCOPE.sParty('agitator_party_scope').GetCustom('PARTY_G_TT')] obvinili [SCOPE.sCharacter('agitator_scope').GetFullName], že útok inspiroval svou extrémní rétorikou." # todo: NAME CASE
+ agitators_election_events.20.d: "Stoupenci napojení na [SCOPE.sParty('agitator_party_scope').GetCustom('PARTY_A_TT')] spáchali v [SCOPE.sState('hate_crime_state').GetName] sérii násilných a ponižujících činů proti lidem [SCOPE.sCulture('hate_crime_culture').GetAltName('adj_ee')|l] kultury. Odpůrci [SCOPE.sParty('agitator_party_scope').GetCustom('PARTY_G_TT')] obvinili [SCOPE.sCharacter('agitator_scope').GetFullName], že útok podnítila [SCOPE.sCharacter('agitator_scope').GetHerHis] extrémní rétorika." # todo: CHANGED (predtym: Stoupenci napojení na [SCOPE.sParty('agitator_party_scope').GetCustom('PARTY_A_TT')] spáchali v [SCOPE.sState('hate_crim)
  agitators_election_events.20.f: "Rozbité sklo a popel křupaly pod nohama. Nápisy zohavené symboly fašismu. Těla ohořelá plameny ležela tam, kde je paramilitární jednotky zanechaly. Inspektor věděl, že je nikdy nebude možné uspokojivě identifikovat pro vznesení obvinění.\n\nKdyž se posadil na blízkou lavičku a prohlížel si scénu, napadla ho trpká myšlenka. Kolik z mužů pověřených vyšetřováním tohoto případu to vidělo na vlastní oči — skrze černé masky?"
  agitators_election_events.20.a: "[SCOPE.sParty('agitator_party_scope').GetName] jsou odporní šiřitelé bezdůvodné nenávisti."
  agitators_election_events.20.b: "Může někdo skutečně prokázat, že k tomu [SCOPE.sCharacter('agitator_scope').GetSheHe] vyzval?"
- agitators_election_events.20.c: "[SCOPE.sCharacter('agitator_scope').GetSheHe|U] je skutečným obráncem [ROOT.GetCountry.GetName] a [SCOPE.sCulture('hate_crime_culture').GetName] jsou jeho nepřátelé."
+ agitators_election_events.20.c: "[SCOPE.sCharacter('agitator_scope').GetSheHe|U] je skutečným obráncem [ROOT.GetCountry.GetName] a lidé [SCOPE.sCulture('hate_crime_culture').GetAltName('adj_eeho')|l] původu jsou jeho nepřátelé." # todo: CHANGED (predtym: [SCOPE.sCharacter('agitator_scope').GetSheHe|U] je skutečným obráncem [ROOT.GetCountry.GetName] a [SCOPE.sCulture('hate_)
  agitators_election_events.21.t: "Volební právo pro rolníky"
  agitators_election_events.21.d: "Jménem [SCOPE.sParty('agitator_party_scope').GetCustom('PARTY_G_TT')] se [SCOPE.sCharacter('agitator_scope').GetFullName] vydal na cestu po různých venkovských a odlehlých oblastech [ROOT.GetCountry.GetName], aby registroval voliče a zajistil sběr hlasů v těžko dostupných komunitách." # todo: NAME CASE
  agitators_election_events.21.f: "„Usazeni na vrcholcích hor, v srdcích temných lesů, obklopeni prázdnými pláněmi, neoznačeni na žádné mapě... a přesto i zde žijí lidé. Naší povinností je dát moc každému z nich.“"
@@ -958,7 +958,7 @@
  agitators_election_events.42.b: "Oslovme loajální „myslitele“ [SCOPE.sCharacter('monarch_scope').GetPrimaryRoleTitle]."
  agitators_election_events.42.c: "Přímo poučme kolísajícího [SCOPE.sCharacter('monarch_scope').GetPrimaryRoleTitle]."
  agitators_election_events.43.t: "Jiné způsoby hlasování"
- agitators_election_events.43.d: "[SCOPE.sCharacter('agitator_scope').GetFullName] vyšel do ulic a povzbuzuje příslušníky kultury [SCOPE.sCulture('discriminated_culture_scope').GetName], aby využili méně konvenční prostředky demokracie k podpoře [SCOPE.sParty('agitator_party_scope').GetCustom('PARTY_G_TT')]." # todo: NAME CASE
+ agitators_election_events.43.d: "[SCOPE.sCharacter('agitator_scope').GetFullName] vyšel do ulic a povzbuzuje příslušníky [SCOPE.sCulture('discriminated_culture_scope').GetAltName('adj_ee')|l] kultury, aby využili méně konvenční prostředky demokracie k podpoře [SCOPE.sParty('agitator_party_scope').GetCustom('PARTY_G_TT')]." # todo: CHANGED (predtym: [SCOPE.sCharacter('agitator_scope').GetFullName] vyšel do ulic a povzbuzuje příslušníky kultury [SCOPE.sCulture('discrim)
  agitators_election_events.43.f: "Nepokoje mohou být hlasem nevyslyšených, ale jsou jen jedním z mnoha způsobů, jak být slyšen. Nejjednodušší je vlídné slovo u sklenky. Dalším je umění. Mnozí, kdo si umění neváží, zapomínají, jak silný může být dobře navržený plakát. A samozřejmě tu vždy zůstává možnost vlídného slova a zbraně v temné uličce. Možností je nekonečně mnoho, pokud se do toho pustíte."
  agitators_election_events.43.a: "A budou vyslyšeni, až přijde čas."
  agitators_election_events.43.b: "Všichni buřiči by měli být uvězněni."
@@ -1473,10 +1473,10 @@
  modifier_backfired_defection: "Přeběhnutí se vymstilo"
  modifier_embarrassed_by_judgement_failure: "Selhání úsudku"
  revolution_pulse_events.1.t: "Národní sebeobrana"
- revolution_pulse_events.1.d: "S rostoucími násilnými náladami mezi [ROOT.GetCountry.GetAdjective] [SCOPE.gsInterestGroup('self_defense_threat_ig').GetName] začalo několik komunit [SCOPE.sCulture('self_defense_threat_culture').GetName] vytvářet ozbrojené milice, aby chránily své obyvatelstvo."
- revolution_pulse_events.1.f: "„Duše dávných hrdinů [SCOPE.sCulture('self_defense_threat_culture').GetNameNoFormatting], bloudící ve světě chaosu, konečně našla své místo.“" #- Anonymní židovský bundista, 1906
+ revolution_pulse_events.1.d: "S rostoucími násilnými náladami mezi [ROOT.GetCountry.GetAdjective] [SCOPE.gsInterestGroup('self_defense_threat_ig').GetName] začalo několik [SCOPE.sCulture('self_defense_threat_culture').GetAltName('adj_yych')|l] komunit vytvářet ozbrojené milice, aby chránily své obyvatelstvo." # todo: CHANGED (predtym: S rostoucími násilnými náladami mezi [ROOT.GetCountry.GetAdjective] [SCOPE.gsInterestGroup('self_defense_threat_ig').Get)
+ revolution_pulse_events.1.f: "„Duše dávných [SCOPE.sCulture('self_defense_threat_culture').GetAltNameNoFormatting('adj_yych')|l] hrdinů, bloudící ve světě chaosu, konečně našla své místo.“" # todo: CHANGED (predtym: „Duše dávných hrdinů [SCOPE.sCulture('self_defense_threat_culture').GetNameNoFormatting], bloudící ve světě chaosu, kone)
  revolution_pulse_events.1.a: "Úřady mají mnohem důležitější starosti."
- revolution_pulse_events.1.b: "[SCOPE.sCulture('self_defense_threat_culture').GetName] překračují meze a musí být ukázněni."
+ revolution_pulse_events.1.b: "Lidé [SCOPE.sCulture('self_defense_threat_culture').GetAltName('adj_eeho')|l] původu překračují meze a musí být ukázněni." # todo: CHANGED (predtym: [SCOPE.sCulture('self_defense_threat_culture').GetName] překračují meze a musí být ukázněni.)
  revolution_pulse_events.2.t: "Stochastický teror"
  revolution_pulse_events.2.d: "Po nedávném bombovém útoku provedeném radikálním stoupencem [SCOPE.gsInterestGroup('blatant_fedposting_ig').GetAltName('G')] ve státě [SCOPE.sState('blatant_fedposting_state').GetName] byl u pachatelů nalezen výtisk děl [SCOPE.sCharacter('fedposting_agitator').GetFullName]." # todo: NAME CASE
  revolution_pulse_events.2.f: "„...a pokud udeří tragická hodina a budeme se jí muset odevzdat, vědomí toho nás podpoří a posílí. Neříkáme jen ‚ne‘, ale z hloubi srdce prohlašujeme, že jsme připraveni obětovat vše.“\n\n— Jean Jaurès"
@@ -1561,9 +1561,9 @@
  revolution_pulse_events.16.a: "Obránci národa musí přijmout novou podobu."
  revolution_pulse_events.16.b: "Tyto myšlenky jsou jen další modernistickou úchylkou."
  revolution_pulse_events.17.t: "Monstrum příležitosti"
- revolution_pulse_events.17.d: "Připisujíce vinu za současné revoluční nepokoje lidu [SCOPE.sCulture('pogrom_culture').GetName], provedli stoupenci [SCOPE.sCharacter('reactionary_agitator').GetFullName] v rámci [SCOPE.gsInterestGroup('pogrom_ig').GetAltName('G')] masové násilné útoky proti populaci [SCOPE.sCulture('pogrom_culture').GetName] ve státě [SCOPE.sState('pogrom_state').GetName] a okolních regionech." # todo: NAME CASE
+ revolution_pulse_events.17.d: "Připisujíce vinu za současné revoluční nepokoje [SCOPE.sCulture('pogrom_culture').GetAltName('adj_eemu')|l] lidu, provedli stoupenci [SCOPE.sCharacter('reactionary_agitator').GetFullName] v rámci [SCOPE.gsInterestGroup('pogrom_ig').GetAltName('G')] masové násilné útoky proti [SCOPE.sCulture('pogrom_culture').GetAltName('adj_ee')|l] populaci ve státě [SCOPE.sState('pogrom_state').GetName] a okolních regionech." # todo: CHANGED (predtym: Připisujíce vinu za současné revoluční nepokoje lidu [SCOPE.sCulture('pogrom_culture').GetName], provedli stoupenci [SCO)
  revolution_pulse_events.17.f: "„Jaké monstrum vytváří z obyčejných občanů rozvášněné davy a používá strach jako návnadu? Ve skutečném světě to nejsou vlastnosti nestvůr. Jsou to vlastnosti lidí toužících po moci.“ #- GennaRose Nethercott"
- revolution_pulse_events.17.a: "Kultura [SCOPE.sCulture('pogrom_culture').GetName] je skutečně hrozbou pro [ROOT.GetCountry.GetName]."
+ revolution_pulse_events.17.a: "[SCOPE.sCulture('pogrom_culture').GetAltName('adj_aa')] kultura je skutečně hrozbou pro [ROOT.GetCountry.GetName]." # todo: CHANGED (predtym: Kultura [SCOPE.sCulture('pogrom_culture').GetName] je skutečně hrozbou pro [ROOT.GetCountry.GetName].)
  revolution_pulse_events.17.b: "Tyto bezprávné činy již dávno překročily hranici užitečnosti."
  revolution_pulse_events.18.t: "Zbraň nepřítele"
  revolution_pulse_events.18.d: "Jak nacionalistické hnutí [SCOPE.sCharacter('fascist_agitator').GetFullName] nabývá na síle, bývalí socialisté zklamaní „protivlasteneckými“ tendencemi [SCOPE.gsInterestGroup('internationalist_ig').GetAltName('G')] začali přecházet na nacionalistickou stranu. Hodnoty fašismu se mezi kontrarevolucionáři v [ROOT.GetCountry.GetName] stále více upevňují." # todo: NAME CASE

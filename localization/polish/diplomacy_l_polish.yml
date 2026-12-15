@@ -1313,7 +1313,7 @@
  add_power_bloc_culture_action_notification_desc: "[INITIATOR_COUNTRY.GetName] rozšířil svou [Concept('concept_primary_cultures','primární kulturu')] k nám" # todo: CONCEPT CASE
  add_power_bloc_culture_action_notification_third_party_name: "[INITIATOR_COUNTRY.GetName] rozšířil [Concept('concept_primary_cultures','primární kultura')]"
  add_power_bloc_culture_action_notification_third_party_desc: "[INITIATOR_COUNTRY.GetName] rozšířil svou [Concept('concept_primary_cultures','primární kulturu')] do [TARGET_COUNTRY.GetName]" # todo: CONCEPT CASE
- change_portion_of_pop_culture_pb_tt: "#v 5%#! z [Concept('concept_pop','populací')] v [SCOPE.sCountry('target_country').GetCapital.GetName], kteří sdílejí [Concept('concept_language_trait','jazyk')] [Concept('concept_discrimination_trait_group','skupinu rysů')] s jakoukoli [Concept('concept_primary_cultures','primární kulturou')] se asimilují na [SCOPE.sCulture('main_culture_scope').GetName]" # todo: CONCEPT CASE
+ change_portion_of_pop_culture_pb_tt: "#v 5%#! z [Concept('concept_pop','populací')] v [SCOPE.sCountry('target_country').GetCapital.GetName], kteří sdílejí [Concept('concept_language_trait','jazyk')] [Concept('concept_discrimination_trait_group','skupinu rysů')] s jakoukoli [Concept('concept_primary_cultures','primární kulturou')] se asimilují do [SCOPE.sCulture('main_culture_scope').GetAltName('adj_ee')|l] kultury" # todo: CHANGED (predtym: v 5% ! z [Concept('concept_pop','populací')] v [SCOPE.sCountry('target_country').GetCapital.GetName], kteří sdílejí [Con)
  protectorate: "Protektorát"
  protectorate_action_name: "[Concept('concept_protectorate','Protektorát')]"
  protectorate_action_propose_name: "Změnit na [Concept('concept_protectorate','protektorát')|l]"
