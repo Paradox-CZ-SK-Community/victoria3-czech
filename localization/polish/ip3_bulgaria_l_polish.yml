@@ -21,7 +21,7 @@
  bulgaria_events.1.c: "Toto je začátek bulharské renesance!"
  bulgaria_pursued_greater_yugoslavism_tt: "Usilovali jsme o #v Velký jugoslavismus#! v události #v $bulgaria_events.1.t$#!"
  bulgaria_unlock_yugoslavia_tt: "Budeme moci vytvořit #v $YUG$#!"
- bulgarian_empire_homeland_tt: "[GetStateRegion('STATE_MACEDONIA').GetName], [GetStateRegion('STATE_EASTERN_SERBIA').GetName] a [GetStateRegion('STATE_EASTERN_THRACE').GetName] se po získání stanou [GetCulture('bulgarian').GetName] [Concept('concept_homeland','domovinou')]" # todo: CHANGED (predtym: [GetStateRegion('STATE_MACEDONIA').GetName], [GetStateRegion('STATE_EASTERN_SERBIA').GetName] a [GetStateRegion('STATE_E)
+ bulgarian_empire_homeland_tt: "[GetStateRegion('STATE_MACEDONIA').GetName], [GetStateRegion('STATE_EASTERN_SERBIA').GetName] a [GetStateRegion('STATE_EASTERN_THRACE').GetName] se po získání stanou [GetCulture('bulgarian').GetAltName('adj_ou_cz')|l] [Concept('concept_homeland','domovinou')]" # todo: CHANGED (predtym: [GetStateRegion('STATE_MACEDONIA').GetName], [GetStateRegion('STATE_EASTERN_SERBIA').GetName] a [GetStateRegion('STATE_E)
  bulgarian_empire_claims_tt: "[ROOT.GetCountry.GetName] získá [Concept('concept_claim','nárok')] na každý nevlastněný [Concept('concept_state','stát')] v [GetGeographicRegion('geographic_region_greater_bulgaria').GetName]"
  bulgaria_events.2.t: "Konečně svobodní"
  bulgaria_events.2.d: "Bulharsko se konečně stalo nezávislým národem. Kdo by nám měl vládnout skrze zmatky změn vstříc prosperující budoucnosti?"
@@ -33,8 +33,8 @@
  bulgaria_events.2.g: "Z řad šlechty musí povstat kníže."
  bul_random_leader_tt: "Zvolíme vůdce z lidu!"
  bul_random_leader_monarch_tt: "Korunujeme nového knížete z aristokracie"
- bulgaria_events.3.t: "[SCOPE.sCulture('rebel_culture').GetName] hrůzy"
- bulgaria_events.3.d: "Noviny po celém světě informují o válečných zločinech, které naši vojáci spáchali během nedávného konfliktu s [SCOPE.sCulture('rebel_culture').GetName] rebely."
+ bulgaria_events.3.t: "[SCOPE.sCulture('rebel_culture').GetAltName('adj_ee')] hrůzy" # todo: CHANGED (predtym: [SCOPE.sCulture('rebel_culture').GetName] hrůzy)
+ bulgaria_events.3.d: "Noviny po celém světě informují o válečných zločinech, které naši vojáci spáchali během nedávného konfliktu s [SCOPE.sCulture('rebel_culture').GetAltName('adj_yymi')|l] rebely." # todo: CHANGED (predtym: Noviny po celém světě informují o válečných zločinech, které naši vojáci spáchali během nedávného konfliktu s [SCOPE.sCu)
  bulgaria_events.3.f: "Počet dětí zabitých při těchto masakrech je obrovský. Často byly napichovány na bajonety a máme několik vyprávění očitých svědků, kteří viděli malé nemluvňata nesená ulicemi, zde i v Olluk-Kni, na hrotech bajonetů.\n\n— J. A. MacGahan, #italic The Daily News. #!"
  bulgaria_events.3.a: "To jsou hrůzné lži!"
  bulgaria_events.3.b: "Veřejně oběsit [SCOPE.sCharacter('scapegoat').GetFullName] za tyto zločiny."
@@ -42,7 +42,7 @@
  bulgaria_events.3.e: "Příští rebelové dopadnou mnohem hůř."
  ai_strategy_prussia_of_the_balkans: "$je_prussia_of_the_balkans$"
  ai_strategy_prussia_of_the_balkans_desc: "$je_prussia_of_the_balkans_reason$"
- TUR_how_to_play_bulgaria_tt: "Chcete-li hrát za #v $BUL_ADJ_A$#!, propusťte jej jako nezávislou [Concept('concept_country','zemi')] nebo se postavte na stranu [GetCulture('bulgarian').GetName] [Concept('concept_secession','odtržení')]" # todo: CONCEPT CASE
+ TUR_how_to_play_bulgaria_tt: "Chcete-li hrát za #v $BUL$#!, propusťte jej jako nezávislou [Concept('concept_country','zemi')] nebo se postavte na stranu [GetCulture('bulgarian').GetAltName('adj_eeho')|l] [Concept('concept_secession','odtržení')]" # todo: CHANGED (predtym: Chcete-li hrát za v $BUL_ADJ_A$ !, propusťte jej jako nezávislou [Concept('concept_country','zemi')] nebo se postavte na)
  bulgaria_proclaim_empire: "Vyhlásit $dyn_c_bulgarian_empire_adj_A$"
  bulgaria_proclaim_empire_desc: "Po dobytí Konstantinopole, římského císařského hlavního města, budeme konečně moci upevnit legitimitu a postavení bulharského carství na vrcholu národů východního křesťanstva."
  bulgarian_empire_tt: "Budeme známi jako #v $dyn_c_bulgarian_empire$#! a získáme novou vlajku a barvu na mapě"

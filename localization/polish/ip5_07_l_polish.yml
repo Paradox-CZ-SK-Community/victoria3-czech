@@ -32,9 +32,9 @@
  poland_guaranteed_liberties: "[SCOPE.sCountry('congress_poland_scope').GetName] má zákon [GetLawType('law_national_guard').GetName] nebo [GetLawType('law_guaranteed_liberties').GetName]" # todo: NEW TRANSLATION
  poland_right_of_assembly: "[SCOPE.sCountry('congress_poland_scope').GetName] má zákon [GetLawType('law_right_of_assembly').GetName] nebo [GetLawType('law_protected_speech').GetName]" # todo: NEW TRANSLATION
  poland_secret_police: "[SCOPE.sCountry('congress_poland_scope').GetName] má zákon [GetLawType('law_secret_police').GetName]" # todo: NEW TRANSLATION
- poland_expanded_1: "[SCOPE.sCountry('congress_poland_scope').GetName] vlastní 3 celé [Concept('concept_state', '$concept_states|q$')] na [concept_homeland] kultury [GetCulture('polish').GetName]" # todo: NEW TRANSLATION
- poland_expanded_2: "[SCOPE.sCountry('congress_poland_scope').GetName] vlastní 5 celých [Concept('concept_state', '$concept_states|q$')] na [concept_homeland] kultury [GetCulture('polish').GetName]" # todo: NEW TRANSLATION
- poland_expanded_3: "[SCOPE.sCountry('congress_poland_scope').GetName] vlastní 7 celých [Concept('concept_state', '$concept_states|q$')] na [concept_homeland] kultury [GetCulture('polish').GetName]" # todo: NEW TRANSLATION
+ poland_expanded_1: "[SCOPE.sCountry('congress_poland_scope').GetName] vlastní 3 celé [Concept('concept_state', '$concept_states|q$')] na [concept_homeland] [GetCulture('polish').GetAltName('adj_ee')|l] kultury" # todo: CHANGED (predtym: [SCOPE.sCountry('congress_poland_scope').GetName] vlastní 3 celé [Concept('concept_state', '$concept_states|q$')] na [co)
+ poland_expanded_2: "[SCOPE.sCountry('congress_poland_scope').GetName] vlastní 5 celých [Concept('concept_state', '$concept_states|q$')] na [concept_homeland] [GetCulture('polish').GetAltName('adj_ee')|l] kultury" # todo: CHANGED (predtym: [SCOPE.sCountry('congress_poland_scope').GetName] vlastní 5 celých [Concept('concept_state', '$concept_states|q$')] na [)
+ poland_expanded_3: "[SCOPE.sCountry('congress_poland_scope').GetName] vlastní 7 celých [Concept('concept_state', '$concept_states|q$')] na [concept_homeland] [GetCulture('polish').GetAltName('adj_ee')|l] kultury" # todo: CHANGED (predtym: [SCOPE.sCountry('congress_poland_scope').GetName] vlastní 7 celých [Concept('concept_state', '$concept_states|q$')] na [)
  poland_landowners_industrialists: "[SCOPE.gsInterestGroup('poland_landowners').GetName] jsou v [SCOPE.sCountry('congress_poland_scope').GetAltAdjective('L')] [concept_powerful]" # todo: CHANGED (predtym: [SCOPE.gsInterestGroup('poland_landowners').GetName] jsou v [SCOPE.sCountry('congress_poland_scope').GetName] [concept_p)
  poland_landowners_industrialists_2: "[SCOPE.gsInterestGroup('poland_industrialists').GetName] jsou v [SCOPE.sCountry('congress_poland_scope').GetAltAdjective('L')] [concept_powerful]" # todo: CHANGED (predtym: [SCOPE.gsInterestGroup('poland_industrialists').GetName] jsou v [SCOPE.sCountry('congress_poland_scope').GetName] [conce)
  poland_intelligentsia_rural: "[SCOPE.gsInterestGroup('poland_intelligentsia').GetName] nebo [SCOPE.gsInterestGroup('poland_rural_folk').GetName] jsou v [SCOPE.sCountry('congress_poland_scope').GetAltAdjective('L')] [concept_powerful]" # todo: CHANGED (predtym: [SCOPE.gsInterestGroup('poland_intelligentsia').GetName] nebo [SCOPE.gsInterestGroup('poland_rural_folk').GetName] jsou )
@@ -71,12 +71,12 @@
  congress_poland.2.t: "Rozšíření [SCOPE.sCountry('congress_poland_scope').GetNameNoFormatting]" # todo: NEW TRANSLATION
  congress_poland.2.d: "[SCOPE.sCharacter('tsar_scope').GetPrimaryRoleTitle] obdržel žádost o rozšíření [SCOPE.sCountry('congress_poland_scope').GetName], území, kterému [SCOPE.sCountry('russia_poland_scope').GetName] velkodušně dovoluje jistou omezenou podobu samosprávy." # todo: NEW TRANSLATION
  congress_poland.2.f: "„Naše hranice se stále posouvají na západ a já nebudu zlehčovat slávu tohoto úspěchu nikde, kde jsou uši, které o něm mohou slyšet. Pravdou však je, že nás tíží velký počet neukázněných Poláků, kterým by lépe prospělo uzavření pod správu místodržícího, než aby zamořovali naši vlastní administrativu.“" # todo: NEW TRANSLATION
- congress_poland.2.a: "Poláci jsou méně problematičtí, když si mohou namlouvat, že mají [GetCulture('polish').GetName]." # todo: NEW TRANSLATION
+ congress_poland.2.a: "[GetCulture('polish').GetAltName('adj_sti')] lidé jsou méně problematičtí, když si mohou namlouvat, že mají vlastní stát." # todo: CHANGED (predtym: Poláci jsou méně problematičtí, když si mohou namlouvat, že mají [GetCulture('polish').GetName].)
  congress_poland.2.b: "Na územní celistvosti hranic [SCOPE.sCountry('russia_poland_scope').GetAdjective] nebudeme dělat kompromisy." # todo: NEW TRANSLATION
  poland_territory_cooldown_tt: "[SCOPE.sCountry('russia_poland_scope').GetName] nejméně #b 5 let#! neuvažovalo o rozšíření [SCOPE.sCountry('congress_poland_scope').GetName]" # todo: NEW TRANSLATION
  russia_decides_expand_poland: "[SCOPE.sCountry('russia_poland_scope').GetName] rozhodne, zda postoupí území [SCOPE.sCountry('congress_poland_scope').GetName]" # todo: NEW TRANSLATION
  notification_poland_expansion_accepted_name: "[SCOPE.sCountry('russia_poland_scope').GetName] souhlasí s rozšířením [SCOPE.sCountry('congress_poland_scope').GetName]" # todo: NEW TRANSLATION
- notification_poland_expansion_accepted_desc: "Krok ke znovusjednocení [GetCulture('polish').GetName] národa!" # todo: NEW TRANSLATION
+ notification_poland_expansion_accepted_desc: "Krok ke znovusjednocení [GetCulture('polish').GetAltName('adj_eeho')|l] národa!" # todo: CHANGED (predtym: Krok ke znovusjednocení [GetCulture('polish').GetName] národa!)
  notification_poland_expansion_accepted_tooltip: "#header $notification_poland_expansion_accepted_name$#!\n$TOOLTIP_DELIMITER$\n$notification_poland_expansion_accepted_desc$" # todo: NEW TRANSLATION
  notification_poland_expansion_refused_name: "Kdy se konečně zbavíme svých utlačovatelů?" # todo: NEW TRANSLATION
  notification_poland_expansion_refused_desc: "[SCOPE.sCountry('russia_poland_scope').GetName] odmítá rozšíření [SCOPE.sCountry('congress_poland_scope').GetAdjective]." # todo: NEW TRANSLATION
@@ -120,7 +120,7 @@
  DIPLOMATIC_ACCEPTANCE_RUSSIA_NO_APPEASEMENT_POLAND: "#v $RUS$#! nemusí usmiřovat #v $POL$#!" # todo: NEW TRANSLATION
  poland_will_have_conciliatory_viceroy: "[SCOPE.sCountry('congress_poland_scope').GetName] bude mít #b smířlivého#! místokrále" # todo: NEW TRANSLATION
  poland_will_have_repressive_viceroy: "[SCOPE.sCountry('congress_poland_scope').GetName] bude mít #b represivního#! místokrále" # todo: NEW TRANSLATION
- polish_fervor: "[concept_fervor] kultury [GetCulture('polish').GetName] je alespoň #b 50#!" # todo: NEW TRANSLATION
+ polish_fervor: "[concept_fervor] [GetCulture('polish').GetAltName('adj_ee')|l] kultury je alespoň #b 50#!" # todo: CHANGED (predtym: [concept_fervor] [GetCulture('polish').GetAltName('adj_ee')|l] kultury je alespoň b 50 !)
  notification_poland_army_toast_name: "Armáda země [SCOPE.sCountry('congress_poland_scope').GetAdjective] byla obnovena" # todo: NEW TRANSLATION
  notification_poland_army_toast_desc: "Legie země [SCOPE.sCountry('congress_poland_scope').GetAdjective] znovu vytáhnou do boje!" # todo: NEW TRANSLATION
  notification_poland_army_toast_tooltip: "#header $notification_poland_army_toast_name$#!\n$TOOLTIP_DELIMITER$\n$notification_poland_army_toast_desc$" # todo: NEW TRANSLATION
@@ -174,7 +174,7 @@
  rus_prov_gov.3.f: "„Rusové jsou všichni víceméně převlečení imperialisté, včetně revolucionářů. Jejich povahy, vždy toužící po absolutnu, se vyznačují výrazným centralismem. Nesnášejí rozmanitost, nedokáží se smířit s nesouladem – to vše otupuje jejich vůli a představivost.“\n\n—Józef Piłsudski" # todo: NEW TRANSLATION
  rus_prov_gov.3.a: "Budou toho litovat." # todo: NEW TRANSLATION
  je_russia_civil_war: "Ruská občanská válka" # todo: NEW TRANSLATION
- je_russia_civil_war_reason: "V Rusku je snad tolik znepřátelených frakcí, kolik je mužů se zbraní v ruce. Zemi pohltila rozsáhlá občanská válka a násilí neskončí, dokud nebudou všichni Rusové opět sjednoceni pod jedinou vládou.\n$TOOLTIP_DELIMITER$\n@information! [Concept('concept_truce','$concept_truces|q$')] mezi zeměmi, jejichž [Concept('concept_primary_cultures','$concept_primary_culture|q$')] zahrnují kulturu [GetCulture('russian').GetName], budou rychle zrušeny." # todo: NEW TRANSLATION
+ je_russia_civil_war_reason: "V Rusku je snad tolik znepřátelených frakcí, kolik je mužů se zbraní v ruce. Zemi pohltila rozsáhlá občanská válka a násilí neskončí, dokud nebudou všichni Rusové opět sjednoceni pod jedinou vládou.\n$TOOLTIP_DELIMITER$\n@information! [Concept('concept_truce','$concept_truces|q$')] mezi zeměmi, jejichž [Concept('concept_primary_cultures','$concept_primary_culture|q$')] zahrnují [GetCulture('russian').GetAltName('adj_ou_cz')|l] kulturu, budou rychle zrušeny." # todo: CHANGED (predtym: V Rusku je snad tolik znepřátelených frakcí, kolik je mužů se zbraní v ruce. Zemi pohltila rozsáhlá občanská válka a nás)
  je_rus_civil_war_header: "K ukončení ruské občanské války:\n" # todo: NEW TRANSLATION
  je_rus_civil_war_conclusion_desc: "$concept_journal_entry$ skončil ukončením #b ruské občanské války#!" # todo: NEW TRANSLATION
  je_rus_civil_war_effect_header: "Pokud bude ruská občanská válka ukončena:\n$EFFECT$" # todo: NEW TRANSLATION
@@ -225,7 +225,7 @@
  rcw_map_green: "[SCOPE.sCountry('rcw_map_owner').GetName] se přidává k #b zeleným#!" # todo: NEW TRANSLATION
  rcw_map_black: "[SCOPE.sCountry('rcw_map_owner').GetName] se přidává k #b anarchistickému hnutí#!" # todo: NEW TRANSLATION
  rcw_map_democratic: "[SCOPE.sCountry('rcw_map_owner').GetName] se přidává k #b bílým demokratům#!" # todo: NEW TRANSLATION
- rcw_map_separatist: "[SCOPE.sCountry('rcw_map_owner').GetName] je #b separatistický#! stát usilující o nezávislost#!" # todo: NEW TRANSLATION
+ rcw_map_separatist: "[SCOPE.sCountry('rcw_map_owner').GetName] je #b separatistický#! stát usilující o nezávislost#!" # todo: CHANGED MINOR
  rcw.4.t1: "Rudý teror v oblasti [SCOPE.sState('rcw_terror_state').GetName]" # todo: NEW TRANSLATION
  rcw.4.t2: "Bílý teror v oblasti [SCOPE.sState('rcw_terror_state').GetName]" # todo: NEW TRANSLATION
  rcw.4.t3: "Velký teror v oblasti [SCOPE.sState('rcw_terror_state').GetName]" # todo: NEW TRANSLATION

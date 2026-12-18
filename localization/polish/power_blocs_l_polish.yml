@@ -13,7 +13,7 @@
  identity_cultural_desc: "Tato $concept_power_bloc_identity_extra_short$ se zaměřuje na kulturní jednotu. Daří se mu v kulturní homogenitě."
  POWER_BLOC_MANDATE_CONCEPT: "[concept_power_bloc_mandate]" # todo: NEW TRANSLATION
  POWER_BLOC_MANDATES_CONCEPT: "[Concept('concept_power_bloc_mandate', '$concept_power_bloc_mandates|q$')]" # todo: NEW TRANSLATION
- PRINCIPLE_NAME_FORMAT: "$POWER_BLOC_PRINCIPLE_GROUP_NAME$ [GetRomanNumeral('(int32)$LEVEL$')]" # todo: CHANGED (predtym: $POWER_BLOC_PRINCIPLE_GROUP_NAME$ [GetRomanNumeral('(int32)$LEVEL|q$')])
+ PRINCIPLE_NAME_FORMAT: "$POWER_BLOC_PRINCIPLE_GROUP_NAME$ [GetRomanNumeral('(int32)$LEVEL|q$')]" # todo: CHANGED (predtym: $POWER_BLOC_PRINCIPLE_GROUP_NAME$ [GetRomanNumeral('(int32)$LEVEL|q$')])
  principle_group_construction: "Stavba"
  principle_group_construction_desc: "Úsilí v mocenském bloku $concept_power_bloc$ o zjednodušení [Concept('concept_construction','výstavby')] [Concept('concept_building','budov')] vedlo k vyšší efektivitě a dokonce k vytvoření specializovaných [Concept('concept_company','společností')]." # todo: CONCEPT CASE
  principle_group_internal_trade: "Interní obchod"
@@ -129,7 +129,7 @@
  principle_navy_1_desc: "$principle_group_navy_desc$" # todo: NEW TRANSLATION
  principle_navy_2_desc: "$principle_group_navy_desc$" # todo: NEW TRANSLATION
  principle_navy_3_desc: "$principle_group_navy_desc$" # todo: NEW TRANSLATION
- POWER_STRUGGLE_DESC: "#bold Mocenský boj#!\nKandidát: [Country.GetName]\nDatum začátku: $START_DATE|v$\nDatum konce: $END_DATE|v$\nDoba trvání: $DURATION$[ConcatIfNeitherEmpty('\n', '$DURATION_DESC$')]\nPrestige na udržení pro kandidáta: $THRESHOLD|v$"
+ POWER_STRUGGLE_DESC: "#bold Mocenský boj#!\nKandidát: [Country.GetName]\nDatum začátku: $START_DATE|v$\nDatum konce: $END_DATE|v$\nDoba trvání: $DURATION$[ConcatIfNeitherEmpty('\n', '$DURATION_DESC|q$')]\nPrestige na udržení pro kandidáta: $THRESHOLD|v$" # todo: CHANGED (predtym: bold Mocenský boj !\nKandidát: [Country.GetName]\nDatum začátku: $START_DATE|v$\nDatum konce: $END_DATE|v$\nDoba trvání:)
  POWER_STRUGGLE_DURATION_BASE: "$TAB$Základ: $TIME$"
  POWER_STRUGGLE_DURATION_FOUNDER_MULT: "$TAB$[FactorToMult(GetDefine('NPowerBlocs','POWER_STRUGGLE_DURATION_FACTOR_FOR_FOUNDER'))|0%v=] kvůli tomu, že je kandidát zakládajícím členem"
  NO_POWER_STRUGGLE_BLOC_JOIN: "Musíte mít nižší [Concept('concept_prestige','prestiž')] nebo [Concept('concept_rank','hodnost')] než vedoucí [Concept('concept_power_bloc','mocenský blok')], abyste se připojili k bloku"

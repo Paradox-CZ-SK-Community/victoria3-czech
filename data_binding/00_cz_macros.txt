@@ -22,7 +22,46 @@
 # (country variants too, cz_interest_groups_l_polish.yml; tested in game, event
 # cz_altname_debug.3): CZIG = GetAltName, CZIGNF = GetAltNameNoFormatting.
 # Only parties and markets still use the *_TT wrappers of 99_pl_tooltips.txt.
+#
+# Plural by number (1 / 2-4 / 0 and 5+). XNUM is an int32 expression, for a
+# localization parameter '(int32)$NUM$':
+#
+#   $NUM|0v$ [CZPlural('(int32)$NUM$','týden','týdny','týdnů')]
+#   $NUM|0v$ [CZWeeks('(int32)$NUM$')]     (týden / týdny / týdnů)
+#   $VALUE$ [CZDays('(int32)$VALUE$')]     (den / dny / dní)
+#   $VALUE$ [CZMonths('(int32)$VALUE$')]   (měsíc / měsíce / měsíců)
+#   $VALUE$ [CZYears('(int32)$VALUE$')]    (rok / roky / let)
 ##################################################
+
+macro = {
+	description = "Czech plural form by number: XONE for 1, XFEW for 2-4, XMANY for 0 and 5+"
+	definition = "CZPlural(XNUM,XONE,XFEW,XMANY)"
+	replace_with = "SelectLocalization(EqualTo_int32(XNUM,'(int32)1'),XONE,SelectLocalization(Or(GreaterThan_int32(XNUM,'(int32)4'),EqualTo_int32(XNUM,'(int32)0')),XMANY,XFEW))"
+}
+
+macro = {
+	description = "týden / týdny / týdnů by number"
+	definition = "CZWeeks(XNUM)"
+	replace_with = "SelectLocalization(EqualTo_int32(XNUM,'(int32)1'),'týden',SelectLocalization(Or(GreaterThan_int32(XNUM,'(int32)4'),EqualTo_int32(XNUM,'(int32)0')),'týdnů','týdny'))"
+}
+
+macro = {
+	description = "den / dny / dní by number"
+	definition = "CZDays(XNUM)"
+	replace_with = "SelectLocalization(EqualTo_int32(XNUM,'(int32)1'),'den',SelectLocalization(Or(GreaterThan_int32(XNUM,'(int32)4'),EqualTo_int32(XNUM,'(int32)0')),'dní','dny'))"
+}
+
+macro = {
+	description = "měsíc / měsíce / měsíců by number"
+	definition = "CZMonths(XNUM)"
+	replace_with = "SelectLocalization(EqualTo_int32(XNUM,'(int32)1'),'měsíc',SelectLocalization(Or(GreaterThan_int32(XNUM,'(int32)4'),EqualTo_int32(XNUM,'(int32)0')),'měsíců','měsíce'))"
+}
+
+macro = {
+	description = "rok / roky / let by number"
+	definition = "CZYears(XNUM)"
+	replace_with = "SelectLocalization(EqualTo_int32(XNUM,'(int32)1'),'rok',SelectLocalization(Or(GreaterThan_int32(XNUM,'(int32)4'),EqualTo_int32(XNUM,'(int32)0')),'let','roky'))"
+}
 
 macro = {
 	description = "Declined party name with tooltip, cases N G D A L I"

@@ -1,8 +1,8 @@
 ﻿l_polish:
  je_ukraine_cultural_renaissance: "Ukrajinské obrození" # todo: NEW TRANSLATION
  je_ukraine_cultural_renaissance_reason: "Po potlačení hajdamáckých povstání se sen o nezávislém ukrajinském státě zdá vzdálenější než kdy dřív. Zatímco však meče selhaly, zastánci ukrajinské věci si brousili pera. Autoři, básníci a novináři, povzbuzení liberálním duchem doby, jsou ochotni riskovat vězení či vyhnanství, aby sen udrželi při životě. Možná se jim podaří znovu zažehnout plamen." # todo: NEW TRANSLATION
- je_ukraine_cultural_renaissance_hromada_info: "@information! Spolky [concept_hromada] se budou objevovat v [GetCulture('ukrainian').GetName] [Concept('concept_homeland','$concept_homelands|q$')] v zemi [ROOT.GetCountry.GetName], dokud bude tento zápis v deníku aktivní." # todo: NEW TRANSLATION
- je_ukraine_cultural_renaissance_prosvita_info: "@information! Spolky [concept_prosvita] se budou objevovat v [GetCulture('ukrainian').GetName] [Concept('concept_homeland','$concept_homelands|q$')] v zemi [ROOT.GetCountry.GetName], dokud bude tento zápis v deníku aktivní." # todo: NEW TRANSLATION
+ je_ukraine_cultural_renaissance_hromada_info: "@information! Spolky [concept_hromada] se budou objevovat v [GetCulture('ukrainian').GetAltName('adj_yych')|l] [Concept('concept_homeland','domovinách')] v zemi [ROOT.GetCountry.GetName], dokud bude tento zápis v deníku aktivní." # todo: CHANGED (predtym: @information! Spolky [concept_hromada] se budou objevovat v [GetCulture('ukrainian').GetName] [Concept('concept_homeland)
+ je_ukraine_cultural_renaissance_prosvita_info: "@information! Spolky [concept_prosvita] se budou objevovat v [GetCulture('ukrainian').GetAltName('adj_yych')|l] [Concept('concept_homeland','domovinách')] v zemi [ROOT.GetCountry.GetName], dokud bude tento zápis v deníku aktivní." # todo: CHANGED (predtym: @information! Spolky [concept_prosvita] se budou objevovat v [GetCulture('ukrainian').GetName] [Concept('concept_homelan)
  je_ukraine_cultural_renaissance_reason_hromada_permitted: "$je_ukraine_cultural_renaissance_reason$\n\n$je_ukraine_cultural_renaissance_hromada_info$ Bude jim dovoleno svobodně působit." # todo: NEW TRANSLATION
  je_ukraine_cultural_renaissance_reason_hromada_surveilled: "$je_ukraine_cultural_renaissance_reason$\n\n$je_ukraine_cultural_renaissance_hromada_info$ Budou pod dohledem, což sníží účinky a dobu trvání modifikátoru." # todo: NEW TRANSLATION
  je_ukraine_cultural_renaissance_reason_hromada_suppressed: "$je_ukraine_cultural_renaissance_reason$\n\n$je_ukraine_cultural_renaissance_hromada_info$ Budou potlačeny, což sníží účinky a dobu trvání modifikátoru." # todo: NEW TRANSLATION
@@ -10,8 +10,8 @@
  je_ukraine_cultural_renaissance_reason_prosvita_self_funded: "$je_ukraine_cultural_renaissance_reason$\n\n$je_ukraine_cultural_renaissance_prosvita_info$ Budou si zajišťovat financování samy." # todo: NEW TRANSLATION
  je_ukraine_cultural_renaissance_reason_prosvita_suppressed: "$je_ukraine_cultural_renaissance_reason$\n\n$je_ukraine_cultural_renaissance_prosvita_info$ Budou potlačeny, což ve státě vyvolá [Concept('concept_radical','$concept_radicals|q$')]." # todo: NEW TRANSLATION
  je_ukraine_cultural_renaissance_map_fervor: "[GetCulture('ukrainian').GetName] [concept_fervor]: [GetCulture('ukrainian').GetCurrentFervor|v0]" # todo: NEW TRANSLATION
- je_ukraine_cultural_renaissance_map_homeland: "[ROOT.GetState.GetName] je [concept_homeland] kultury [GetCulture('ukrainian').GetName]" # todo: NEW TRANSLATION
- je_ukraine_cultural_renaissance_map_culture_percent: "[SCOPE.GetValue('ukrainian_culture_percent')|v0%] [Concept('concept_pop','$concept_pops|q$')] ve státě [ROOT.GetState.GetName] jsou kultury [GetCulture('ukrainian').GetName]" # todo: NEW TRANSLATION
+ je_ukraine_cultural_renaissance_map_homeland: "[ROOT.GetState.GetName] je [concept_homeland] [GetCulture('ukrainian').GetAltName('adj_ee')|l] kultury" # todo: NEW TRANSLATION
+ je_ukraine_cultural_renaissance_map_culture_percent: "[SCOPE.GetValue('ukrainian_culture_percent')|v0%] [Concept('concept_pop','$concept_pops|q$')] ve státě [ROOT.GetState.GetName] jsou [GetCulture('ukrainian').GetAltName('adj_ee')|l] kultury" # todo: NEW TRANSLATION
  je_ukraine_cultural_renaissance_map_hromada: "Ve státě [ROOT.GetState.GetName] působí spolek [concept_hromada]" # todo: NEW TRANSLATION
  je_ukraine_cultural_renaissance_map_prosvita: "Ve státě [ROOT.GetState.GetName] působí spolek [concept_prosvita]" # todo: NEW TRANSLATION
  notification_hromada_appears_name: "Ve státě [SCOPE.GetRootScope.GetState.GetStateRegion.GetName] vznikla Hromada" # todo: NEW TRANSLATION
@@ -31,20 +31,20 @@
  notification_prosvita_appears_suppressed_name: "Prosvita ve státě [SCOPE.GetRootScope.GetState.GetStateRegion.GetName] potlačena" # todo: NEW TRANSLATION
  notification_prosvita_appears_suppressed_desc: "$notification_prosvita_appears_desc$ Byla rozpuštěna státem [SCOPE.GetRootScope.GetState.GetOwner.GetAdjective]." # todo: NEW TRANSLATION
  cultural_renaissance: "Kulturní obrození" # todo: NEW TRANSLATION
- ukraine_national_movement: "$TAB$#T Národní hnutí kultury [GetCulture('ukrainian').GetName]#!" # todo: NEW TRANSLATION
- belarus_national_movement: "$TAB$#T Národní hnutí kultury [GetCulture('byelorussian').GetName]#!" # todo: NEW TRANSLATION
+ ukraine_national_movement: "$TAB$#T Národní hnutí [GetCulture('ukrainian').GetAltName('adj_ee')|l] kultury#!" # todo: NEW TRANSLATION
+ belarus_national_movement: "$TAB$#T Národní hnutí [GetCulture('byelorussian').GetAltName('adj_ee')|l] kultury#!" # todo: NEW TRANSLATION
  je_cultural_renaissance_bar_desc: "Obrození: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%1]#!" # todo: NEW TRANSLATION
  je_cultural_renaissance_bar_desc_2: "Úpadek: #v [Divide_CFixedPoint(Subtract_CFixedPoint(ScriptedProgressBar.GetMaxValue, JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)), Subtract_CFixedPoint(ScriptedProgressBar.GetMaxValue, ScriptedProgressBar.GetMinValue))|v%]#!" # todo: NEW TRANSLATION
  je_cultural_renaissance_bar_max: "$poland_reds_max_strength$" # todo: NEW TRANSLATION
  je_cultural_renaissance_bar_min: "$poland_whites_max_strength$" # todo: NEW TRANSLATION
- je_cr_ukraine_bar_fervor: "#v 10 %#! [concept_fervor] kultury [GetCulture('ukrainian').GetName]" # todo: NEW TRANSLATION
- je_cr_ukraine_bar_homeland_decree: "libovolný stát [concept_homeland] kultury [GetCulture('ukrainian').GetName] s [concept_decree] [GetDecreeType('decree_promote_national_values').GetName] nebo [GetDecreeType('decree_promote_national_values_tsarpoints').GetName]" # todo: NEW TRANSLATION
- je_cr_ukraine_bar_homeland_decree_multiple: "5 států [concept_homeland] kultury [GetCulture('ukrainian').GetName] s [concept_decree] [GetDecreeType('decree_promote_national_values').GetName] nebo [GetDecreeType('decree_promote_national_values_tsarpoints').GetName]" # todo: NEW TRANSLATION
+ je_cr_ukraine_bar_fervor: "#v 10 %#! [concept_fervor] [GetCulture('ukrainian').GetAltName('adj_ee')|l] kultury" # todo: NEW TRANSLATION
+ je_cr_ukraine_bar_homeland_decree: "libovolný stát [concept_homeland] [GetCulture('ukrainian').GetAltName('adj_ee')|l] kultury s [concept_decree] [GetDecreeType('decree_promote_national_values').GetName] nebo [GetDecreeType('decree_promote_national_values_tsarpoints').GetName]" # todo: NEW TRANSLATION
+ je_cr_ukraine_bar_homeland_decree_multiple: "5 států [concept_homeland] [GetCulture('ukrainian').GetAltName('adj_ee')|l] kultury s [concept_decree] [GetDecreeType('decree_promote_national_values').GetName] nebo [GetDecreeType('decree_promote_national_values_tsarpoints').GetName]" # todo: NEW TRANSLATION
  je_cultural_renaissance_ukraine_independent_modifier: "Pokud bude #v $UKR$#! někdy v budoucnu propuštěna, získá:" # todo: NEW TRANSLATION
  je_cultural_renaissance_ukraine_event_independence: "Je pravděpodobnější, že se #v $UKR$#! v budoucích #b událostech#! osamostatní" # todo: NEW TRANSLATION
- je_cr_belarus_bar_fervor: "#v 10 %#! [concept_fervor] kultury [GetCulture('byelorussian').GetName]" # todo: NEW TRANSLATION
- je_cr_belarus_bar_homeland_decree: "libovolný stát [concept_homeland] kultury [GetCulture('byelorussian').GetName] s [concept_decree] [GetDecreeType('decree_promote_national_values').GetName] nebo [GetDecreeType('decree_promote_national_values_tsarpoints').GetName]" # todo: NEW TRANSLATION
- je_cr_belarus_bar_homeland_decree_multiple: "4 státy [concept_homeland] kultury [GetCulture('byelorussian').GetName] s [concept_decree] [GetDecreeType('decree_promote_national_values').GetName] nebo [GetDecreeType('decree_promote_national_values_tsarpoints').GetName]" # todo: NEW TRANSLATION
+ je_cr_belarus_bar_fervor: "#v 10 %#! [concept_fervor] [GetCulture('byelorussian').GetAltName('adj_ee')|l] kultury" # todo: NEW TRANSLATION
+ je_cr_belarus_bar_homeland_decree: "libovolný stát [concept_homeland] [GetCulture('byelorussian').GetAltName('adj_ee')|l] kultury s [concept_decree] [GetDecreeType('decree_promote_national_values').GetName] nebo [GetDecreeType('decree_promote_national_values_tsarpoints').GetName]" # todo: NEW TRANSLATION
+ je_cr_belarus_bar_homeland_decree_multiple: "4 státy [concept_homeland] [GetCulture('byelorussian').GetAltName('adj_ee')|l] kultury s [concept_decree] [GetDecreeType('decree_promote_national_values').GetName] nebo [GetDecreeType('decree_promote_national_values_tsarpoints').GetName]" # todo: NEW TRANSLATION
  je_cultural_renaissance_belarus_independent_modifier: "Pokud bude #v $BYE$#! někdy v budoucnu propuštěna, získá:" # todo: NEW TRANSLATION
  je_cultural_renaissance_belarus_event_independence: "Je pravděpodobnější, že se #v $BYE$#! v budoucích #b událostech#! osamostatní" # todo: NEW TRANSLATION
  cultural_foundation: "Kulturní základna" # todo: NEW TRANSLATION
@@ -54,8 +54,8 @@
  je_belarus_cultural_renaissance_reason: "Obyvatelé zemí zvaných Bílá Rus byli nejprve poddanými Polsko-litevského společenství a později Ruské říše, a jejich vlastní kulturní identita je proto zpochybňována. Z této bouřlivé doby však může vzejít něco nového: touha vytvořit vlastní národ." # todo: NEW TRANSLATION
  je_belarus_cultural_renaissance_trigger_poland: "[concept_journal_entry] #v $je_congress_poland$#! skončil vítězstvím #b Červených#!" # todo: NEW TRANSLATION
  je_belarus_cultural_renaissance_map_fervor: "[GetCulture('byelorussian').GetName] [concept_fervor]: [GetCulture('byelorussian').GetCurrentFervor|v0]" # todo: NEW TRANSLATION
- je_belarus_cultural_renaissance_map_homeland: "[ROOT.GetState.GetName] je [concept_homeland] kultury [GetCulture('byelorussian').GetName]" # todo: NEW TRANSLATION
- je_belarus_cultural_renaissance_map_culture_percent: "[SCOPE.GetValue('byelorussian_culture_percent')|v0%] [Concept('concept_pop','$concept_pops|q$')] ve státě [ROOT.GetState.GetName] jsou kultury [GetCulture('byelorussian').GetName]" # todo: NEW TRANSLATION
+ je_belarus_cultural_renaissance_map_homeland: "[ROOT.GetState.GetName] je [concept_homeland] [GetCulture('byelorussian').GetAltName('adj_ee')|l] kultury" # todo: NEW TRANSLATION
+ je_belarus_cultural_renaissance_map_culture_percent: "[SCOPE.GetValue('byelorussian_culture_percent')|v0%] [Concept('concept_pop','$concept_pops|q$')] ve státě [ROOT.GetState.GetName] jsou [GetCulture('byelorussian').GetAltName('adj_ee')|l] kultury" # todo: NEW TRANSLATION
  cultural_renaissances_events.1.t: "Nejvyšší rusínská rada" # todo: NEW TRANSLATION
  cultural_renaissances_events.1.d: "Ve státě [SCOPE.sState('src_state').GetCityHubName] vznikla politická organizace, která prosazuje sjednocení ukrajinských zemí v rámci [ROOT.GetCountry.GetName] a širší používání ukrajinštiny i výuku v tomto jazyce." # todo: NEW TRANSLATION
  cultural_renaissances_events.1.f: "„Do týdne od chvíle, kdy tato rada oznámila barvy své vlajky, už na věži radnice vlaje žlutomodrý prapor. Opravdu čekají, že uvěříme, že s tím neměli nic společného?“\n\n„Nemyslím, že chtějí, abychom něčemu věřili. Chtějí, abychom věděli přesně to, co už teď víme jistě: mají vlajku a její barvy jsou žlutá a modrá.“" # todo: NEW TRANSLATION

@@ -92,7 +92,7 @@
  wild_west.2.f: "„Postavili jsme tu trať napříč nedotčenou zemí, ale stejně na nás přišli útočit! Jak máme něco dokázat, když jsou vlaky pořád napadány a koleje pořád trhány?“"
  wild_west.2.a: "Pošlete armádu!"
  wild_west.2.b: "Nemůžeme si dovolit poskytnout žádnou pomoc."
- wild_west.2.c: "Promluvme si s vůdci [SCOPE.sCulture('native_people_infringed').GetName] a uzavřeme dohodu."
+ wild_west.2.c: "Promluvme si s [SCOPE.sCulture('native_people_infringed').GetAltName('adj_yymi')|l] vůdci a uzavřeme dohodu." # todo: CHANGED (predtym: Promluvme si s vůdci [SCOPE.sCulture('native_people_infringed').GetName] a uzavřeme dohodu.)
  wild_west.3.t: "Přestřelka u O. K. Corralu"
  wild_west.3.d: "Strážci zákona ve státě [SCOPE.sState('OK_corral_state').GetName] se zapletli do přestřelky s několika kovboji. Následné vyšetřování odhalilo, že přestřelku pravděpodobně způsobila osobní rozepře mezi americkými maršály a zúčastněnými občany, nikoli prosazování zákona. Lidé požadují spravedlnost – proti strážcům zákona."
  wild_west.3.f: "„Tak co, chce ještě někdo zkusit štěstí? Vidíte tenhle odznak? Znamená, že tady velím já! Já jsem spravedlnost! A teď běžte, tady není nic k vidění.“"
@@ -105,7 +105,7 @@
  fsa_events.1.b: "Tyto problémy nelze vyřešit bez přerozdělení politické a ekonomické moci."
  fsa_reparation_cost: "Sociální výdaje"
  fsa_reparation_reward: "Reparace"
- every_yankee_state_in_root: "Každý [GetCulture('yankee').GetName] [Concept('concept_homeland','domovský')] [Concept('concept_state','stát')|l] v [GetPlayer.GetAltAdjective('L')]"
+ every_yankee_state_in_root: "Každý [GetCulture('yankee').GetAltName('adj_yy')] [Concept('concept_homeland','domovský')] [Concept('concept_state','stát')|l] v [GetPlayer.GetAltAdjective('L')]" # todo: CHANGED (predtym: Každý [GetCulture('yankee').GetName] [Concept('concept_homeland','domovský')] [Concept('concept_state','stát')|l] v [Get)
  je_acw_countdown: "Debata o otroctví"
  je_acw_countdown_reason: "Otrokáři a abolicionisté vedou po celé zemi stále vyhrocenější debatu. Dříve či později se přestanou argumenty vést slovy a začnou se vést kulkami."
  je_acw_countdown_complete: "Americká občanská válka začala."
@@ -116,13 +116,13 @@
  je_acw_reincorporate: "Znovu přijmout odtržené státy"
  je_acw_reincorporate_status: "Přiveďte bývalé secesionistické státy zpět do lůna země jako plnohodnotné začleněné státy."
  je_acw_reincorporate_reason: "Opětovné přijetí vzbouřených států zpět do Unie je nezbytné pro obnovení otřeseného ducha země a může pomoci vytvořit nové mocenské základny pro vládu."
- acw_reincorporate_loyalist_tt: "Alespoň #v [GetPlayer.MakeScope.ScriptValue('acw_reincorporate_dixie_loyalist_min')|0%]#! [GetCulture('dixie').GetName] [Concept('concept_pop','populace')] ve [Concept('concept_state','státě')] jsou [Concept('concept_loyalist','loajalisty')]" # todo: CONCEPT CASE
+ acw_reincorporate_loyalist_tt: "Alespoň #v [GetPlayer.MakeScope.ScriptValue('acw_reincorporate_dixie_loyalist_min')|0%]#! [GetCulture('dixie').GetAltName('adj_ee')|l] [Concept('concept_pop','populace')] ve [Concept('concept_state','státě')] jsou [Concept('concept_loyalist','loajalisty')]" # todo: CHANGED (predtym: Alespoň v [GetPlayer.MakeScope.ScriptValue('acw_reincorporate_dixie_loyalist_min')|0%] ! [GetCulture('dixie').GetName] [)
  je_acw_equality: "Rovnost pro všechny"
  je_acw_equality_status: "Vytvořte systém, který uznává všechny muže, ze Severu i Jihu, černé i bílé, za skutečně rovné."
  je_acw_equality_reason: "Tato země vedla válku kvůli hlubokým problémům, které byly po generace zakrývány, dokud se nestaly příliš velkými na to, aby je bylo možné ignorovat. Musíme se vyhnout opakování této katastrofy a postavit se problémům čelem, aby nebyly ponechány hnít další století."
  je_acw_wild_wild_west: "Divoký, divoký západ"
  je_acw_wild_wild_west_reason: "Západní pohraničí bylo rozníceno nepokoji ve zbytku země. Musíme najít způsob, jak je uklidnit."
- ACW_DIXIE_STATES_HEADER: "Všechny tyto [Concept('concept_state','státy')] jsou [Concept('concept_incorporated_state','začlenen')] a mají alespoň [GetPlayer.MakeScope.ScriptValue('acw_reincorporate_dixie_loyalist_min')|0v%] [GetCulture('dixie').GetName] [Concept('concept_loyalist','loajalisté')]:"
+ ACW_DIXIE_STATES_HEADER: "Všechny tyto [Concept('concept_state','státy')] jsou [Concept('concept_incorporated_state','začleněny')] a mají alespoň [GetPlayer.MakeScope.ScriptValue('acw_reincorporate_dixie_loyalist_min')|0v%] [GetCulture('dixie').GetAltName('adj_sti')|l] [Concept('concept_loyalist','loajalisté')]:" # todo: CHANGED (predtym: Všechny tyto [Concept('concept_state','státy')] jsou [Concept('concept_incorporated_state','začlenen')] a mají alespoň [)
  ACW_DIXIE_STATES_LIST_ENTRY: "[THIS.GetState.GetName]: $concept_incorporated$: [SelectLocalization(THIS.GetState.IsIncorporated,'@green_checkmark_box!','@simple_box!')] $dixie$ $concept_loyalists$: [SelectLocalization(GreaterThanOrEqualTo_CFixedPoint(THIS.ScriptValue('dixie_loyalist_fraction'), THIS.ScriptValue('acw_reincorporate_dixie_loyalist_min') ),'@green_checkmark_box!','@simple_box!')] ([THIS.ScriptValue('dixie_loyalist_fraction')|%+1])"
  ACW_REINCORPORATE_TT: "$ACW_DIXIE_STATES_HEADER$\n[GetScriptedGui('je_acw_reincoprorate_states_sgui').ExecuteTooltip(GuiScope.SetRoot(ROOT.GetCountry.MakeScope).End)]"
  je_acw_reincorporate_state_unionist: "[THIS.GetState.GetName] se přiklonil k Unii." # todo: NEW TRANSLATION

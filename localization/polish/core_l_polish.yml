@@ -12,7 +12,7 @@
  AI_STRATEGIES_SUMMARY_COUNTRY: "[Country.GetAttitudeTowards(GetPlayer.Self).GetStrategicDesireDesc]"
  AI_STRATEGY_ITEM: "#v [AIStrategy.GetName]#!"
  HOVER_STATE_MILITARY_LENS: "[STATE.GetBuilding('building_barrack').GetCombatUnitProduction] z [STATE.GetBuilding('building_barrack').GetName]\n[STATE.GetBuilding('building_naval_base').GetCombatUnitProduction] z [STATE.GetBuilding('building_naval_base').GetName]"
- HOVER_STATE_TRADE_LENS: "Součást [State.GetMarket.GetName]\n[Concept('concept_infrastructure','Infrastruktura')] bilance: [State.GetInfrastructureBalance|0+=]"
+ HOVER_STATE_TRADE_LENS: "Součást [State.GetMarket.GetCustom('MARKET_G_TT')]\n[Concept('concept_infrastructure','Infrastruktura')] bilance: [State.GetInfrastructureBalance|0+=]" # todo: CHANGED (predtym: Součást [State.GetMarket.GetName]\n[Concept('concept_infrastructure','Infrastruktura')] bilance: [State.GetInfrastructur)
  HOVER_STATE_DEBUG_TOOLTIP: "$TOOLTIP_DELIMITER$\n$HOVER_STATE_DEBUG_INFO$\n$HOVER_LAND_PROVINCE_TOOLTIP_DEBUG$\n$HOVER_STATE_DEBUG_TOOLTIP_PLAYER_INFO$"
  HOVER_STATE_DEBUG_INFO: "ID státu: #variable [STATE.GetID]#!\nID země: #variable [STATE.GetCountry.GetID]#! (#variable [STATE.GetCountry.GetTagName]#!)"
  HOVER_STATE_DEBUG_TOOLTIP_PLAYER_INFO: "IsPlayer = #variable [SelectLocalization(STATE.GetOwner.IsPlayer, 'ANO', 'NE')]#!\nIsLocalPlayer = #variable [SelectLocalization(STATE.GetOwner.IsLocalPlayer, 'ANO', 'NE')]#!\nIsAI = #variable [SelectLocalization(STATE.GetOwner.IsAI, 'ANO', 'NE')]#!"
@@ -195,13 +195,13 @@
  DEPLOY_MILITARY_FORMATION_TO_SEA_NODE_NO_ADMIRALS: "$FORMATION_NAME$ #b nemůže#! být nasazen na $SEA_NODE_NAME$, protože nemá žádné velící [Concept('concept_admiral','admíraly')]"
  SPLIT_MILITARY_FORMATION_INVADING: "Nelze rozdělit [Concept('concept_military_formation','formaci')], protože se účastní probíhající [Concept('concept_invasion','invaze')]"
  MERGE_MILITARY_FORMATIONS_DESC: "[ConcatIfNeitherEmpty('$ERRORS|q$', '\n\n')][Concept('concept_unit','vojenské jednotky')] a [Concept('concept_commander','velitelé')|l] budou převedeni do [MilitaryFormation.GetName]" # todo: CHANGED (predtym: [ConcatIfNeitherEmpty('$ERRORS|q$', '\n\n')][Concept('concept_military_formation','$concept_military_formations|q$')] a )
- MERGE_MILITARY_FORMATIONS_FORMATION_ERRORS: "@red_cross! [MilitaryFormation.GetName] nelze sloučit[AddTextIf(Not(StringIsEmpty('$ERRORS|q$')), '\n #indent_newline:3 $ERRORS$#!')]" # todo: CHANGED (predtym: @red_cross! [MilitaryFormation.GetName] nelze sloučit[AddTextIf(Not(StringIsEmpty('$ERRORS|q$')), '\n indent_newline:3 $)
+ MERGE_MILITARY_FORMATIONS_FORMATION_ERRORS: "@red_cross! [MilitaryFormation.GetName] nelze sloučit[AddTextIf(Not(StringIsEmpty('$ERRORS|q$')), '\n #indent_newline:3 $ERRORS|q$#!')]" # todo: CHANGED (predtym: @red_cross! [MilitaryFormation.GetName] nelze sloučit[AddTextIf(Not(StringIsEmpty('$ERRORS|q$')), '\n indent_newline:3 $)
  MERGE_MILITARY_FORMATIONS_SOURCE_IS_DEMOBILIZING: "Nelze převést [Concept('concept_battalion','prapory')] během ochlazení demobilizace na mobilizovanou [Concept('concept_army','armádu')]" # todo: CONCEPT CASE
  MERGE_MILITARY_FORMATIONS_UNREACHABLE: "$FORMATION_NAME$ #b nemůže#! dosáhnout $TARGET_FORMATION_NAME$"
  MERGE_MILITARY_FORMATIONS_FLEET_BUSY: "$FORMATION_NAME$ a $TARGET_FORMATION_NAME$ se momentálně nemohou sloučit, protože přepravní flotila je zaneprázdněná" # todo: NEW TRANSLATION
  MERGE_MILITARY_FORMATIONS_TARGET_NAVAL_INVADING: "Nelze sloučit [Concept('concept_military_formation','formace')], protože cílový útvar je zapojen do probíhající [Concept('concept_naval_invasion','námořní invaze')]" # todo: NEW TRANSLATION
  SET_CHARACTER_ORDER_UNABLE_TO_ORDER_X_CHARACTERS: "Nelze změnit [Concept('concept_order','rozkaz')|l] pro $NUM_UNABLE|v$ [Concept('concept_commander', 'velitele')]"
- SET_CHARACTER_ORDER_CHARACTER_ERRORS: "[Character.GetFullName] nemůže použít tento rozkaz[AddTextIf(Not(StringIsEmpty('$ERRORS|q$')), '\n #indent_newline:3 $ERRORS$#!')]" # todo: CHANGED (predtym: [Character.GetFullName] nemůže použít tento rozkaz[AddTextIf(Not(StringIsEmpty('$ERRORS|q$')), '\n indent_newline:3 $ERR)
+ SET_CHARACTER_ORDER_CHARACTER_ERRORS: "[Character.GetFullName] nemůže použít tento rozkaz[AddTextIf(Not(StringIsEmpty('$ERRORS|q$')), '\n #indent_newline:3 $ERRORS|q$#!')]" # todo: CHANGED (predtym: [Character.GetFullName] nemůže použít tento rozkaz[AddTextIf(Not(StringIsEmpty('$ERRORS|q$')), '\n indent_newline:3 $ERR)
  STATION_MILITARY_FORMATION_IN_HQ_REDUNDANT: "$FORMATION_NAME$ již je umístěn v #b $HQ_NAME$#!"
  STATION_MILITARY_FORMATION_IN_HQ_INVADING: "$FORMATION_NAME$ #b nelze#! umístit do #b $HQ_NAME$#! protože se účastní probíhající [Concept('concept_invasion','invaze')]"
  STATION_MILITARY_FORMATION_IN_HQ_BATTLING: "$FORMATION_NAME$ #b nemůže#! být umístěn v #b $HQ_NAME$#!, protože se účastní aktivní [Concept('concept_battle','bitvy')]"

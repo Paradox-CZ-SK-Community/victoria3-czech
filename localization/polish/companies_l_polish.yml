@@ -26,11 +26,11 @@
  CANNOT_ESTABLISH_ADDITIONAL_COMPANY: "Nemůžeme založit další $COMPANIES$"
  COMPANY_NEEDS_BUILDING_POTENTIAL: "Má surovinový potenciál pro alespoň jednu z [Concept('concept_building','budovy')], na které se tato [Concept('concept_company','společnost')] specializuje"
  COMPANY_CANNOT_ESTABLISH_ON_COOLDOWN: "Tato [Concept('concept_company','společnost')] byla nedávno rozpuštěna, nemůžeme ji znovu založit do [Date.GetString|v]"
- COMPANY_CANNOT_ESTABLISH_NOT_ENOUGH_ASSETS: "Vyžaduje $TOTAL|v$ [SelectLocalization(EqualTo_int32('(int32)$TOTAL$', '(int32)1'),'BUILDING_NATIONALIZE_LEVEL_SINGULAR','BUILDING_NATIONALIZE_LEVEL_PLURAL')] z [SelectLocalization( EqualTo_int32('(int32)$COUNT$', '(int32)1'), '', 'libovolné kombinace ' )]$LIST$ v jednom [Concept('concept_state','státě')], které jsou [Concept('concept_privately_owned','soukromě vlastněno')] nebo [Concept('concept_nationally_owned','národní vlastnictví')] zemí [COUNTRY.GetName] a nejsou vlastněny žádnou [Concept('concept_company','společnost')] (aktuálně $LEVEL|v$)" # todo: CONCEPT CASE
+ COMPANY_CANNOT_ESTABLISH_NOT_ENOUGH_ASSETS: "Vyžaduje $TOTAL|v$ [SelectLocalization(EqualTo_int32('(int32)$TOTAL|q$', '(int32)1'),'BUILDING_NATIONALIZE_LEVEL_SINGULAR','BUILDING_NATIONALIZE_LEVEL_PLURAL')] z [SelectLocalization( EqualTo_int32('(int32)$COUNT|q$', '(int32)1'), '', 'libovolné kombinace ' )]$LIST$ v jednom [Concept('concept_state','státě')], které jsou [Concept('concept_privately_owned','soukromě vlastněno')] nebo [Concept('concept_nationally_owned','národní vlastnictví')] zemí [COUNTRY.GetName] a nejsou vlastněny žádnou [Concept('concept_company','společnost')] (aktuálně $LEVEL|v$)" # todo: CONCEPT CASE
  COMPANY_BUILDING_TYPE_LIST_ITEM: "[BUILDING_TYPE.GetName]"
  COMPANY_CANNOT_ESTABLISH_NO_STATE: "Není k dispozici žádný [Concept('concept_state','stát')] pro [GetBuildingType('building_company_headquarter').GetName]"
  COMPANY_CANNOT_ESTABLISH_BY_COMPANY: "#b Nepovoleno#! pro [GetSubjectType('subject_type_chartered_company').GetName], jako je [Country.GetName]"
- COMPANY_CANNOT_ESTABLISH_IS_INSURRECTIONARY: "[Concept('concept_insurrectionary','Vzpouřenecké')] [Concept('concept_country','země')] nemohou zakládat [Concept('concept_company','společnosti')]"
+ COMPANY_CANNOT_ESTABLISH_IS_INSURRECTIONARY: "[Concept('concept_insurrection', 'Vzpouřenecké')] [Concept('concept_country','země')] nemohou zakládat [Concept('concept_company','společnosti')]" # todo: CHANGED (predtym: [Concept('concept_insurrectionary','Vzpouřenecké')] [Concept('concept_country','země')] nemohou zakládat [Concept('conce)
  COMPANY_FASTPROSPERITY_IS_ACTIVE: "„fastprosperity“ je aktivní"
  COMPANY_PRODUCING_PRESTIGE_GOODS_HEADER: "[SelectLocalization(Company.IsProducingPrestigeGoods,'COMPANY_PRESTIGE_GOODS_ENABLED','COMPANY_PRESTIGE_GOODS_DISABLED')]"
  COMPANY_PRESTIGE_GOODS_DISABLED: "@red_cross! $PRESTIGE_GOODS_CONCEPT$ (#n deaktivováno#!)"
@@ -50,16 +50,16 @@
  COMPANY_CONSTRUCTION_BONUS_HEADER: "[Country.GetCompanyConstructionEfficiencyBonusFormatted] $country_company_construction_efficiency_bonus_add$"
  COMPANY_CONSTRUCTION_EFFICIENCY_BONUS: "#tooltippable #tooltip:$BREAKDOWN_TAG$ $VAL|=+1%$#!#! $country_company_construction_efficiency_bonus_add$"
  COMPANY_CONSTRUCTION_EFFICIENCY_BONUS_FORMATTED: "#tooltippable #tooltip:$BREAKDOWN_TAG$ $VAL|=+1%$#!#!"
- COMPANY_CONSTRUCTION_EFFICIENCY_BONUS_DESC: "#header Bonus k výstavbě [Concept('concept_company','společnosti')]\n$VAL|+=0%$#! aktuálně\n$TOOLTIP_DELIMITER$\n[ConcatIfNeitherEmpty( '#title Kvůli:#!\n', ConcatIfNeitherEmpty('$BREAKDOWN$', '\n' ) )]\n$country_company_construction_efficiency_bonus_add_desc$" # todo: CONCEPT CASE
+ COMPANY_CONSTRUCTION_EFFICIENCY_BONUS_DESC: "#header Bonus k výstavbě [Concept('concept_company','společnosti')]\n$VAL|+=0%$#! aktuálně\n$TOOLTIP_DELIMITER$\n[ConcatIfNeitherEmpty( '#title Kvůli:#!\n', ConcatIfNeitherEmpty('$BREAKDOWN|q$', '\n' ) )]\n$country_company_construction_efficiency_bonus_add_desc$" # todo: CONCEPT CASE
  COMPANY_CONSTRUCTION_EFFICIENCY_BONUS_MULTIPLIER_DESC: "Vynásobeno hodnotou $VAL|v$ kvůli: #indent_newline:3 \nBudující [Concept('concept_building', '$concept_building_industry|q$')|l] #b není#! pro $concept_company$ běžně dostupná#!" # todo: CHANGED (predtym: Vynásobeno hodnotou $VAL|v$ kvůli: indent_newline:3 \nBudující [Concept('concept_building', '$concept_building_industry|)
  COMPANY_THROUGHPUT_BONUS_FORMATTED: "#tooltippable #tooltip:$BREAKDOWN_TAG$ $VAL|=+1%$#!#!"
  COMPANY_THROUGHPUT_BONUS_MULT: "Násobitel $MULT|v$ z $LEVEL|v$ z celkových $TOTAL|v$ úrovní vlastněných budovou [GetBuildingType('building_company_headquarter').GetName]"
- COMPANY_THROUGHPUT_BONUS_DESC: "#header Bonus k průtoku [Concept('concept_company','společnosti')]: $VAL|=+1%$#!\n$TOOLTIP_DELIMITER$\n[ConcatIfNeitherEmpty('$BREAKDOWN$', '\n')]\n$country_company_construction_efficiency_bonus_add_desc$" # todo: CONCEPT CASE
+ COMPANY_THROUGHPUT_BONUS_DESC: "#header Bonus k průtoku [Concept('concept_company','společnosti')]: $VAL|=+1%$#!\n$TOOLTIP_DELIMITER$\n[ConcatIfNeitherEmpty('$BREAKDOWN|q$', '\n')]\n$country_company_construction_efficiency_bonus_add_desc$" # todo: CONCEPT CASE
  COMPANY_THROUGHPUT_BONUS_HEADER: "[Country.GetCompanyThroughputBonusFormatted] $country_company_throughput_bonus_add$"
- COMPANY_THROUGHPUT_BUILDING_BONUS_DESC: "#header Bonus k průtoku [Concept('concept_company','společnosti')]: $VAL|=+1%$#!\n$TOOLTIP_DELIMITER$\n[ConcatIfNeitherEmpty('$BREAKDOWN$', '\n')]\n$country_company_construction_efficiency_bonus_add_desc$" # todo: CONCEPT CASE
+ COMPANY_THROUGHPUT_BUILDING_BONUS_DESC: "#header Bonus k průtoku [Concept('concept_company','společnosti')]: $VAL|=+1%$#!\n$TOOLTIP_DELIMITER$\n[ConcatIfNeitherEmpty('$BREAKDOWN|q$', '\n')]\n$country_company_construction_efficiency_bonus_add_desc$" # todo: CONCEPT CASE
  COMPANY_THROUGHPUT_BONUS: "#tooltippable #tooltip:$BREAKDOWN_TAG$ $VALUE|=+1%$#!#! od [Company.GetName]"
  COUNTRY_THROUGHPUT_BONUS: "#tooltippable #tooltip:$BREAKDOWN_TAG$ $VALUE|=+1%$#!#! od [Country.GetName]"
- COMPANY_BONUS_PENALTY_MULT: "Postih $VAL|=+0%$ od země [COUNTRY.GetName] za překročení limitu společností, které lze založit (aktuálně [COUNTRY.GetNumCompanies|v] z [COUNTRY.GetMaxNumCompanies|v], což vede k násobiteli #n x[Negate('(CFixedPoint)$PENALTY$')]#!)"
+ COMPANY_BONUS_PENALTY_MULT: "Postih $VAL|=+0%$ od země [COUNTRY.GetName] za překročení limitu společností, které lze založit (aktuálně [COUNTRY.GetNumCompanies|v] z [COUNTRY.GetMaxNumCompanies|v], což vede k násobiteli #n x[Negate('(CFixedPoint)$PENALTY|q$')]#!)" # todo: CHANGED (predtym: Postih $VAL|=+0%$ od země [COUNTRY.GetName] za překročení limitu společností, které lze založit (aktuálně [COUNTRY.GetNu)
  ALREADY_ESTABLISHED_COMPANY: "Ještě nebyla založena [Concept('concept_company','společnost')] [COMPANY_TYPE.GetName|v]"
  OTHER_COUNTRY_ALREADY_ESTABLISHED_COMPANY: "[COUNTRY.GetName] ještě nezaložila [Concept('concept_company','společnost')] [COMPANY_TYPE.GetName|v]"
  HAS_NOT_ESTABLISHED_COMPANY: "Ještě jsme nezaložili [Concept('concept_company','společnost')] [COMPANY_TYPE.GetName|v]"
@@ -77,9 +77,12 @@
  COMPANY_TYPE_HEADQUARTER_STATE: "Možné sídlo: [CompanyType.GetPotentialState.GetCountry.GetFlagTextIcon] [CompanyType.GetPotentialState.GetName]"
  COMPANY_PROSPERITY_MODIFIER_HEADER: "Aktivuje se, když je [Concept('concept_prosperity','prosperujúci')]:"
  COMPANY_TYPE_PROSPERITY_MODIFIER: "[CompanyType.GetProsperityModifier.GetDesc]"
- COMPANY_PROSPERITY_TOOLTIP: "#header [Company.GetName] [Concept('concept_prosperity','prosperita')]#!\n$COMPANY_PROSPERITY_FORMATTED$\n$TOOLTIP_DELIMITER$\nCíl je [Company.GetTargetProsperity|v0] kvůli:#indent_newline:2   \n[Company.GetTargetProsperityBreakdown]#!"
+ COMPANY_PROSPERITY_TOOLTIP: "#header [Company.GetName] [Concept('concept_prosperity','prosperita')]#!\n$COMPANY_PROSPERITY_FORMATTED$\n$TOOLTIP_DELIMITER$\nCíl je [Company.GetTargetProsperity|v0] kvůli:#indent_newline:2   \n[Company.GetTargetProsperityBreakdown]#!\n\n$COMPANY_PROSPERITY_MODIFIERS$" # todo: CHANGED (predtym: header [Company.GetName] [Concept('concept_prosperity','prosperita')] !\n$COMPANY_PROSPERITY_FORMATTED$\n$TOOLTIP_DELIMI)
+ COMPANY_PROSPERITY_MODIFIERS: "$COMPANY_PROSPERITY_MODIFIERS_TITLE$#indent_newline:3 \n$COMPANY_PROSPERITY_MODIFIER$#!" # todo: NEW TRANSLATION
+ COMPANY_PROSPERITY_MODIFIERS_TITLE: "#title #tooltippable;tooltip:[Company.GetTooltipTag],COMPANY_PROSPERITY_LIMITS_TOOLTIP [SelectLocalization(Company.IsProsperous, 'ACTIVE', 'INACTIVE')]#! [Concept('concept_modifier','$concept_modifiers|q$')]:#!" # todo: NEW TRANSLATION
+ COMPANY_PROSPERITY_LIMITS_TOOLTIP: "#header [Concept('concept_modifier','Modifikátory')] [Concept('concept_prosperity','prosperující')] [Concept('concept_company','společnosti')]#!\nOvlivňují celou [Concept('concept_country','zemi')]\n$TOOLTIP_DELIMITER$\n$concept_modifiers$ jsou aktivní, dokud má tato [Concept('concept_company','společnost')] stav „$concept_prosperous$“. Stav „$concept_prosperous$“ získá, když její [Concept('concept_prosperity','prosperita')] dosáhne #v [GetDefine('NEconomy','COMPANY_PROSPERITY_BONUS_ACTIVATION_THRESHOLD')]#!, a ztratí stav „$concept_prosperous$“, když klesne pod #v [GetDefine('NEconomy','COMPANY_PROSPERITY_BONUS_DEACTIVATION_THRESHOLD')]#!." # todo: CHANGED (predtym: header [Concept('concept_prosperity','$concept_prosperous|q$')] [Concept('concept_company','Společnost')] [Concept('conc)
  COMPANY_PROSPERITY_FORMATTED: "@prosperity! [Company.GetProsperity|v0] [AddLocalizationIf(NotEqualTo_CFixedPoint(Company.GetProsperity, Company.GetTargetProsperity), 'COMPANY_TARGET_PROSPERITY_LINE')]"
- COMPANY_TARGET_PROSPERITY_LINE: "@arrow_right! [Company.GetTargetProsperity|v0] [Concept('concept_prosperity','prosperita')] $FORMATTED_PROSPERITY_CHANGE$"
+ COMPANY_TARGET_PROSPERITY_LINE: "@arrow_right! [Company.GetTargetProsperity|v0] [Concept('concept_prosperity','prosperita')] $FORMATTED_PROSPERITY_CHANGE$" # todo: CHANGED MINOR
  FORMATTED_PROSPERITY_CHANGE: "(#tooltippable;tooltip:[Company.GetTooltipTag],COMPANY_PROSPERITY_CHANGE_TOOLTIP [SelectLocalization(IsZero_CFixedPoint(Company.GetProsperityChange), 'PLUS_MINUS_ZERO', 'PROSPERITY_CHANGE')]#! každý týden)"
  COMPANY_TARGET_PROSPERITY_DESC: "#header Cíl [Concept('concept_prosperity','prosperita')]#!\nCíl: @prosperity! $VALUE|v1$\n$TOOLTIP_DELIMITER$\n$DETAILS$"
  COMPANY_PROSPERITY_CHANGE_DESC: "#header Týdenní změna [Concept('concept_prosperity','prosperita')]#!\n$VALUE|v1$ pro $COMPANY_NAME$\n$TOOLTIP_DELIMITER$\n$DETAILS$"
@@ -323,6 +326,7 @@
  company_eea: "Empresas Eléctricas Asociadas"
  company_construction_power_bloc: "Spojený stavební konglomerát"
  company_national_iranian_oil_tt: "Nemáme #bold Anglo-perskou ropnou společnost#! jako aktivní [Concept('concept_company','společnost')]."
+ company_national_iranian_oil_british_tt: "Nejsme #b $GBR_ADJ$#! stát a nemáme [Concept('concept_alliance','alianci')] s žádnou [Concept('concept_country','zemí')], která je #b $GBR_ADJ$#! stát#!" # todo: CHANGED (predtym: Nejsme b $GBR_ADJ$ ! a nemáme [Concept('concept_alliance','aliance')] se [Concept('concept_country','zeměmi')] b $GBR_AD)
  company_anglo_persian_oil_tt: "Nemáme #bold Národní íránskou ropnou společnost#! jako aktivní [Concept('concept_company','společnost')]."
  CANNOT_TOGGLE_COMPANY_GRANTED_CHARTER: "$DESC$"
  COMPANY_CHARTER_INVESTMENT: "$NAME$"

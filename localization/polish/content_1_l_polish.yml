@@ -163,13 +163,13 @@
  mass_reconversion_tt: "#variable 10%#! všech ne[SCOPE.sReligion('state_religion_scope').GetName] [Concept('concept_pop','populace')] v [SCOPE.sCountry('china_scope').GetAltAdjective('L')] konvertuje na [SCOPE.sReligion('state_religion_scope').GetName]." # todo: CHANGED (predtym: variable 10% ! všech ne[SCOPE.sReligion('state_religion_scope').GetName] [Concept('concept_pop','populace')] v [SCOPE.sC)
  heavenly.5.b: "Projevit milost a nabídnout bývalým povstalcům amnestii."
  heavenly.6.t: "Vzestup nebes"
- heavenly.6.d: "[ROOT.GetCountry.GetName] svrháví vládu kultury [SCOPE.sCulture('manchu_culture').GetName]. Náš stát musí přetrvat a šířit slovo Boží po celé Číně."
+ heavenly.6.d: "[ROOT.GetCountry.GetName] svrháví vládu [SCOPE.sCulture('manchu_culture').GetAltName('adj_ee')|l] kultury. Náš stát musí přetrvat a šířit slovo Boží po celé Číně." # todo: CHANGED (predtym: [ROOT.GetCountry.GetName] svrháví vládu kultury [SCOPE.sCulture('manchu_culture').GetName]. Náš stát musí přetrvat a šíř)
  heavenly.6.d1: "[ROOT.GetCountry.GetName] si zajistil nezávislost na [SCOPE.sCountry('china_scope').GetAltAdjective('L')]. Náš stát musí přetrvat a být schopen se bránit proti odvetě [SCOPE.sCountry('china_scope').GetAdjective]."
  heavenly.6.f: "Když lidé na této zemi nebudou nic držet pro vlastní potřebu, ale vše odevzdají Bohu k společnému užívání, pak bude mít každé místo stejný podíl a všichni budou oděni i nasyceni."
  heavenly.6.a: "Upřednostnit šíření slova Božího mezi lidem."
  heavenly.6.b: "Reformy Nového pojednání posunou náš stát vpřed."
  heavenly.6.b1: "Nové pojednání [SCOPE.sCharacter('hong_rengan_scope').GetFullName] nás posune vpřed."
- heavenly.6.c: "Připravíme se na novou válku proti [SCOPE.sCulture('manchu_culture').GetName] ďáblům."
+ heavenly.6.c: "Připravíme se na novou válku proti [SCOPE.sCulture('manchu_culture').GetAltName('adj_yym')|l] ďáblům." # todo: CHANGED (predtym: Připravíme se na novou válku proti [SCOPE.sCulture('manchu_culture').GetName] ďáblům.)
  heavenly.6.e: "Nastal čas navázat vztahy se západními mocnostmi."
  je_taiping: "Zničit Nebeské království"
  je_taiping_status: "Porazit povstání Nebeského království."
@@ -360,17 +360,16 @@
  communism_variable_at_full_tt: "#bold Ukazatel postupu#! dosáhl #variable 100%#!"
  communism_variable_at_zero_tt: "#bold Ukazatel postupu#! byl snížen na #variable 0%#!"
  je_communism_1: "Přízrak obcházející svět"
- je_communism_1_reason: "Rostoucí výskyt socialistických nepokojů v [SCOPE.sCountry('root_country').GetAltAdjective('L')] se začíná sjednocovat v hnutí, které ohrožuje vládu vyšších tříd. Třídní boj nabývá ostřejších obrysů, protože [SCOPE.sCountry('root_country').GetAdjectiveNoFormatting] dělníci přijímají metody a principy socialistického hnutí.\n\n#italic Hlasy proletariátu volají po svobodě, rovnosti a chlebu. Proletáři všech zemí, spojte se!#!" # todo: CONCEPT CASE
+ je_communism_1_reason: "#italic Proletáři nemají co ztratit, kromě svých okovů. Mají svět, který mohou získat. Proletáři všech zemí, spojte se!#!\n\n—Karel Marx a Friedrich Engels, #italic Komunistický manifest#!\n\nRostoucí výskyt socialistických nepokojů v [SCOPE.sCountry('root_country').GetAltAdjective('L')] se začíná sjednocovat v hnutí, které ohrožuje vládu vyšších tříd. Třídní boj nabývá ostřejších obrysů, protože [SCOPE.sCountry('root_country').GetAdjectiveNoFormatting] dělníci přijímají metody a principy [SelectLocalization(SCOPE.sPoliticalMovement('socialist_movement_scope').IsValid, SCOPE.sPoliticalMovement('socialist_movement_scope').GetName, 'movement_socialist')]." # todo: CHANGED (predtym: Rostoucí výskyt socialistických nepokojů v [SCOPE.sCountry('root_country').GetAltAdjective('L')] se začíná sjednocovat v)
  communism_progress_bar_at_full_tt: "#variable $communism_1_progress_bar$#! ukazatel dosáhl #variable 100%#!"
  communism_1_progress_bar: "Přízrak obcházející svět"
  communism_1_progress_bar_desc: "Postup: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/100)"
  communism_progress_from_radicals_tt: "[Concept('concept_state','Státy')] v [Concept('concept_turmoil','nepokojích')]" # todo: CONCEPT CASE
  communism_progress_from_loyalists_tt: "[Concept('concept_state','Státy')] s [Concept('concept_loyalist','loajalisty')]" # todo: CONCEPT CASE
  communism_progress_from_characters_tt: "[Concept('concept_popularity','Popularita')] [Concept('concept_character','postav')] podporujících [GetLawType('law_council_republic').GetName]" # todo: CONCEPT CASE
- communism_progress_from_interest_groups_tt: "[Concept('concept_interest_group','Zájmové skupiny')] podporující [GetLawType('law_factory_councils').GetName]" # todo: CHANGED (predtym: [Concept('concept_interest_group','Zájmové skupiny')] podporující [GetLawType('law_council_republic').GetName])
- communism_progress_from_laws_tt: "úroveň #bold Policejní správy#! a #bold Vnitřních záležitostí#! [Concept('concept_institution','institucí')]" # todo: CONCEPT CASE
- communism_progress_from_no_laws_tt: "absence #bold Policejní správy#! nebo #bold Vnitřních záležitostí#! [Concept('concept_institution','institucí')]" # todo: CONCEPT CASE
- communism_progress_from_movement_activism_tt: "[Concept('concept_activism','Aktivismus hnutí')] [GetIdeology('ideology_socialist_movement').GetName], [GetIdeology('ideology_communist_movement').GetName] a [GetIdeology('ideology_anarchist_movement').GetName] [Concept('concept_political_movement','politická hnutí')]" # todo: CHANGED (predtym: [Concept('concept_activism','Aktivismus hnutí')] [GetIdeology('ideology_socialist').GetName], [GetIdeology('ideology_com)
+ communism_progress_from_interest_groups_tt: "[Concept('concept_clout','Politický vliv')] [Concept('concept_interest_group','zájmových skupin')] podporujících [GetLawType('law_factory_councils').GetName]" # todo: CHANGED (predtym: [Concept('concept_clout','Politický vliv')] [Concept('concept_interest_group','Zájmové skupiny')] podporující [GetLawTyp)
+ communism_progress_from_work_to_rule_tt: "Aktivní #b $ig_trait_work_to_rule$#! vlastnost" # todo: NEW TRANSLATION
+ communism_progress_from_movement_activism_tt: "[Concept('concept_activism','Aktivismus')] #tooltippable;tooltip:[GetPlayer.GetTooltipTag],socialist_movements_list_tt socialistických#! [Concept('concept_political_movement','politických hnutí')]" # todo: CHANGED (predtym: [Concept('concept_activism','Aktivismus hnutí')] [GetIdeology('ideology_socialist_movement').GetName], [GetIdeology('ide)
  communism_progress_from_events_tt: "$EVENTS_AND_OTHER_EFFECTS$ události a další efekty" # todo: CHANGED (predtym: události a další efekty)
  je_communism_2: "Revoluce lidu"
  je_communism_2_reason: "Lid stále trpí pod tyranskou patou králů, kněží a kapitalistů. Musíme svrhnout buržoazní režim a nastolit republiku pracující třídy.\n\n@information! Aby mohl být přijat [GetLawType('law_council_republic').GetName], musí být prostřednictvím [concept_revolution] aktivován [GetLawType('law_factory_councils').GetName]." # todo: CHANGED (predtym: Lid stále trpí pod tyranskou patou králů, kněží a kapitalistů. Musíme svrhnout reakční vládu a nastolit dělnický ráj.)
@@ -486,7 +485,7 @@
  je_opium: "Obchod s opiem"
  je_opium_reason: "Poptávka po opiu prudce roste, protože tato nebezpečně návyková látka okouzluje svět. Měli bychom se stát jejím hlavním dodavatelem!"
  opium_events.1.t: "Opiumoví magnáti"
- opium_events.1.d: "Produkce v [SCOPE.sBuilding('opium_building').GetName] prudce roste a zahraniční poptávka po opiu je mimořádně vysoká. Lidé [SCOPE.sCulture('opium_addict_culture').GetName] v [SCOPE.sCountry('opium_addict_country').GetAltAdjective('L')] si tuto látku natolik oblíbili, že se stala téměř národní zábavou." # todo: CONCEPT CASE
+ opium_events.1.d: "Produkce v [SCOPE.sBuilding('opium_building').GetName] prudce roste a zahraniční poptávka po opiu je mimořádně vysoká. [SCOPE.sCulture('opium_addict_culture').GetAltName('adj_sti')] lidé v [SCOPE.sCountry('opium_addict_country').GetAltAdjective('L')] si tuto látku natolik oblíbili, že se stala téměř národní zábavou." # todo: CHANGED (predtym: Produkce v [SCOPE.sBuilding('opium_building').GetName] prudce roste a zahraniční poptávka po opiu je mimořádně vysoká. L)
  opium_events.1.f: "„Semena této květiny, zdánlivě nevinná, jsou ve skutečnosti semeny pádu říší. Lidé povedou krvavé války, aby uspokojili svou touhu po opiu, prodají vlastní matky za další dávku. A my tu budeme, abychom jim ji prodali.“"
  opium_events.1.a: "Udržujte přísun opia!"
  opium_events.1.b: "Vezmi si mou dýmku, příteli z [SCOPE.sCountry('opium_addict_country').GetAdjectiveNoFormatting]."
@@ -496,22 +495,22 @@
  je_opium_obsession_reason: "Obrovské množství našich obyvatel se stalo závislými na opiu. Je to národní ostuda, kterou musíme naléhavě řešit."
  je_opium_obsession_goal: "Následující podmínky musí být splněny po dobu 5 let (může být přerušeno):"
  opium_wars.1.t: "Opiová krize"
- opium_wars.1.d: "Závislost na opiu pustoší [ROOT.GetCountry.GetName]. Obrovské množství [SCOPE.sCulture('addicted_culture').GetName] se stalo závislými na opiu, což vede k vlně kriminality, chudoby a zahálky. Navzdory zřejmým škodám [SCOPE.sCountry('opium_exporter').GetName] nadále zaplavuje trh."
+ opium_wars.1.d: "Závislost na opiu pustoší [ROOT.GetCountry.GetName]. Obrovské množství [SCOPE.sCulture('addicted_culture').GetAltName('adj_yych')|l] lidí se stalo závislými na opiu, což vede k vlně kriminality, chudoby a zahálky. Navzdory zřejmým škodám [SCOPE.sCountry('opium_exporter').GetName] nadále zaplavuje trh." # todo: CHANGED (predtym: Závislost na opiu pustoší [ROOT.GetCountry.GetName]. Obrovské množství [SCOPE.sCulture('addicted_culture').GetName] se s)
  opium_wars.1.f: "V každé domácnosti leží na lůžku někdo závislý na opiu, na každém rohu je opiové doupě a každý přístav vítá [SCOPE.sCountry('opium_exporter').GetAdjectiveNoFormatting] obchodníky, kteří valí přebytky opia do hrdla každého, kdo je ochoten zaplatit."
  opium_wars.1.a: "Musíme něco udělat!"
  opium_wars.1.b: "Nemůžeme riskovat hněv [SCOPE.sCountry('opium_exporter').GetName]."
  opium_wars_addiction_modifier: "Rozšířená závislost na opiu"
  opium_wars.2.t: "Opiové války"
  opium_wars.2.d: "[SCOPE.sCountry('opium_wars_target_country').GetAdjectiveNoFormatting] vláda oznámila záměr ukončit obchod s opiem v [SCOPE.sCountry('opium_wars_target_country').GetAltAdjective('L')]. Jelikož je [ROOT.GetCountry.GetName] významným vývozcem opia, jde o závažnou ekonomickou otázku." # todo: CONCEPT CASE
- opium_wars.2.f: "„Někteří odsuzují takzvané morální zlo opiového obchodu; já jim říkám, kdo jste, abyste bránili svobodnému obchodu a svobodné volbě spotřebitele? Poptávka existuje, a tak ji uspokojujeme — pokud ne my, pak by na tom zbohatl někdo jiný na úkor [SCOPE.sCulture('opium_addicted_culture').GetNameNoFormatting] závislých. Má být každý člověk zbaven opia jen proto, že někteří pošetilci ho zneužívají? A má být každá [ROOT.GetCountry.GetAdjectiveNoFormatting] rodina připravena o bohatství, které opium naší zemi přináší?“"
+ opium_wars.2.f: "„Někteří odsuzují takzvané morální zlo opiového obchodu; já jim říkám, kdo jste, abyste bránili svobodnému obchodu a svobodné volbě spotřebitele? Poptávka existuje, a tak ji uspokojujeme — pokud ne my, pak by na tom zbohatl někdo jiný na úkor [SCOPE.sCulture('opium_addicted_culture').GetAltNameNoFormatting('adj_yych')|l] závislých. Má být každý člověk zbaven opia jen proto, že někteří pošetilci ho zneužívají? A má být každá [ROOT.GetCountry.GetAdjectiveNoFormatting] rodina připravena o bohatství, které opium naší zemi přináší?“" # todo: CHANGED (predtym: „Někteří odsuzují takzvané morální zlo opiového obchodu; já jim říkám, kdo jste, abyste bránili svobodnému obchodu a svo)
  opium_wars.2.a: "Budou kouřit opium a ještě se jim to bude líbit!"
  opium_wars.2.b: "Máme jiné starosti."
  je_opium_wars: "Opiové války"
  je_opium_wars_reason: "Musíme chránit naše ekonomické zájmy tím, že zajistíme pokračování obchodu s opiem."
  opiumwars_fail_tt: "Je jednou z mocností, které odporují našemu úsilí"
  opium_wars.3.t: "Konec závislosti"
- opium_wars.3.d: "Díky velkému úsilí jsme překonali závislost [SCOPE.sCulture('addicted_culture').GetName] na opiu. Ani intriky [SCOPE.sCountry('opium_wars_aggressor_country').GetName] nám nedokázaly zabránit vrátit zdraví a prosperitu [ROOT.GetCountry.GetName]."
- opium_wars.3.d2: "Díky velkému úsilí jsme překonali závislost [SCOPE.sCulture('addicted_culture').GetName] na opiu. Ani intriky velmocí nám nedokázaly zabránit vrátit zdraví a prosperitu [ROOT.GetCountry.GetName]."
+ opium_wars.3.d: "Díky velkému úsilí jsme překonali závislost [SCOPE.sCulture('addicted_culture').GetAltName('adj_eeho')|l] lidu na opiu. Ani intriky [SCOPE.sCountry('opium_wars_aggressor_country').GetName] nám nedokázaly zabránit vrátit zdraví a prosperitu [ROOT.GetCountry.GetName]." # todo: CHANGED (predtym: Díky velkému úsilí jsme překonali závislost [SCOPE.sCulture('addicted_culture').GetName] na opiu. Ani intriky [SCOPE.sCo)
+ opium_wars.3.d2: "Díky velkému úsilí jsme překonali závislost [SCOPE.sCulture('addicted_culture').GetAltName('adj_eeho')|l] lidu na opiu. Ani intriky velmocí nám nedokázaly zabránit vrátit zdraví a prosperitu [ROOT.GetCountry.GetName]." # todo: CHANGED (predtym: Díky velkému úsilí jsme překonali závislost [SCOPE.sCulture('addicted_culture').GetName] na opiu. Ani intriky velmocí ná)
  opium_wars.3.f: "Stejně jako se závislý na opiu zbaví své závislosti a vstane ze svého lože zahálky, tak i náš národ setřese nechtěné jho cizího vlivu a povstane jako suverénní stát. Naše řeky již nebudou zaplaveny opiem, ale stříbrem, a náš lid se vrátí k ctnostnému životu."
  opium_wars.3.a: "Suverenita [ROOT.GetCountry.GetName] je absolutní."
  opium_wars.3.b: "Harmonie se vrátí do [ROOT.GetCountry.GetAltAdjective('G')]." # todo: CONCEPT CASE
@@ -548,7 +547,7 @@
  opium_health_focus: "Léčba závislosti"
  opium_loyalty_focus: "Láska ke státu"
  opium_wars.8.t: "Závislost na opiu"
- opium_wars.8.d: "[SCOPE.sCulture('opium_addiction_pop').GetName] trpí vážnými následky závislosti na opiu. Užívání a zneužívání této látky se rozšířilo po celém [SCOPE.sState('opium_addiction_state').GetName]."
+ opium_wars.8.d: "[SCOPE.sCulture('opium_addiction_pop').GetAltName('adj_yy')] lid trpí vážnými následky závislosti na opiu. Užívání a zneužívání této látky se rozšířilo po celém [SCOPE.sState('opium_addiction_state').GetName]." # todo: CHANGED (predtym: [SCOPE.sCulture('opium_addiction_pop').GetName] trpí vážnými následky závislosti na opiu. Užívání a zneužívání této látk)
  opium_wars.8.f: "Požírač opia leží pod tíhou nočních můr; vidí vše, co by chtěl vykonat, jako člověk připoutaný k lůžku smrtelnou slabostí, který musí sledovat bezpráví páchané na tom, co miluje nejvíce. Proklíná pouta, která ho drží, dal by život za to, aby mohl vstát - ale je bezmocný jako dítě."
  opium_wars.8.a: "Tragické!"
  opium_wars.8.b: "Možná to můžeme řešit jako zdravotní problém."
@@ -736,17 +735,17 @@
  australia_unite_gbr: "Federace Austrálie"
  australia_unite_gbr_desc: "Australskému lidu by nejlépe posloužilo sjednocení provinčních vlád do jednoho státu. Musíme spolupracovat s místními koloniálními správami na usnadnění federace."
  je_canada: "Kanadská konfederace" # todo: NEW TRANSLATION
- je_canada_reason: "Chceme sloučit všechny kanadské kolonie do jednoho celku a vytvořit kanadský národ.\n\nDominantní [concept_colony_subject] s dobrými vztahy se svým [concept_overlord] může navrhnout anexi sousedních kolonií, nebo může [concept_overlord] přesvědčit [Concept('concept_colony_subject', '$concept_colony_subjects|q$')], že sjednocení je v jejich nejlepším zájmu." # todo: NEW TRANSLATION
+ je_canada_reason: "Toužíme po tom, aby všechny kanadské kolonie splynuly v jediný celek a aby z nich povstal kanadský národ.\n\nPřední [Concept('concept_colony_subject','kolonie')], jež je se svým [Concept('concept_overlord','vládcem')] zadobře, může navrhnout připojení svých sousedů, anebo může sám [Concept('concept_overlord','vládce')] přesvědčit [Concept('concept_colony_subject','kolonie')], že sjednocení je v jejich nejlepším zájmu." # todo: CHANGED (predtym: Chceme sloučit všechny kanadské kolonie do jednoho celku a vytvořit kanadský národ.\n\nDominantní [concept_colony_subjec)
  je_australia: "Australská federace" # todo: NEW TRANSLATION
- je_australia_reason: "Australskému lidu by nejlépe posloužilo sjednocení drobných provinčních vlád do jednoho národa.\n\nDominantní [concept_colony_subject] s dobrými vztahy se svým [concept_overlord] může navrhnout anexi sousedních kolonií, nebo může [concept_overlord] spolupracovat s místními koloniálními vládami a usnadnit tak federaci." # todo: NEW TRANSLATION
+ je_australia_reason: "Australskému lidu nejlépe poslouží, když se roztříštěné provinční vlády spojí v jediný národ.\n\nPřední [Concept('concept_colony_subject','kolonie')], jež je se svým [Concept('concept_overlord','vládcem')] zadobře, může navrhnout připojení svých sousedů, anebo může sám [Concept('concept_overlord','vládce')] spolupracovat s místními koloniálními vládami a cestu k federaci jim usnadnit." # todo: CHANGED (predtym: Australskému lidu by nejlépe posloužilo sjednocení drobných provinčních vlád do jednoho národa.\n\nDominantní [concept_c)
  unite_canada_tt: "Dvě kanadské kolonie budou sjednoceny."
  unite_australia_tt: "Dvě australské kolonie budou sjednoceny."
  can_unified_canada: "Kanadská konfederace"
  gbr_unified_canada: "Kanadská konfederace"
  aus_unified_australia: "Australská federace"
  gbr_unified_australia: "Australská federace"
- owns_all_australasia_tt: "Vlastní všechny [Concept('concept_state', '$concept_states|q$')] v oblasti [GetGeographicRegion('geographic_region_australasia').GetName]" # todo: NEW TRANSLATION
- only_one_remains_in_australasia_tt: "Žádná jiná [concept_country] nemá [concept_capital_state] v oblasti [GetGeographicRegion('geographic_region_australasia').GetName]" # todo: NEW TRANSLATION
+ owns_all_australasia_tt: "Vlastní všechny [Concept('concept_state', '$concept_states|q$')|l] v oblasti [GetGeographicRegion('geographic_region_australasia').GetName]" # todo: NEW TRANSLATION
+ only_one_remains_in_australasia_tt: "Žádná jiná [concept_country|l] nemá [concept_capital_state|l] v oblasti [GetGeographicRegion('geographic_region_australasia').GetName]"
  can_aus.1.t: "Konfederace s [SCOPE.sCountry('canada_annex_scope').GetAltAdjective('I')]" # todo: CONCEPT CASE
  can_aus.1.d: "[SCOPE.sCharacter('canada_overlord_ruler').GetPrimaryRoleTitle] [SCOPE.sCharacter('canada_overlord_ruler').GetFullName] podepsal zákon o konfederaci mezi [ROOT.GetCountry.GetAltAdjective('I')] a [SCOPE.sCountry('canada_annex_scope').GetName]. To představuje velké vítězství v našem úsilí o sjednocení celé Kanady." # todo: CONCEPT CASE
  can_aus.1.f: "S každým podepsaným a orazítkovaným dokumentem se přibližujeme k vytvoření národa. Kolonie se ne vždy shodovaly, ale lid Kanady je odhodlán tento cíl naplnit."
@@ -1064,7 +1063,7 @@
  is_italy_tt: "Vytvořil národ #bold Italy#!" # todo: NEW TRANSLATION
  italy_will_get_couped_custom: " a nastolení #bold demokratické republiky#!" # todo: CHANGED (predtym: and the instatement of a bold democratic republic !)
  italy_will_get_annexed_custom: " a #red anexe#! vedoucím italským státem" # todo: CHANGED (predtym: and red annexation ! into the leading Italian state)
- owns_italian_homelands_tt: "Vlastní [GetCulture('north_italian').GetName] nebo [GetCulture('south_italian').GetName] [Concept('concept_homeland','domovina')] státy" # todo: NEW TRANSLATION
+ owns_italian_homelands_tt: "Vlastní [GetCulture('north_italian').GetAltName('adj_ee')|l] nebo [GetCulture('south_italian').GetAltName('adj_ee')|l] [Concept('concept_homeland','domovské')] státy" # todo: CHANGED (predtym: Vlastní [GetCulture('north_italian').GetName] nebo [GetCulture('south_italian').GetName] [Concept('concept_homeland','do)
  je_risorgimento_italian_minors_tt: "Menší národy #b $ITA_ADJ$#! se s námi mohou sjednotit, pokud se staneme jediným #b $ITA_ADJ$#! [Concept('concept_unification_candidate','kandidát pro sjednocení')]" # todo: NEW TRANSLATION
  je_risorgimento_austrian_radicals_button: "Podpořit italský nacionalismus" # todo: NEW TRANSLATION
  je_risorgimento_austrian_radicals_button_desc: "Od konce napoleonských válek jsou italská území držena cizími mocnostmi. Naše snaha sjednotit poloostrov je může inspirovat k tomu, aby se vzbouřili proti svým utlačovatelům." # todo: NEW TRANSLATION
@@ -1072,7 +1071,7 @@
  je_risorgimento_italian_radicals_button_desc: "Po celém italském poloostrově se masy pomalu probouzejí a obracejí se k myšlence sjednocené Itálie. Pokud jejich vládcové nebudou ochotni následovat tento hlas, možná to udělá jejich lid." # todo: NEW TRANSLATION
  ausrad_cooldown_year_tt: "Toto rozhodnutí bude opět dostupné za #v [GetPlayer.MakeScope.ScriptValue('risorgimento_action_cooldown_years')]#! let." # todo: NEW TRANSLATION
  itarad_cooldown_year_tt: "Toto rozhodnutí bude opět dostupné za #v [GetPlayer.MakeScope.ScriptValue('risorgimento_action_cooldown_years')]#! let." # todo: NEW TRANSLATION
- owns_no_italian_homelands_tt: "Nevlastní #b žádné#! [GetCulture('north_italian').GetName] nebo [GetCulture('south_italian').GetName] [Concept('concept_homeland','domovina')] státy" # todo: NEW TRANSLATION
+ owns_no_italian_homelands_tt: "Nevlastní #b žádné#! [GetCulture('north_italian').GetAltName('adj_ee')|l] nebo [GetCulture('south_italian').GetAltName('adj_ee')|l] [Concept('concept_homeland','domovské')] státy" # todo: CHANGED (predtym: Nevlastní b žádné ! [GetCulture('north_italian').GetName] nebo [GetCulture('south_italian').GetName] [Concept('concept_h)
  italian_unification.4.t: "Tříbarvy nad [SCOPE.sState('capital_scope').GetCityHubName]" # todo: NEW TRANSLATION
  italian_unification.4.d_annex: "Inspirováni voláním po znovusjednocení Itálie obsadili nacionalističtí rebelové [SCOPE.sState('capital_scope').GetCityHubName] a přísahali věrnost sjednocené Itálii pod vedením [SCOPE.sCountry('italian_leader').GetRuler.GetFullName] z [SCOPE.sCountry('italian_leader').GetName]." # todo: NEW TRANSLATION
  italian_unification.4.d_coup: "Inspirováni voláním po znovusjednocení Itálie obsadili nacionalističtí rebelové [SCOPE.sState('capital_scope').GetCityHubName] a prohlásili vládu [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName] za svrženou." # todo: NEW TRANSLATION
@@ -1121,8 +1120,8 @@
  risorgimento_opposing_stance_tt: "Nezvolil si #bold podporu#! Risorgimentu" # todo: NEW TRANSLATION
  notification_ita_italian_unification_intent_name: "[SCOPE.sCountry('italian_unifier_candidate').GetName] podporuje italské sjednocení" # todo: NEW TRANSLATION
  notification_ita_italian_unification_intent_desc: "Vláda [SCOPE.sCountry('italian_unifier_candidate').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('italian_unifier_candidate').GetRuler.GetFullName] vyjádřila podporu sjednocení italského poloostrova do jednoho národa." # todo: NEW TRANSLATION
- notification_nationalism_national_agitation_occurred_name: "[SCOPE.sCulture('agitation_culture').GetName] nepokoje v [SCOPE.sState('agitation_state').GetName]" # todo: NEW TRANSLATION
- notification_nationalism_national_agitation_occurred_desc: "[SCOPE.sCulture('agitation_culture').GetName] nacionalistické nepokoje se rychle zvýšily v [SCOPE.sState('agitation_state').GetName]. Agenti [SCOPE.sCountry('agitation_sponsor').GetName] jsou podezřelí z podněcování vzpoury." # todo: NEW TRANSLATION
+ notification_nationalism_national_agitation_occurred_name: "[SCOPE.sCulture('agitation_culture').GetAltName('adj_ee')] nepokoje v [SCOPE.sState('agitation_state').GetName]" # todo: CHANGED (predtym: [SCOPE.sCulture('agitation_culture').GetName] nepokoje v [SCOPE.sState('agitation_state').GetName])
+ notification_nationalism_national_agitation_occurred_desc: "[SCOPE.sCulture('agitation_culture').GetAltName('adj_ee')] nacionalistické nepokoje se rychle zvýšily v [SCOPE.sState('agitation_state').GetName]. Agenti [SCOPE.sCountry('agitation_sponsor').GetName] jsou podezřelí z podněcování vzpoury." # todo: CHANGED (predtym: [SCOPE.sCulture('agitation_culture').GetName] nacionalistické nepokoje se rychle zvýšily v [SCOPE.sState('agitation_stat)
  notification_nationalism_decision_agitation_occurred_name: "Nepokoje v regionech #bold Italian#!" # todo: NEW TRANSLATION
  notification_nationalism_decision_agitation_occurred_desc: "#bold Italian#! nacionalistický [Concept('concept_activism', '$concept_activism_short|q$')|l] se výrazně zvýšil v našich #bold Italian#! územích. Za vznik nepokojů je podezřívána propaganda [SCOPE.sCountry('saboteur_country').GetAdjective]." # todo: CHANGED (predtym: bold Italian ! nacionalistický [Concept('concept_activism', '$concept_activism_short|q$')] se výrazně zvýšil v našich bo)
  notification_sabotage_decision_agitation_occurred_name: "Nepokoje podporující sjednocení zasáhly [SCOPE.sCountry('victim_country').GetName]" # todo: NEW TRANSLATION
@@ -1277,7 +1276,7 @@
  dreadnought_hoax.1.b: "Bunga bunga."
  battleship_hoax: "Podvod s bitevní lodí"
  dual_monarchy.1.t: "Dualismus"
- dual_monarchy.1.d: "Dosáhli jsme dohody s [SCOPE.sCulture('hungarian_culture').GetName] lidem. Budou mít rovnocenné postavení."
+ dual_monarchy.1.d: "Dosáhli jsme dohody s [SCOPE.sCulture('hungarian_culture').GetAltName('adj_yym')|l] lidem. Budou mít rovnocenné postavení." # todo: CHANGED (predtym: Dosáhli jsme dohody s [SCOPE.sCulture('hungarian_culture').GetName] lidem. Budou mít rovnocenné postavení.)
  dual_monarchy.1.d2: "Situace v Uhrách je napjatá. Bez kompromisu hrozí vzpoura."
  dual_monarchy.1.f: "„Spojení Rakouska a Uher bude přínosem pro obě strany.“"
  dual_monarchy.1.a: "Rakousko-Uhersko je sjednoceno."
@@ -1428,7 +1427,7 @@
  central_america_breakup_status: "Státy Střední Ameriky s vysokými nepokoji se mohou odtrhnout"
  je_peru_bolivia: "Peruánsko-bolivijská konfederace"
  je_peru_bolivia_reason: "Bolivijská intervence do peruánské občanské války roku 1835 vedla k tomu, že území Peru se dostala pod kontrolu [SCOPE.sCountry('bolivia_scope').GetRuler.GetPrimaryRoleTitle] země [SCOPE.sCountry('bolivia_scope').GetName]. [SCOPE.sCountry('bolivia_scope').GetNameNoFormatting] se snaží tuto křehkou konfederaci udržet, aby se skutečné a úplné sjednocení jejích poddaných mohlo stát realitou.\n\n@information! Ambice #bold Peruánsko-bolivijské konfederace#! lze odvrátit tím, že je donutíte propustit jejich [Concept('concept_subject','závislé země')] dříve, než ukazatel postupu dosáhne #variable 100%#!.\n\n@warning! Zatímco #b $BOL$#! usiluje o upevnění vlády #bold konfederace#!, bude čelit zvýšené agresi ze strany svých sousedů."
- je_peru_bolivia_goal: "[SCOPE.sCountry('bolivia_scope').GetNameNoFlag] úspěšně udržuje své [SCOPE.sCulture('south_andean_culture').GetName] a [SCOPE.sCulture('quechua_culture').GetName] [Concept('concept_subject','závislé země')] a zároveň si udržuje [Concept('concept_legitimacy','legitimita')] nad #bold 50#! po dobu 10 let"
+ je_peru_bolivia_goal: "[SCOPE.sCountry('bolivia_scope').GetNameNoFlag] úspěšně udržuje své [SCOPE.sCulture('south_andean_culture').GetAltName('adj_ee')|l] a [SCOPE.sCulture('quechua_culture').GetAltName('adj_ee')|l] [Concept('concept_subject','závislé země')] a zároveň si udržuje [Concept('concept_legitimacy','legitimita')] nad #bold 50#! po dobu 10 let" # todo: CHANGED (predtym: [SCOPE.sCountry('bolivia_scope').GetNameNoFlag] úspěšně udržuje své [SCOPE.sCulture('south_andean_culture').GetName] a [)
  je_peru_bolivia_restorer_victory: "Pro dosažení vítězství #b Obnovitele#!:\n"
  je_peru_bolivia_restorer_victory_conclusion_desc: "$concept_journal_entry$ skončil vítězstvím #b Restaurátorů#!" # todo: NEW TRANSLATION
  je_peru_bolivia_on_restorer_victory: "Při vítězství #b Obnovitele#!:\n$EFFECT$"
@@ -1442,7 +1441,7 @@
  autocracy.1.d: "Státní politika náboženství, autokracie a národnosti se stala všeobecně rozšířenou ideologií lidu [ROOT.GetCountry.GetAdjective]. Jen málokdo se odváží zpochybnit absolutní autoritu [SCOPE.sCharacter('monarch_scope').GetPrimaryRoleTitle]."
  autocracy.1.f: "„Ve státě, kde láska k [SCOPE.sCharacter('monarch_scope').GetPrimaryRoleTitle]ům a oddanost trůnu vychází z přirozených vlastností lidu, kde existují zákony vlasti a pevnost ve správě, budou všechny snahy zlovolných lidí marné a pošetilé.“" # Tsar Nicholas I
  autocracy.1.a: "Sláva [SCOPE.sCharacter('monarch_scope').GetPrimaryRoleTitle]ovi!"
- autocracy.1.b: "Lid [SCOPE.sCulture('primary_culture_scope').GetName] je nadřazený."
+ autocracy.1.b: "[SCOPE.sCulture('primary_culture_scope').GetAltName('adj_yy')] lid je nadřazený." # todo: CHANGED (predtym: Lid [SCOPE.sCulture('primary_culture_scope').GetName] je nadřazený.)
  autocracy.1.c: "[SCOPE.gsInterestGroup('church_scope').GetName] nám ukazuje cestu."
  autocracy.2.t: "Tajné společnosti"
  autocracy.2.d: "Tajné skupiny akademiků v [SCOPE.sState('secret_societies_state').GetName] kují pikle proti státu, aby prosadily pomýlenou věc [SCOPE.gsInterestGroup('secret_society_ig').GetAltName('G')]." # todo: NAME CASE
@@ -1574,7 +1573,7 @@
  remove_liquor_ban: "Zrušit zákaz alkoholu"
  remove_liquor_ban_desc: "Politické nebo ekonomické okolnosti mohou vyžadovat zrušení zákazu alkoholu."
  native_resettlement.6.t: "Národ Čerokíů"
- native_resettlement.6.d: "Přijetím zákona [SCOPE.sLawType('pronativelaw').GetName] je Indian Removal Act zrušen a lid [SCOPE.sCulture('cherokee_culture').GetName] může svobodně žít na svých původních územích."
+ native_resettlement.6.d: "Přijetím zákona [SCOPE.sLawType('pronativelaw').GetName] je Indian Removal Act zrušen a [SCOPE.sCulture('cherokee_culture').GetAltName('adj_yy')|l] lid může svobodně žít na svých původních územích." # todo: CHANGED (predtym: Přijetím zákona [SCOPE.sLawType('pronativelaw').GetName] je Indian Removal Act zrušen a lid [SCOPE.sCulture('cherokee_cu)
  native_resettlement.6.f: "„Nějaký pěvec jednou pozvedne hlas k tvé chvále,\nve verších dojímavých světu poví, jak lidé\nse ti posmívali, syčeli na tebe, vinili tě z bláznovství!\nA kdo by ti nakonec neprokázal dostatek cti, když\nnavzdory posměchu, nouzi i nedostatku\ntvůj génius proměnil sen ve skutečnost.“" # Alexander Posey
  native_resettlement.6.a: "Velkému utrpení bylo zabráněno."
  john_ross_enactment: "Protestní petice Johna Rosse"
@@ -1711,8 +1710,8 @@
  notification_law_notification_debate_fail_desc: "[SCOPE.sLaw('current_law_scope').GetName] si ve veřejných debatách vedl špatně, čímž se [Concept('concept_enactment_success','úspěšné uzákonění zákona')] snižuje o 10 %" # todo: CHANGED MINOR
  notification_law_notification_stall_name: "[SCOPE.sLaw('current_law_scope').GetName] uvázl" # todo: CHANGED (predtym: Zákon se zasekl)
  notification_law_notification_stall_desc: "[SCOPE.sLaw('current_law_scope').GetName] se nedaří získat podporu, postup se zastavil a [Concept('concept_enactment_success','úspěšné uzákonění zákona')] se snižuje o 15 %" # todo: CHANGED MINOR
- notification_law_notification_setback_name: "[SCOPE.sLaw('current_law_scope').GetName] utrpěl [concept_enactment_setback]" # todo: CHANGED (predtym: Zákon neprošel)
- notification_law_notification_setback_desc: "[SCOPE.sLaw('current_law_scope').GetName] se nedaří získat podporu, postup se zastavil a zákon utrpěl zpětný krok" # todo: CHANGED MINOR
+ notification_law_notification_setback_name: "Při schvalování zákona [SCOPE.sLaw('current_law_scope').GetName] nastal [Concept('concept_enactment_setback','problém')]" # todo: CHANGED (predtym: [SCOPE.sLaw('current_law_scope').GetName] utrpěl [concept_enactment_setback])
+ notification_law_notification_setback_desc: "[SCOPE.sLaw('current_law_scope').GetName] se nedaří získat podporu, jeho postup uvázl a při schvalování nastal problém" # todo: CHANGED (predtym: [SCOPE.sLaw('current_law_scope').GetName] se nedaří získat podporu, postup se zastavil a zákon utrpěl zpětný krok)
  notification_law_notification_phase_forward_1_name: "[SCOPE.sLaw('current_law_scope').GetName] postoupil do fáze [SCOPE.GetRootScope.GetCountry.GetCustom('enactment_phase_1')]" # todo: CHANGED (predtym: Zákon postoupil do fáze [SCOPE.GetRootScope.GetCountry.GetCustom('enactment_phase_1')])
  notification_law_notification_phase_forward_1_desc: "[SCOPE.sLaw('current_law_scope').GetName] úspěšně postoupil do fáze [SCOPE.GetRootScope.GetCountry.GetCustom('enactment_phase_1')] [Concept('concept_law','zákon')] [Concept('concept_enactment_of_laws','uzákonění')]"
  notification_law_notification_phase_forward_2_name: "[SCOPE.sLaw('current_law_scope').GetName] postoupil do fáze [SCOPE.GetRootScope.GetCountry.GetCustom('enactment_phase_2')]" # todo: CHANGED (predtym: Zákon postoupil do fáze [SCOPE.GetRootScope.GetCountry.GetCustom('enactment_phase_2')])
@@ -1722,10 +1721,10 @@
  generic_law_debate_fail: "Prosazení zákona selhalo v debatách"
  generic_law_stall: "Prosazení zákona se zastavilo"
  skyscraper_can_construct_tt: "Bylo nalezeno a prozkoumáno vhodné místo pro mrakodrap"
- unite_australia_je_aus_tt: "Má alespoň přátelské vztahy a vyšší HDP než sousední australská nebo maorská země se stejným vládcem"
- unite_canada_je_can_tt: "Má alespoň přátelské vztahy a vyšší HDP než sousední anglo-kanadská nebo franko-kanadská země se stejným vládcem"
- gbr_aus_relations_tt: "Má alespoň přátelské vztahy se dvěma australskými nebo maorskými závislými zeměmi"
- gbr_can_relations_tt: "Má alespoň přátelské vztahy se dvěma anglo-kanadskými nebo franko-kanadskými závislými zeměmi"
+ unite_australia_je_aus_tt: "Má alespoň přívětivé vztahy a vyšší HDP než sousední australská nebo maorská země se stejným vládcem"
+ unite_canada_je_can_tt: "Má alespoň přívětivé vztahy a vyšší HDP než sousední anglo-kanadská nebo franko-kanadská země se stejným vládcem" # todo: CHANGED (predtym: Má alespoň přátelské vztahy a vyšší HDP než sousední anglo-kanadská nebo franko-kanadská země se stejným vládcem)
+ gbr_aus_relations_tt: "Má alespoň přívětivé vztahy se dvěma australskými nebo maorskými závislými zeměmi" # todo: CHANGED (predtym: Má alespoň přátelské vztahy se dvěma australskými nebo maorskými závislými zeměmi)
+ gbr_can_relations_tt: "Má alespoň přívětivé vztahy se dvěma anglo-kanadskými nebo franko-kanadskými závislými zeměmi" # todo: CHANGED (predtym: Má alespoň přátelské vztahy se dvěma anglo-kanadskými nebo franko-kanadskými závislými zeměmi)
  opium_wars_fail_invalid_tt: "Zákaz opia bude pokračovat bez odporu."
  end_strike_tt: "Stávka skončí"
  strike_negotiate_tooltip: "Budeme muset prosadit [Concept('concept_law','zákon')] nebo rozšířit [Concept('concept_institution','instituce')] příznivou pro odbory"
@@ -1742,7 +1741,7 @@
  protected_speech_tt: "Nelze [Concept('concept_bolster','posílení')] ani [Concept('concept_suppress','potlačení')] [Concept('concept_political_movement','politická hnutí')|l]"
  heavenly.4.b: "Bůh je na jejich straně!"
  bic_breakup.1.t: "Konec britské nadvlády?"
- bic_breakup.1.d: "Bez vedení a podpory svého koloniálního vládce se [ROOT.GetCountry.GetName] nachází na pokraji zhroucení. Zdá se, že vláda [SCOPE.sCulture('british_culture').GetName] končí." # todo: CONCEPT CASE
+ bic_breakup.1.d: "Bez vedení a podpory svého koloniálního vládce se [ROOT.GetCountry.GetName] nachází na pokraji zhroucení. Zdá se, že [SCOPE.sCulture('british_culture').GetAltName('adj_aa')|l] vláda končí." # todo: CHANGED (predtym: Bez vedení a podpory svého koloniálního vládce se [ROOT.GetCountry.GetName] nachází na pokraji zhroucení. Zdá se, že vlá)
  bic_breakup.1.f: "„Opustit stanoviště? Jaké stanoviště, jaká armáda? Za pár hodin bude tohle místo zaplaveno hinduisty, nebo v plamenech, nebo obojí. Tak přestaň si stěžovat a vezmi ten pytel. Vezmi všechno cenné, co není přibité, a já zajistím cestu do Londýna.“"
  bic_breakup.1.a: "Indie bude rozdělena mezi knížata."
  bic_breakup.1.b: "Toto je zrození indického národa."

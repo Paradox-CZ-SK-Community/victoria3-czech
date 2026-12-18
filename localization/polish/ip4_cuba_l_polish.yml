@@ -1,6 +1,6 @@
 ﻿l_polish:
  je_cuba_espanol: "Cuba es España"
- je_cuba_espanol_reason: "Kuba zůstává věrná zemi [ROOT.GetCountry.GetOverlord.GetNameNoFlag]. Natolik věrná, že reformisté mezi [SCOPE.gsInterestGroup('landholders').GetAltName('I')] usilují o to, aby byla [ROOT.GetCountry.GetNameNoFlag] uznána jako formální [ROOT.GetCountry.GetOverlord.GetAdjectiveNoFormatting] provincie s odpovídajícím zastoupením v cortes a aby bílí [SCOPE.sCulture('caribeno').GetName] gentlemani byli od nynějška považováni za [SCOPE.sCulture('spanish').GetName]. Mnozí ostrovní [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]ové jejich nárok podporují.\n\nJak se Cubanos a Španělé stále více politicky i ekonomicky proplétají, existuje šance, že se sen reformistů naplní; Kuba už nebude kolonií, ale skutečnou součástí země [ROOT.GetCountry.GetOverlord.GetNameNoFormatting]." # todo: NAME CASE
+ je_cuba_espanol_reason: "Kuba zůstává věrná zemi [ROOT.GetCountry.GetOverlord.GetNameNoFlag]. Natolik věrná, že reformisté mezi [SCOPE.gsInterestGroup('landholders').GetAltName('I')] usilují o to, aby byla [ROOT.GetCountry.GetNameNoFlag] uznána jako formální [ROOT.GetCountry.GetOverlord.GetAdjectiveNoFormatting] provincie s odpovídajícím zastoupením v cortes a aby bílí [SCOPE.sCulture('caribeno').GetAltName('adj_sti')] gentlemani byli od nynějška považováni za [SCOPE.sCulture('spanish').GetAltName('adj_ee')|l] občany. Mnozí ostrovní představitelé s titulem [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle|l] jejich nárok podporují.\n\nJak se Cubanos a Španělé stále více politicky i ekonomicky proplétají, existuje šance, že se sen reformistů naplní; Kuba už nebude kolonií, ale skutečnou součástí země [ROOT.GetCountry.GetOverlord.GetNameNoFormatting]." # todo: CHANGED (predtym: Kuba zůstává věrná zemi [ROOT.GetCountry.GetOverlord.GetNameNoFlag]. Natolik věrná, že reformisté mezi [SCOPE.gsInterest)
  je_cuba_espanol_tracker: "[Concept('concept_liberty_desire','Touha po svobodě')] je #v [ROOT.GetCountry.GetLibertyDesireRaw|0]#! #tooltippable;tooltip:[ROOT.GetCountry.GetTooltipTag],liberty_desire_factors_tt (#v #blue [ROOT.GetCountry.GetWeeklyLibertyDesireChange|2]#!#!#! týdně)"
  je_cuba_espanol_completion_header: "Kuba se může spojit se Španělskem, pokud:\n"
  je_cuba_espanol_completion_conclusion_desc: "$concept_journal_entry$ skončil sjednocením Kuby se Španělskem" # todo: NEW TRANSLATION
@@ -65,8 +65,8 @@
  total_base_factor_tt: "Status quo"
  independencia_liberty_desire_factor_tt: "[Concept('concept_liberty_desire','Touha po svobodě')] o hodnotě #tooltippable;tooltip:[GetPlayer.GetTooltipTag],total_factor_factors_tt: [SCOPE.ScriptValue('liberty_desire_weekly_change')|2]#!"
  total_desire_to_join_the_USA_tt: "Touha připojit se k zemi [SelectLocalization(SCOPE.sCountry('csa').Exists, 'CSA', 'USA')]"
- cuba_slave_revolt_slaves_fervor_tt: "[Concept('concept_fervor','Horlivost')] kultury [GetCulture('afro_caribeno').GetName]"
- independencia_caribeno_cultural_fervor_tt: "[Concept('concept_fervor','Horlivost')] kultury [GetCulture('caribeno').GetName]"
+ cuba_slave_revolt_slaves_fervor_tt: "[Concept('concept_fervor','Horlivost')] [GetCulture('afro_caribeno').GetAltName('adj_ee')] kultury" # todo: CHANGED (predtym: [Concept('concept_fervor','Horlivost')] [GetCulture('afro_caribeno').GetAltName('adj_ee')|l] kultury)
+ independencia_caribeno_cultural_fervor_tt: "[Concept('concept_fervor','Horlivost')] [GetCulture('caribeno').GetAltName('adj_ee')] kultury" # todo: CHANGED (predtym: [Concept('concept_fervor','Horlivost')] [GetCulture('caribeno').GetAltName('adj_ee')|l] kultury)
  je_cuba_total_drift_tt: "posun od současné hodnoty #variable [ROOT.GetCountry.MakeScope.Var('independencia_current').GetValue|0]#! směrem k cílové hodnotě #tooltippable;tooltip:[GetPlayer.GetTooltipTag],total_factors_tt [SCOPE.ScriptValue('je_cuba_independencia_bar_target')|0]#!:\n\nTato hodnota představuje vůli hledačů svobody, přičemž nižší konec škály (směrem k #v 0#!) znamená proamerické smýšlení a vyšší konec (směrem k #v 100#!) představuje touhu po úplné nezávislosti.\n\nCílová hodnota #v [SCOPE.ScriptValue('je_cuba_independencia_bar_target')|0]#! vychází z následujících faktorů:\n[GetPlayer.MakeScope.GetScriptValueDesc('je_cuba_independencia_bar_target')]"
  total_factors_tt: "[GetPlayer.MakeScope.GetScriptValueDesc('je_cuba_independencia_bar_target')]"
  je_cuba_total_bar: "Vůle lidu"
@@ -78,14 +78,14 @@
  je_cuba_independencia_bar: "Nezávislost"
  je_cuba_independencia_bar_desc: "Independencia"
  je_cuba_promise_freedom_button: "Slíbit svobodu otrokům"
- je_cuba_promise_freedom_button_desc: "Slibujeme, že během nadcházející války osvobodíme otroky ostrova, čímž přesvědčíme mnohem více radikálů kultury [GetCulture('afro_caribeno').GetName], aby se přidali k naší věci."
+ je_cuba_promise_freedom_button_desc: "Slibujeme, že během nadcházející války osvobodíme otroky ostrova, čímž přesvědčíme mnohem více radikálů [GetCulture('afro_caribeno').GetAltName('adj_ee')] kultury, aby se přidali k naší věci." # todo: CHANGED (predtym: Slibujeme, že během nadcházející války osvobodíme otroky ostrova, čímž přesvědčíme mnohem více radikálů kultury [GetCult)
  slave_revolt_adds_ld_tt: "Politické hnutí otrockého povstání nyní bude k naší [Concept('concept_liberty_desire','touze po svobodě')] přispívat, namísto toho aby ji snižovalo" # todo: CONCEPT CASE
  slaves_will_be_freed_after_war_tt: "Pokud dosáhneme vítězství, [Concept('concept_slavery','otroctví')] bude zakázáno"
  je_cuba_promise_freedom_bar_above_50: "Sentiment #v $je_cuba_total_bar$#! musí být vyšší než 50"
- afro_caribeno_fervor_factor_increase_tt: "[Concept('concept_fervor','Horlivost')] kultury [GetCulture('afro_caribeno').GetName] nás posune ještě dále od připojení k zemi [SelectLocalization(SCOPE.sCountry('csa').Exists, 'CSA', 'USA')] a směrem ke skutečné nezávislosti"
+ afro_caribeno_fervor_factor_increase_tt: "[Concept('concept_fervor','Horlivost')] [GetCulture('afro_caribeno').GetAltName('adj_ee')] kultury nás posune ještě dále od připojení k zemi [SelectLocalization(SCOPE.sCountry('csa').Exists, 'CSA', 'USA')] a směrem ke skutečné nezávislosti" # todo: CHANGED (predtym: [Concept('concept_fervor','Horlivost')] [GetCulture('afro_caribeno').GetAltName('adj_ee')|l] kultury nás posune ještě dále od připojení)
  je_cuba_promise_equality_button: "Slíbit rovnost lidem [GetCulture('afro_caribeno').GetCustom('getPluralDemonym')]"
- je_cuba_promise_equality_button_desc: "Slibujeme, že v nezávislé zemi [ROOT.GetCountry.GetNameNoFormatting] dáme všem národům rovné postavení, čímž přesvědčíme mnohem více radikálů kultury [GetCulture('afro_caribeno').GetName], aby se přidali k naší věci."
- afro_caribeno_future_equality: "[GetCulture('afro_caribeno').GetName] se stane jednou z [Concept('concept_primary_cultures','primárních kultur')] země [ROOT.GetCountry.GetNameNoFlag], jakmile bude vítězství naše." # todo: CONCEPT CASE
+ je_cuba_promise_equality_button_desc: "Slibujeme, že v nezávislé zemi [ROOT.GetCountry.GetNameNoFormatting] dáme všem národům rovné postavení, čímž přesvědčíme mnohem více radikálů [GetCulture('afro_caribeno').GetAltName('adj_ee')] kultury, aby se přidali k naší věci." # todo: CHANGED (predtym: Slibujeme, že v nezávislé zemi [ROOT.GetCountry.GetNameNoFormatting] dáme všem národům rovné postavení, čímž přesvědčíme)
+ afro_caribeno_future_equality: "[GetCulture('afro_caribeno').GetAltName('adj_aa')] kultura se stane jednou z [Concept('concept_primary_cultures','primárních kultur')] země [ROOT.GetCountry.GetNameNoFlag], jakmile bude vítězství naše." # todo: CHANGED (predtym: [GetCulture('afro_caribeno').GetName] se stane jednou z [Concept('concept_primary_cultures','primárních kultur')] země [)
  je_cuba_ask_usa_to_buy: "Vyjednat koupi Kuby"
  je_cuba_ask_usa_to_buy_desc: "„Koupě a anexe Louisiany vedla k nezbytnému důsledku v podobě Floridy a obě s neomylnou jistotou ukazují k získání Kuby.“ \n-John Slidell, senátor USA."
  cuba_must_want_to_join_usa_tt: "Hledači svobody se musí chtít připojit k zemi [SelectLocalization(SCOPE.sCountry('csa').Exists, 'CSA', 'USA')], namísto toho aby usilovali o skutečnou nezávislost."
@@ -152,5 +152,5 @@
  cuba_events.3.f: "„Práva se berou, nežádá se o ně; uchvacují se, nevyprošují.“\n\n-José Martí"
  cuba_events.3.a: "¡Viva Cuba!"
  cuba_events.3.b: "Nemůžeme dopustit, aby to ovlivnilo obchod."
- cuba_events.3.c: "Nyní nastal čas, aby otroci kultury [SCOPE.sCulture('afro_caribeno').GetName] povstali."
+ cuba_events.3.c: "Nyní nastal čas, aby otroci [SCOPE.sCulture('afro_caribeno').GetAltName('adj_ee')] kultury povstali." # todo: CHANGED (predtym: Nyní nastal čas, aby otroci [SCOPE.sCulture('afro_caribeno').GetAltName('adj_ee')|l] kultury povstali.)
  cuba_events.3.c.fix: "Je čas rozbít tyto okovy."

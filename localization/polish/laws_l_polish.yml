@@ -448,6 +448,8 @@
  ruler_in_party_tt: "[Concept('concept_ruler','Vládce')] této [Concept('concept_country','země')] je členem [Concept('concept_interest_group','zájmové skupiny')], která má aktivní politickou [Concept('concept_party','stranu')]" # todo: CHANGED (predtym: [Concept('concept_ruler','Vládce')] této země je členem [Concept('concept_interest_group','zájmové skupiny')], která má )
  sps_no_party_tt: "Tato [Concept('concept_country', 'země')] nemá žádnou aktivní [Concept('concept_party', 'politickou stranu')]" # todo: CHANGED (predtym: Tato země nemá žádnou aktivní [Concept('concept_party', 'politickou stranu')])
  sps_government_reshuffle_tt: "[Concept('concept_government','Vláda')] bude aktualizována s členy jediné legální [Concept('concept_party','strany')]"
+ sps_government_party_tt: "[Concept('concept_interest_group','Zájmová skupina')] ve [Concept('concept_government','vládě')] je členem politické [Concept('concept_party','strany')]" # todo: CHANGED (predtym: [Concept('concept_interest_group','Zájmová skupina')] v [Concept('concept_government','vládě')] je členem politické [Con)
+ sps_dominant_party_tt: "[SCOPE.sParty('sps_dominant_party').GetName] se stane jedinou legální [Concept('concept_party','stranou')], jakmile bude uzákoněn [GetLawType('law_single_party_state').GetName]" # todo: CHANGED (predtym: [SCOPE.sParty('sps_dominant_party').GetName] se stane jedinou legální [Concept('concept_party','strana')], jakmile bude )
  law_organic_regulation: "Organické nařízení"
  law_organic_regulation_desc: "Vláda této země je ustanovena souborem „organických nařízení“ uložených Velmocemi. Hlava státu je jmenována zástupci bojarové oligarchie."
  law_neo_absolutism: "Neoabsolutismus"
@@ -562,6 +564,7 @@
  law_canton_system: "Kantonský systém"
  law_canton_system_desc: "Varianta pro $law_isolationism$, kdy je obchod povolen pouze v jediném pobřežním státě."
  canton_system_trade_center_trigger_tt: "Pod [Concept('concept_law','zákonem')] [GetLawType('law_canton_system').GetName], Obchodní centra mohu být budovány pouze v in #v $STATE_GUANGDONG$#! po úroveň #v 50#!" # todo: CONCEPT CASE
+ canton_system_trade_center_trigger_downsize_tt: "Podle [Concept('concept_law','zákona')] [GetLawType('law_canton_system').GetName] nelze zmenšit obchodní centra v #v $STATE_GUANGDONG$#!" # todo: NEW TRANSLATION # todo: CONCEPT CASE
  law_sakoku: "Sakoku" # todo: NEW TRANSLATION
  law_sakoku_desc: "Varianta $law_isolationism$, kde jsou kontakty s ostatními státy silně omezeny a obchod je limitován na několik vyhrazených přístavů." # todo: NEW TRANSLATION
  sakoku_trade_center_trigger_tt: "Pod [GetLawType('law_sakoku').GetName] [Concept('concept_law','zákonem')] lze obchodní centra stavět pouze do úrovně [Building.GetState.GetModifier.GetNonFormattedValueWithBreakdownAndNoDecimalsFor('state_trade_center_max_limit_add')|v] v #v $STATE_KYUSHU$#!, kde může být obchod se zahraničními zájmy přísně kontrolován." # todo: NEW TRANSLATION # todo: CONCEPT CASE

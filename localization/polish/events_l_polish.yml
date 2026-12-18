@@ -472,16 +472,17 @@
  civil_war_events.1.a: "Anektujte zemi"
  civil_war_events.1.b: "Nechte je být"
  treaty_port_inheritance_events.1.t: "Děděná koncese" # todo: NEW TRANSLATION
- treaty_port_inheritance_events.1.d: "Poté, co byl starý režim odstraněn, přešly do naší správy přístavy, které dříve udělil [SCOPE.sC('target_country').GetName]. Jejich obchodníci stále vyvěšují cizí vlajku nad našimi přístavy na základě dohod, které jsme nikdy nepodepsali. Můžeme ctít to, co jsme zdědili, nebo cizince vyhnat a znovu získat tyto přístavy pro [ROOT.GetCountry.GetName]." # todo: NEW TRANSLATION
+ treaty_port_inheritance_events.1.d: "Země, které jsme získali, s sebou přinesly staré závazky: koncesní přístavy udělené [SCOPE.sC('target_country').GetAltAdjective('D')] na základě dohod, které jsme nikdy nepodepsali. Jejich obchodníci stále vyvěšují cizí vlajku nad těmito přístavy a volně obchodují na našich trzích. Můžeme ctít to, co jsme zdědili, nebo odvolat koncese a nenechat cizincům nic než půdu, na které stojí." # todo: CHANGED (predtym: Země, které jsme získali, s sebou přinesly staré závazky: koncesní přístavy udělené [SCOPE.sC('target_country').GetName])
  treaty_port_inheritance_events.1.f: "„Inkoust dávno zaschnul, ještě než jsme se chopili moci, přesto jsou řetězy, které vytvořil, nyní naše — nosit je nebo je zlomit.“" # todo: NEW TRANSLATION
  treaty_port_inheritance_events.1.a: "Dodržet dohody" # todo: NEW TRANSLATION
- treaty_port_inheritance_events.1.b: "Znovu získat naše přístavy" # todo: NEW TRANSLATION
+ treaty_port_inheritance_events.1.a_tt: "[SCOPE.sC('target_country').GetName] si zachová svůj [Concept('concept_treaty_port','smluvní přístav')] v [SCOPE.sState('inherited_treaty_port').GetName]" # todo: NEW TRANSLATION # todo: CONCEPT CASE
+ treaty_port_inheritance_events.1.b: "Odvolat koncese" # todo: CHANGED (predtym: Znovu získat naše přístavy)
  treaty_port_inheritance_events.2.t: "Koncesím vyhověno" # todo: NEW TRANSLATION
  treaty_port_inheritance_events.2.d: "V zemích kolem našich koncesních přístavů došlo k převratu. Po pádu předchozího režimu se [SCOPE.sC('new_host').GetName] rozhodlo ctít dohody uzavřené těmi, kdo byli před ním. Naši obchodníci mohou nadále vyvěšovat naši vlajku nad jejich přístavy." # todo: NEW TRANSLATION
  treaty_port_inheritance_events.2.f: "„Noví pánové, přesto ta samá stará dohoda. Jak příjemně rozumné.“" # todo: NEW TRANSLATION
  treaty_port_inheritance_events.2.a: "Moudré rozhodnutí" # todo: NEW TRANSLATION
  treaty_port_inheritance_events.3.t: "Zrušení koncesí" # todo: NEW TRANSLATION
- treaty_port_inheritance_events.3.d: "V zemích kolem našich koncesních přístavů došlo k převratu. Po pádu předchozího režimu [SCOPE.sC('new_host').GetName] vypověděl dohody uzavřené těmi, kdo byli před ním. Naše přístavy byly zabrány a naši obchodníci vyhozeni do ulic. Tato urážka nebude brzy zapomenuta." # todo: NEW TRANSLATION
+ treaty_port_inheritance_events.3.d: "V zemích kolem našich koncesních přístavů došlo k převratu. Po pádu předchozího režimu [SCOPE.sC('new_host').GetName] vypověděl dohody uzavřené těmi, kdo byli před ním. Naše vlajka stále vlaje nad přístavy, ale už našim obchodníkům neposkytují oporu na jejich trzích. Tato urážka nebude brzy zapomenuta." # todo: CHANGED (predtym: V zemích kolem našich koncesních přístavů došlo k převratu. Po pádu předchozího režimu [SCOPE.sC('new_host').GetName] vy)
  treaty_port_inheritance_events.3.f: "„Chtějí nám odepřít to, co bylo slíbeno těmi, kteří tu byli dříve. Ať si pamatují, že naše děla mají dlouhou paměť.“" # todo: NEW TRANSLATION
  treaty_port_inheritance_events.3.a: "Neslýchané!" # todo: NEW TRANSLATION
  diplomatic_events.1.t: "Porušení suverenity"
@@ -491,32 +492,32 @@
  diplomatic_events.1.b: "To není naše věc."
  violate_sovereignty_tt: "Připojit se k [Concept('concept_war','válce')] na obranu [SCOPE.sC('target_country').GetName]" # todo: CONCEPT CASE
  cultural_homeland_events.1.t: "Nezasloužená vina"
- cultural_homeland_events.1.d: "Někteří [SCOPE.sCulture('state_majority_culture').GetName] lidé nespravedlivě svalují špatné životní podmínky ve státě [SCOPE.sState('culture_state').GetName] na své [SCOPE.sCulture('state_minority_culture').GetName] sousedy."
+ cultural_homeland_events.1.d: "Někteří [SCOPE.sCulture('state_majority_culture').GetAltName('adj_sti')|l] lidé nespravedlivě svalují špatné životní podmínky ve státě [SCOPE.sState('culture_state').GetName] na své [SCOPE.sCulture('state_minority_culture').GetAltName('adj_ee')|l] sousedy." # todo: CHANGED (predtym: Někteří [SCOPE.sCulture('state_majority_culture').GetName] lidé nespravedlivě svalují špatné životní podmínky ve státě [)
  cultural_homeland_events.1.f: "„Říkají, že jsme jim vzali všechnu práci, že jim znemožňujeme vydělat si spravedlivou mzdu, ale trpíme stejně jako oni.“"
  cultural_homeland_events.1.a: "Všichni se musíme naučit žít společně."
  cultural_homeland_events.1.b: "Ignorujte to."
  cultural_homeland_events.10.t: "Pomlouvačný článek"
- cultural_homeland_events.10.d: "Noviny zvané [SCOPE.sState('culture_state').GetNameNoFormatting] [SCOPE.GetRootScope.GetCountry.GetCustom('newspaper_type')] otiskly bigotní článek o [SCOPE.sCulture('state_minority_culture').GetName] lidech, kteří tam žijí. Můžeme článek potlačit, nebo ho nechat vyjít."
+ cultural_homeland_events.10.d: "Noviny zvané [SCOPE.sState('culture_state').GetNameNoFormatting] [SCOPE.GetRootScope.GetCountry.GetCustom('newspaper_type')] otiskly bigotní článek o [SCOPE.sCulture('state_minority_culture').GetAltName('adj_yych')|l] lidech, kteří tam žijí. Můžeme článek potlačit, nebo ho nechat vyjít." # todo: CHANGED (predtym: Noviny zvané [SCOPE.sState('culture_state').GetNameNoFormatting] [SCOPE.GetRootScope.GetCountry.GetCustom('newspaper_typ)
  cultural_homeland_events.10.f: "S odfrknutím hodil bulvární plátek přes stůl. „Naprosté odporné lži, všechno do jedné! Bohužel na tom těm, kdo si to přečtou, nebude záležet. Zhltnou to i s navijákem.“ Pohlédl na šokovanou tvář služebné a pak se narovnal. Samozřejmě tomu uvěří. Nedal jim žádný důkaz o opaku."
  cultural_homeland_events.10.a: "Potlačte to."
  cultural_homeland_events.10.b: "Ignorujte to."
  cultural_homeland_events.20.t: "Nespravedlivě odepřený vstup"
- cultural_homeland_events.20.d: "[SCOPE.sCulture('state_minority_culture').GetName] lidem ve státě [SCOPE.sState('culture_state').GetName] někteří místní [SCOPE.sCulture('state_majority_culture').GetName] lidé brání ve vstupu do určitých podniků."
+ cultural_homeland_events.20.d: "[SCOPE.sCulture('state_minority_culture').GetAltName('adj_yym')] lidem ve státě [SCOPE.sState('culture_state').GetName] někteří místní [SCOPE.sCulture('state_majority_culture').GetAltName('adj_sti')|l] lidé brání ve vstupu do určitých podniků." # todo: CHANGED (predtym: [SCOPE.sCulture('state_minority_culture').GetName] lidem ve státě [SCOPE.sState('culture_state').GetName] někteří místní)
  cultural_homeland_events.20.f: "„Do tohoto obchodu chodím už roky! Proč je najednou ve výloze cedule, že lidé jako já tu už nejsou vítáni?“"
  cultural_homeland_events.20.a: "Vstup musí být umožněn každému."
  cultural_homeland_events.20.b: "Obchodníci mohou prodávat - nebo neprodávat - komu chtějí."
  cultural_homeland_events.30.t: "Předpojatí zaměstnavatelé"
- cultural_homeland_events.30.d: "[SCOPE.sCulture('state_minority_culture').GetName] lidé mají ve státě [SCOPE.sState('culture_state').GetName] potíže najít zaměstnání kvůli předsudkům některých [SCOPE.sCulture('state_majority_culture').GetName] zaměstnavatelů."
+ cultural_homeland_events.30.d: "[SCOPE.sCulture('state_minority_culture').GetAltName('adj_sti')] lidé mají ve státě [SCOPE.sState('culture_state').GetName] potíže najít zaměstnání kvůli předsudkům některých [SCOPE.sCulture('state_majority_culture').GetAltName('adj_yych')|l] zaměstnavatelů." # todo: CHANGED (predtym: [SCOPE.sCulture('state_minority_culture').GetName] lidé mají ve státě [SCOPE.sState('culture_state').GetName] potíže naj)
  cultural_homeland_events.30.f: "„Šel jsem se ucházet o práci ve skladu. Jen se na mě podívali a řekli mi, že ta práce není pro ‚můj druh‘.“"
  cultural_homeland_events.30.a: "Práce je pro každého."
  cultural_homeland_events.30.b: "Je na šéfech, aby rozhodli, koho najmou."
- cultural_homeland_events.40.t: "Pronásledování [SCOPE.sCulture('state_minority_culture').GetName] lidí"
- cultural_homeland_events.40.d: "Podniky a domovy [SCOPE.sCulture('state_minority_culture').GetName] lidí byly po celém státě [SCOPE.sState('culture_state').GetName] napadeny skupinami [SCOPE.sCulture('state_majority_culture').GetName] lidí."
+ cultural_homeland_events.40.t: "Pronásledování [SCOPE.sCulture('state_minority_culture').GetAltName('adj_yych')|l] lidí" # todo: CHANGED (predtym: Pronásledování [SCOPE.sCulture('state_minority_culture').GetName] lidí)
+ cultural_homeland_events.40.d: "Podniky a domovy [SCOPE.sCulture('state_minority_culture').GetAltName('adj_yych')|l] lidí byly po celém státě [SCOPE.sState('culture_state').GetName] napadeny skupinami [SCOPE.sCulture('state_majority_culture').GetAltName('adj_yych')|l] lidí." # todo: CHANGED (predtym: Podniky a domovy [SCOPE.sCulture('state_minority_culture').GetName] lidí byly po celém státě [SCOPE.sState('culture_stat)
  cultural_homeland_events.40.f: "„Naházeli cihly do oken našeho obchodu! Byl k nim připevněn vzkaz, že máme ‚jít domů‘, ale... tohle je jediný domov, který jsme kdy znali.“"
  cultural_homeland_events.40.a: "Tento vandalismus musí přestat."
  cultural_homeland_events.40.b: "Máme svázané ruce z... důvodů."
- cultural_homeland_events.50.t: "Násilí vůči [SCOPE.sCulture('state_minority_culture').GetName] lidem"
- cultural_homeland_events.50.d: "[SCOPE.sCulture('state_minority_culture').GetName] lidé jsou ve státě [SCOPE.sState('culture_state').GetName] napadáni a zabíjeni některými členy [SCOPE.sCulture('state_majority_culture').GetName] lidí. "
+ cultural_homeland_events.50.t: "Násilí vůči [SCOPE.sCulture('state_minority_culture').GetAltName('adj_yym')|l] lidem" # todo: CHANGED (predtym: Násilí vůči [SCOPE.sCulture('state_minority_culture').GetName] lidem)
+ cultural_homeland_events.50.d: "[SCOPE.sCulture('state_minority_culture').GetAltName('adj_sti')] lidé jsou ve státě [SCOPE.sState('culture_state').GetName] napadáni a zabíjeni některými členy [SCOPE.sCulture('state_majority_culture').GetAltName('adj_yych')|l] lidí. " # todo: CHANGED (predtym: [SCOPE.sCulture('state_minority_culture').GetName] lidé jsou ve státě [SCOPE.sState('culture_state').GetName] napadáni a)
  cultural_homeland_events.50.f: "„Vypukly nepokoje - ačkoli nazývat to tak je slabé slovo. Chodili od domu k domu, bili, okrádali a dokonce zabíjeli každého, koho našli.“"
  cultural_homeland_events.50.a: "Pořádek a morálka musí být obnoveny!"
  cultural_homeland_events.50.b: "Obávám se, že nemůžeme nic dělat."

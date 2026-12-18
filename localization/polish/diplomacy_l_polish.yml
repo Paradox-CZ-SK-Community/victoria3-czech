@@ -66,6 +66,9 @@
  DIPLOMATIC_PACT_REQUIREMENT_SUBJECT_WITH_INCOME_TRANSFER: "Tato [Concept('concept_subject','závislá země')] je typu, který platí tribut svému [Concept('concept_overlord','vládci')]"
  DIPLOMATIC_PACT_REQUIREMENT_NO_SUPPORT_FOR_INDEPENDENCE: "Nezávislost [Concept('concept_subject','závislých zemí')] je podporována"
  DIPLOMATIC_PACT_REQUIREMENT_CAN_BE_SUBJUGATED: "Cílovou [concept_country] lze [Concept('concept_subject','podrobit')]" # todo: NEW TRANSLATION
+ ESTABLISH_PROTECTORATE_REQUIREMENT_CAN_BE_SUBJUGATED: "[Concept('concept_country','Země')], která se stává [Concept('concept_protectorate','protektorátem')], může být [Concept('concept_subject','podrobena')]" # todo: CHANGED (predtym: Země [Concept('concept_country','země')], která se stává [Concept('concept_protectorate','protektorátem')], může být [Co)
+ ESTABLISH_TRIBUTARY_REQUIREMENT_CAN_BE_SUBJUGATED: "[Concept('concept_country','Země')], která se stává [Concept('concept_tributary','tributářem')], může být [Concept('concept_subject','podrobena')]" # todo: CHANGED (predtym: Země [Concept('concept_country','země')], která se stává [concept_tributary], může být [Concept('concept_subject','Subju)
+ ESTABLISH_SUBJECT_REQUIREMENT_NO_GUARANTEE_INDEPENDENCE: "[Concept('concept_treaty','Smlouva')] #b nezahrnuje#! [Concept('concept_article','článek')] [GetArticleType('guarantee_independence').GetName]" # todo: CHANGED (predtym: [Concept('concept_treaty','Smlouva')] b ne ! zahrnuje [Concept('concept_article','článek')] [GetArticleType('guarantee_i)
  EQUAL_OR_BETTER_RANK_THAN_TARGET: "[SCOPE.sCountry('actor').GetName] má rovný nebo vyšší [Concept('concept_rank','hodnost')|l] než [SCOPE.sCountry('target_country').GetName] ([SCOPE.sCountry('target_country').GetRank])"
  DIPLO_ACTION_RELATIONS: "[Concept('concept_relations','Vztahy')] mezi [SCOPE.GetRootScope.GetCountry.GetAltAdjective('I')] a [SCOPE.sC('target_country').GetAltAdjective('I')]"
  DIPLO_ACTION_RELATIONS_CORDIAL: "$DIPLO_ACTION_RELATIONS$ jsou $relations_cordial$"
@@ -197,7 +200,7 @@
  NO_STATE_SELECTED_FOR_COUNTRY: "Musíte vybrat [Concept('concept_state','stát')|l] pro [COUNTRY.GetAltAdjective('A')]"
  NO_STATE_SELECTED_FOR_ANY_COUNTRY: "Musíte vybrat [Concept('concept_state','stát')|l] pro alespoň jednu z [COUNTRY.GetAltAdjective('I')] nebo [TARGET_COUNTRY.GetAltAdjective('I')]"
  STATE_NOT_SELECTABLE_FOR_COUNTRY: "Vybraný [Concept('concept_state','stát')|l] pro [COUNTRY.GetAltAdjective('A')] není platný kvůli:\n$DESC$"
- CONFIRM_DIPLOMATIC_ACTION: "#header Potvrzení#!\n$TOOLTIP_DELIMITER$[ConcatIfNeitherEmpty('\n','$DESC$')]"
+ CONFIRM_DIPLOMATIC_ACTION: "#header Potvrzení#!\n$TOOLTIP_DELIMITER$[ConcatIfNeitherEmpty('\n','$DESC|q$')]" # todo: CHANGED (predtym: header Potvrzení !\n$TOOLTIP_DELIMITER$[ConcatIfNeitherEmpty('\n','$DESC$')])
  DIPLOMATIC_ACTION_STATE_DESC: "[COUNTRY.GetNameNoFormatting] [STATE.GetName]"
  TREATY_COUNTRY_HAS_CALLED_IN_OBLIGATION: "[Country.GetName] si uplatnila @obligation! [Concept('concept_obligation','závazek')] vůči [Treaty.GetOtherCountry(Country.Self).GetAltAdjective('D')]"
  TREATY_COUNTRY_HAS_OWED_OBLIGATION: "[Country.GetName] dluží @obligation! [Concept('concept_obligation','závazek')] vůči [Treaty.GetOtherCountry(Country.Self).GetAltAdjective('D')]"
@@ -357,7 +360,7 @@
  DIPLOMATIC_ACCEPTANCE_MILITARY_SPENDING: "z [SCOPE.GetRootScope.GetCountry.GetAltAdjectiveNoFormatting('yych')] vojenských výdajů"
  DIPLOMATIC_ACCEPTANCE_MILITARY_SPENDING_FIRST: "za naše vojenské výdaje ve výši #v #n @money!-[GetPlayer.PredictTotalMilitaryExpenses|D]#!#!"
  DIPLOMATIC_ACCEPTANCE_SAME_RELIGION: "ze sdílení stejného [Concept('concept_state_religion','státního náboženství')] [SCOPE.GetRootScope.GetCountry.GetStateReligion.GetName]"
- DIPLOMATIC_ACCEPTANCE_DIFFERENT_RELIGION_BUT_SAME_TRAIT: "z [SCOPE.GetRootScope.GetCountry.GetAltAdjectiveNoFormatting('ee')] [Concept('concept_state_religion','státní náboženství')|l] se liší od našeho, ale má podobný [Concept('concept_religious_trait','náboženský rys')|l]" # todo: CONCEPT CASE
+ DIPLOMATIC_ACCEPTANCE_DIFFERENT_RELIGION_BUT_SAME_TRAIT: "z [SCOPE.GetRootScope.GetCountry.GetAltAdjectiveNoFormatting('ee')] [Concept('concept_state_religion','státní náboženství')|l] se liší od našeho, ale má podobný [Concept('concept_discrimination_trait','náboženský rys')|l]" # todo: CHANGED (predtym: z [SCOPE.GetRootScope.GetCountry.GetAltAdjectiveNoFormatting('ee')] [Concept('concept_state_religion','státní náboženstv)
  DIPLOMATIC_ACCEPTANCE_DIFFERENT_RELIGION: "z odlišnosti [SCOPE.GetRootScope.GetCountry.GetAltAdjectiveNoFormatting('eeho')] [Concept('concept_state_religion','státního náboženství')] oproti naší"
  DIPLOMATIC_ACCEPTANCE_SAME_CULTURE: "ze sdílení stejné [Concept('concept_primary_cultures','primární kultury')]" # todo: CONCEPT CASE
  DIPLOMATIC_ACCEPTANCE_CULTURAL_ACCEPTANCE: "z [Concept('concept_acceptance','přijetí')] vůči [Concept('concept_primary_cultures','primárním kulturám')]" # todo: CONCEPT CASE
@@ -477,6 +480,13 @@
  DIPLOMATIC_ACCEPTANCE_TRADE_SUBJECT_SOURCE: "z nabídnutého $concept_subject$"
  DIPLOMATIC_ACCEPTANCE_TRADE_SUBJECT_TARGET: "ze postoupení $concept_subject$"
  DIPLOMATIC_ACCEPTANCE_TRADE_SUBJECT_REJECT: "z toho, že #b nechtějí#! tento $concept_subject$"
+ DIPLOMATIC_ACCEPTANCE_BECOME_PROTECTORATE: "z touhy stát se [Concept('concept_protectorate','protektorátem')]" # todo: CHANGED (predtym: z touhy stát se protektorátem)
+ DIPLOMATIC_ACCEPTANCE_GAIN_PROTECTORATE: "z touhy získat [Concept('concept_protectorate','protektorát')]" # todo: CHANGED (predtym: z touhy získat $concept_protectorate$)
+ DIPLOMATIC_ACCEPTANCE_BECOME_TRIBUTARY: "z touhy stát se [Concept('concept_tributary','tributářem')]" # todo: CHANGED (predtym: z touhy stát se $concept_tributary$)
+ DIPLOMATIC_ACCEPTANCE_GAIN_TRIBUTARY: "z touhy získat [Concept('concept_tributary','tributáře')]" # todo: CHANGED (predtym: z touhy získat $concept_tributary$)
+ DIPLOMATIC_ACCEPTANCE_RECENTLY_ACQUIRED_SUBJECT: "protože [SCOPE.sCountry('actor').GetName] nedávno získala [Concept('concept_subject','závislé země')] prostřednictvím [Concept('concept_treaty','smluv')]" # todo: CHANGED (predtym: protože [SCOPE.sCountry('actor').GetName] nedávno získala [Concept('concept_subject','$concept_subjects|q$')] prostředni)
+ DIPLOMATIC_ACCEPTANCE_INFAMY_GAIN: "podle množství [Concept('concept_infamy','infamie')], které bychom získali" # todo: NEW TRANSLATION # todo: CONCEPT CASE
+ DIPLOMATIC_ACCEPTANCE_RECOGNIZED_BECOME_TRIBUTARY: "protože jsme [Concept('concept_recognized_power','uznaná mocnost')] a [SCOPE.sCountry('actor').GetName] je [Concept('concept_unrecognized_power','neuznávaná země')]" # todo: NEW TRANSLATION # todo: CONCEPT CASE
  DIPLOMATIC_ACCEPTANCE_NAVAL_HOSTILITIES_PAST_DAMAGE: "z poškození způsobeného [SCOPE.sCountry('other_country').GetName] během předchozích [Concept('concept_naval_hostilities','námořního nepřátelství')]" # todo: CHANGED (predtym: poškození způsobené [SCOPE.sCountry('other_country').GetName] během předchozích [Concept('concept_naval_hostilities','ná)
  DIPLOMATIC_ACCEPTANCE_NAVAL_HOSTILITIES_RANK: "z vyšší [Concept('concept_rank','hodnosti')] než [SCOPE.sCountry('other_country').GetName]" # todo: CHANGED (predtym: vyšší [Concept('concept_rank','hodnost')] než [SCOPE.sCountry('other_country').GetName])
  DIPLOMATIC_ACCEPTANCE_NAVY_COMBAT_POWER: "na základě relativní síly našich námořnictev" # todo: NEW TRANSLATION
@@ -533,11 +543,10 @@
  DIPLOMATIC_PACT_TOOLTIP: "$DIPLOMATIC_PACT_HEADER$\n$TOOLTIP_DELIMITER$\n$DIPLOMATIC_PACT_DESC$"
  RELATIONS_CHANGE_MAX_CAP: " (Max: $MAX_VALUE|=+$)"
  RELATIONS_CHANGE_MIN_CAP: " (Min: $MIN_VALUE|=+$)"
- RELATIONS_CHANGE_EFFECT: "#tooltippable #tooltip:[GetRawTextTooltipTag('$BREAKDOWN$')] #variable $PROGRESS_DAILY|%+=2$#!#!#! pokrok díky $NAME$$CAPDESC$"
+ RELATIONS_CHANGE_EFFECT: "#tooltippable #tooltip:[GetRawTextTooltipTag('$BREAKDOWN|q$')] #variable $PROGRESS_DAILY|%+=2$#!#!#! pokrok díky $NAME$$CAPDESC$" # todo: CHANGED (predtym: tooltippable tooltip:[GetRawTextTooltipTag('$BREAKDOWN$')] variable $PROGRESS_DAILY|%+=2$ ! ! ! pokrok díky $NAME$$CAPDE)
  DIPLO_PACT_RELATIONS_EFFECT_BASE_VALUE: "#v $VAL|%2=+$#! základní hodnota"
- DIPLO_PACT_RELATIONS_BREAKDOWN_FORMAT: "#header [Concept('concept_relations','Vztahy')] pokrok#!\n#v $DAYS$#! dnů do [SelectLocalization( LessThan_CFixedPoint( '(CFixedPoint)$PROGRESS_DAILY|5$', '(CFixedPoint)0' ), '#r -', '#g ' )]100%#!\n$TOOLTIP_DELIMITER$\n#v $PROGRESS_DAILY|%2=+$#! denní pokrok díky:\n$BREAKDOWN$"
+ DIPLO_PACT_RELATIONS_BREAKDOWN_FORMAT: "#header [Concept('concept_relations','Vztahy')] pokrok#!\n#v $DAYS$#! dnů do [SelectLocalization( LessThan_CFixedPoint( '(CFixedPoint)$PROGRESS_DAILY|5q$', '(CFixedPoint)0' ), '#r -', '#g ' )]100%#!\n$TOOLTIP_DELIMITER$\n#v $PROGRESS_DAILY|%2=+$#! denní pokrok díky:\n$BREAKDOWN$" # todo: CHANGED (predtym: header [Concept('concept_relations','Vztahy')] pokrok !\n v $DAYS$ ! dnů do [SelectLocalization( LessThan_CFixedPoint( ')
  DIPLO_PACT_RELATIONS_CHANGE_TOTAL: "\n$DESC$, díky: #indent_newline:3 \n$DESC_DETAILS$#!"
- FORCE_REGIME_CHANGE_GOV_PRINCIPLES_DIST_POWER_PROGRESSIVENESS_DIFFERENCE: "#indent_newline:3 [SCOPE.GetRootScope.GetCountry.GetName] a [SCOPE.sC('target_country').GetName] má velmi odlišné [Concept('concept_law','zákony')] v kategoriích [GetLawGroup('lawgroup_governance_principles').GetName] a [GetLawGroup('lawgroup_distribution_of_power').GetName]\n[SCOPE.GetRootScope.GetCountry.GetName]: [SCOPE.GetRootScope.GetCountry.GetActiveLawFromGroup('lawgroup_governance_principles').GetName] a [SCOPE.GetRootScope.GetCountry.GetActiveLawFromGroup('lawgroup_distribution_of_power').GetName]\n[SCOPE.sC('target_country').GetName]: [SCOPE.sC('target_country').GetActiveLawFromGroup('lawgroup_governance_principles').GetName] a [SCOPE.sC('target_country').GetActiveLawFromGroup('lawgroup_distribution_of_power').GetName]" # todo: CHANGED (predtym: indent_newline:3 [SCOPE.GetRootScope.GetCountry.GetName] a [SCOPE.sC('target_country').GetName] má velmi odlišné [Concep)
  increase_relations: "Zlepšit vztahy"
  increase_relations_action_name: "Zlepšit [Concept('concept_relations','vztahy')|l]"
  increase_relations_action_propose_name: "Začít zlepšovat [Concept('concept_relations','vztahy')|l]"
@@ -623,7 +632,7 @@
  embargo_action_name: "[Concept('concept_embargo','Embargo')]"
  embargo_action_propose_name: "[Concept('concept_embargo','Embargo')]"
  embargo_action_break_name: "Ukončit [Concept('concept_embargo','embargo')|l]"
- embargo_pact_desc: "[SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetName] [Concept('concept_embargo', 'embarguje')] [SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetAltAdjective('G')]." # todo: CHANGED (predtym: [SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetName] [Concept('concept_embargo', 'embarguje')] [SCOPE.GetRootS)
+ embargo_pact_desc: "[SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetName] [Concept('concept_embargo', 'embarguje')] [SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetAltAdjective('A')]." # todo: CHANGED (predtym: [SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetName] [Concept('concept_embargo', 'embarguje')] [SCOPE.GetRootS)
  embargo_desc: "Uvaluje [Concept('concept_embargo','embargo')|l] na jinou [Concept('concept_country','zemi')]."
  embargo_action_notification_name: "[Concept('concept_embargo','Embargo')]"
  embargo_action_notification_desc: "[INITIATOR_COUNTRY.GetName] uvalili [Concept('concept_embargo','embargování')|l] na [GetPlayer.GetAltAdjective('A')]." # todo: CHANGED (predtym: [INITIATOR_COUNTRY.GetName] uvalili [Concept('concept_embargo','embargování')|l] na [GetPlayer.GetName].)
@@ -641,7 +650,7 @@
  embargo_trigger_desc_first: "[COUNTRY.GetAdjectiveNoFlag] má [Concept('concept_embargo','embargo')|l] proti [TARGET_COUNTRY.GetAltAdjective('D')]"
  embargo_trigger_false_desc_first: "[COUNTRY.GetAdjectiveNoFlag] #b nemá#! [Concept('concept_embargo','embargo')|l] proti [TARGET_COUNTRY.GetAltAdjective('D')]"
  embargo_trigger_desc_third: "[COUNTRY.GetName] má [Concept('concept_embargo','embargo')|l] proti [AddTextIf(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self),TARGET_COUNTRY.GetNameNoFlag)][AddTextIf(Not(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self)),TARGET_COUNTRY.GetName)]"
- embargo_trigger_false_desc_third: "[COUNTRY.GetName] [Concept('concept_embargo','neembarguje')] [AddTextIf(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self),TARGET_COUNTRY.GetNameNoFlag)][AddTextIf(Not(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self)),TARGET_COUNTRY.GetName)]"
+ embargo_trigger_false_desc_third: "[COUNTRY.GetName] #b nemá#! [Concept('concept_embargo','embargo')|l] proti zemi [AddTextIf(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self),TARGET_COUNTRY.GetNameNoFlag)][AddTextIf(Not(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCountry.Self, TARGET_COUNTRY.Self)),TARGET_COUNTRY.GetName)]" # todo: CHANGED (predtym: [COUNTRY.GetName] [Concept('concept_embargo','neembarguje')] [AddTextIf(ObjectsEqual(GetMetaPlayer.GetPlayedOrObservedCo)
  war_reparations: "Válečné reparace"
  war_reparations_action_name: "[Concept('concept_war_reparations','Váleční reparace')]"
  war_reparations_action_propose_name: "Požadavek na [Concept('concept_war_reparations','válečný reparace')]"
@@ -1304,7 +1313,7 @@
  add_power_bloc_culture_action_notification_desc: "[INITIATOR_COUNTRY.GetName] rozšířil svou [Concept('concept_primary_cultures','primární kulturu')] k nám" # todo: CONCEPT CASE
  add_power_bloc_culture_action_notification_third_party_name: "[INITIATOR_COUNTRY.GetName] rozšířil [Concept('concept_primary_cultures','primární kultura')]"
  add_power_bloc_culture_action_notification_third_party_desc: "[INITIATOR_COUNTRY.GetName] rozšířil svou [Concept('concept_primary_cultures','primární kulturu')] do [TARGET_COUNTRY.GetName]" # todo: CONCEPT CASE
- change_portion_of_pop_culture_pb_tt: "#v 5%#! z [Concept('concept_pop','populací')] v [SCOPE.sCountry('target_country').GetCapital.GetName], kteří sdílejí [Concept('concept_language_trait','jazyk')] [Concept('concept_discrimination_trait_group','skupinu rysů')] s jakoukoli [Concept('concept_primary_cultures','primární kulturou')] se asimilují na [SCOPE.sCulture('main_culture_scope').GetName]" # todo: CONCEPT CASE
+ change_portion_of_pop_culture_pb_tt: "#v 5%#! z [Concept('concept_pop','populací')] v [SCOPE.sCountry('target_country').GetCapital.GetName], kteří sdílejí [Concept('concept_language_trait','jazyk')] [Concept('concept_discrimination_trait_group','skupinu rysů')] s jakoukoli [Concept('concept_primary_cultures','primární kulturou')] se asimilují do [SCOPE.sCulture('main_culture_scope').GetAltName('adj_ee')|l] kultury" # todo: CHANGED (predtym: v 5% ! z [Concept('concept_pop','populací')] v [SCOPE.sCountry('target_country').GetCapital.GetName], kteří sdílejí [Con)
  protectorate: "Protektorát"
  protectorate_action_name: "[Concept('concept_protectorate','Protektorát')]"
  protectorate_action_propose_name: "Změnit na [Concept('concept_protectorate','protektorát')|l]"
@@ -2016,8 +2025,8 @@
  no_strait_closure_desc: "" # todo: NEW TRANSLATION
  no_strait_closure_effects_desc: "• Zřizuje dohodu mezi dvěma [Concept('concept_country','zeměmi')], kde se jedno $concept_country$ zavazuje neomezovat přístup k žádnému [Concept('concept_strait','průlivu')] které kontroluje." # todo: NEW TRANSLATION # todo: CONCEPT CASE
  no_strait_closure_article_short_desc: "[SOURCE_COUNTRY.GetNameNoFormatting] #bold_black nebude#! omezovat přístup k $concept_straits$ které kontroluje" # todo: NEW TRANSLATION
- TREATY_DRAFT_ARTICLE_FLAG_IS_NO_STRAIT_CLOSURE_EFFECT: "• [SOURCE_COUNTRY.GetName] #bold_black nebude#! omezovat přístup k [Concept('concept_strait','průlivům')] které kontroluje" # todo: NEW TRANSLATION # todo: CONCEPT CASE
- TREATY_ARTICLE_FLAG_IS_NO_STRAIT_CLOSURE_EFFECT: "• [SOURCE_COUNTRY.GetName] #bold_black nebude#! omezovat přístup k [Concept('concept_strait','průlivům')] které kontroluje" # todo: NEW TRANSLATION # todo: CONCEPT CASE
+ TREATY_DRAFT_ARTICLE_FLAG_IS_NO_STRAIT_CLOSURE_EFFECT: "• [SOURCE_COUNTRY.GetName] #b nebude#! omezovat přístup k [Concept('concept_strait','průlivům')] které kontroluje" # todo: CHANGED (predtym: • [SOURCE_COUNTRY.GetName] bold_black nebude ! omezovat přístup k [Concept('concept_strait','průlivům')] které kontroluj)
+ TREATY_ARTICLE_FLAG_IS_NO_STRAIT_CLOSURE_EFFECT: "• [SOURCE_COUNTRY.GetName] #b nebude#! omezovat přístup k [Concept('concept_strait','průlivům')] které kontroluje" # todo: CHANGED (predtym: • [SOURCE_COUNTRY.GetName] bold_black nebude ! omezovat přístup k [Concept('concept_strait','průlivům')] které kontroluj)
  toll_exemption: "Osvobození od mýtného" # todo: NEW TRANSLATION
  toll_exemption_desc: "" # todo: NEW TRANSLATION
  toll_exemption_effects_desc: "• Osvobozuje [Concept('concept_country','země')] od placení [Concept('concept_tolls','mýtného')] druhému $concept_country$." # todo: NEW TRANSLATION # todo: CONCEPT CASE
@@ -2060,6 +2069,14 @@
  join_power_bloc_article_short_desc: "[SOURCE_COUNTRY.GetNameNoFormatting] vstupuje do [TARGET_COUNTRY.GetAltAdjectiveNoFormatting('eeho')] mocenského bloku"
  TREATY_DRAFT_ARTICLE_FLAG_IS_JOIN_POWER_BLOC_EFFECT: "• [SOURCE_COUNTRY.GetName] vstoupí do [TARGET_COUNTRY.GetAltAdjective('eeho')|l] [Concept('concept_power_bloc','mocenského bloku')] [TARGET_COUNTRY.GetPowerBloc.GetName]"
  TREATY_ARTICLE_FLAG_IS_JOIN_POWER_BLOC_EFFECT: "• [SOURCE_COUNTRY.GetName] vstoupil do [TARGET_COUNTRY.GetAltAdjective('eeho')] [Concept('concept_power_bloc','mocenského bloku')] [TARGET_COUNTRY.GetPowerBloc.GetName]"
+ establish_protectorate: "Stát se protektorátem" # todo: NEW TRANSLATION
+ establish_protectorate_desc: "" # todo: NEW TRANSLATION
+ establish_protectorate_effects_desc: "• Dohoda, na jejímž základě se jedna [Concept('concept_country','země')] stane [Concept('concept_protectorate','protektorátem')] jiné [Concept('concept_country','země')]" # todo: CHANGED (predtym: • Dohoda, na jejímž základě se jedna země [Concept('concept_country','země')] stane [Concept('concept_protectorate','pro)
+ establish_protectorate_article_short_desc: "[SOURCE_COUNTRY.GetNameNoFormatting] se stává [Concept('concept_protectorate','protektorátem')] země [TARGET_COUNTRY.GetNameNoFormatting]" # todo: CHANGED (predtym: [SOURCE_COUNTRY.GetNameNoFormatting] se stává [TARGET_COUNTRY.GetAdjectiveNoFormatting] protektorátem)
+ establish_tributary: "Stát se tributářem" # todo: CHANGED (predtym: Stát se tributárním státem)
+ establish_tributary_desc: "" # todo: NEW TRANSLATION
+ establish_tributary_effects_desc: "• Dohoda, na jejímž základě se jedna [Concept('concept_country','země')] stane [Concept('concept_tributary','tributářem')] jiné [Concept('concept_country','země')]" # todo: CHANGED (predtym: • Dohoda, na jejímž základě se jedna země [Concept('concept_country','země')] stane [Concept('concept_tributary','tribut)
+ establish_tributary_article_short_desc: "[SOURCE_COUNTRY.GetNameNoFormatting] se stává [Concept('concept_tributary','tributářem')] země [TARGET_COUNTRY.GetNameNoFormatting]" # todo: CHANGED (predtym: [SOURCE_COUNTRY.GetNameNoFormatting] se stává [TARGET_COUNTRY.GetAdjectiveNoFormatting] $concept_tributary$)
  host_power_bloc_embassy: "Velvyslanectví mocenského bloku"
  host_power_bloc_embassy_desc: ""
  host_power_bloc_embassy_effects_desc: "• Formálně zřizuje velvyslanectví mocenského bloku v jiné [Concept('concept_power_bloc','zemi')]"
@@ -2101,8 +2118,8 @@
  TREATY_PROPOSAL_ALREADY_PENDING: "[COUNTRY.GetName] již tuto nabídku posuzuje"
  TREATY_ARTICLE_CANNOT_RATIFY_DIRECTED: "[TREATY_ARTICLE_TYPE.GetName] nelze ratifikovat od [SOURCE_COUNTRY.GetAltAdjective('I')] k [TARGET_COUNTRY.GetAltAdjective('D')]"
  TREATY_ARTICLE_CANNOT_RATIFY_MUTUAL: "[TREATY_ARTICLE_TYPE.GetName] nelze ratifikovat mezi [FIRST_COUNTRY.GetAltAdjective('I')] a [SECOND_COUNTRY.GetAltAdjective('I')]"
- TREATY_RELATIONS_CHANGE_EFFECT_POS: "• Zlepšuje [Concept('concept_relations','vztahy')|l] o #g +1#! každých #tooltippable #tooltip:[GetRawTextTooltipTag('$BREAKDOWN$')] #variable $DAYS|v$#!#!#! dní$CAPDESC$"
- TREATY_RELATIONS_CHANGE_EFFECT_NEG: "• Snižuje [Concept('concept_relations','vztahy')|l] o #n -1#! každých #tooltippable #tooltip:[GetRawTextTooltipTag('$BREAKDOWN$')] #variable $DAYS|v$#!#!#! dní$CAPDESC$"
+ TREATY_RELATIONS_CHANGE_EFFECT_POS: "• Zlepšuje [Concept('concept_relations','vztahy')|l] o #g +1#! každých #tooltippable #tooltip:[GetRawTextTooltipTag('$BREAKDOWN|q$')] #variable $DAYS|v$#!#!#! dní$CAPDESC$" # todo: CHANGED (predtym: • Zlepšuje [Concept('concept_relations','vztahy')|l] o g +1 ! každých tooltippable tooltip:[GetRawTextTooltipTag('$BREAK)
+ TREATY_RELATIONS_CHANGE_EFFECT_NEG: "• Snižuje [Concept('concept_relations','vztahy')|l] o #n -1#! každých #tooltippable #tooltip:[GetRawTextTooltipTag('$BREAKDOWN|q$')] #variable $DAYS|v$#!#!#! dní$CAPDESC$" # todo: CHANGED (predtym: • Snižuje [Concept('concept_relations','vztahy')|l] o n -1 ! každých tooltippable tooltip:[GetRawTextTooltipTag('$BREAKD)
  ARTICLE_TYPE_RELATIONS_EFFECT_POS: "• Zlepšuje [Concept('concept_relations','vztahy')|l] o #g +1#! každých $DAYS|v$ dní$CAPDESC$"
  ARTICLE_TYPE_RELATIONS_EFFECT_NEG: "• Poškozuje [Concept('concept_relations','vztahy')|l] o #n -1#! každých $DAYS|v$ dní$CAPDESC$"
  ARTICLE_TYPE_INVOLVEMENT_EFFECT_SOURCE: "• Zvyšuje [Concept('concept_involvement','zapojení')] cílového [Concept('concept_country','země')] maximálně o $AMOUNT|v0$ ve všech [Concept('concept_strategic_region','strategických regionech')] kde je zdrojové $concept_country$ [Concept('concept_local_country','místní')]" # todo: NEW TRANSLATION # todo: CONCEPT CASE
@@ -2123,7 +2140,7 @@
  STRAIT_GRIEVANCE_SETTING_HIGH_TOLLS: "vysoké [concept_tolls]" # todo: NEW TRANSLATION
  STRAIT_GRIEVANCE_SETTING_NO_MILITARY: "[concept_strait] uzavřený pro vojenskou plavbu" # todo: NEW TRANSLATION
  STRAIT_GRIEVANCE_SETTING_CLOSED: "zcela uzavřený [concept_strait]" # todo: NEW TRANSLATION
- TREATY_RELATIONS_BREAKDOWN_FORMAT: "#header Pokrok ve [Concept('concept_relations','vztazích')]#!\n#v $DAYS$#! dní do [SelectLocalization( LessThan_CFixedPoint( '(CFixedPoint)$PROGRESS_DAILY|5$', '(CFixedPoint)0' ), '#r -', '#g ' )]100%#!\n$TOOLTIP_DELIMITER$\n#v $PROGRESS_DAILY|%2=+$#! denní pokrok díky:\n$BREAKDOWN$"
+ TREATY_RELATIONS_BREAKDOWN_FORMAT: "#header Pokrok ve [Concept('concept_relations','vztazích')]#!\n#v $DAYS$#! dní do [SelectLocalization( LessThan_CFixedPoint( '(CFixedPoint)$PROGRESS_DAILY|5q$', '(CFixedPoint)0' ), '#r -', '#g ' )]100%#!\n$TOOLTIP_DELIMITER$\n#v $PROGRESS_DAILY|%2=+$#! denní pokrok díky:\n$BREAKDOWN$" # todo: CHANGED (predtym: header Pokrok ve [Concept('concept_relations','vztazích')] !\n v $DAYS$ ! dní do [SelectLocalization( LessThan_CFixedPoi)
  TREATY_AGGREGATE_RELATIONS_CHANGE_NO_PROGRESS: "• Vztahy mezi [FIRST_COUNTRY.GetAltAdjective('I')] a [SECOND_COUNTRY.GetAltAdjective('I')] #tooltippable #tooltip:$BREAKDOWN_TAG$ se nezmění#!#!"
  TREATY_AGGREGATE_RELATIONS_CHANGE: "• Vztahy mezi [FIRST_COUNTRY.GetAltAdjective('I')] a [SECOND_COUNTRY.GetAltAdjective('I')] se změní o $CHANGE|+$ každých #tooltippable #tooltip:$BREAKDOWN_TAG$ $DAYS|v$#!#! dní"
  TREATY_AGGREGATE_RELATIONS_CHANGE_BREAKDOWN_ITEM: "• $CHANGE|+$ každých $DAYS|v$ dní z [TREATY_ARTICLE.GetName]"
